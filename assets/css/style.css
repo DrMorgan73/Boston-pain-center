@@ -300,3 +300,9 @@ html[lang="es"] .mv2-banner-en{display:none}
   .mv2-post{padding:18px}
 }
 /* ---------- end memorial v2 ---------- */
+
+/* Credentials standard (DrMorgan, Dec 13 2026): password eye + forgot */
+.pw-wrap{position:relative;display:block}
+.pw-wrap input{width:100%;padding-right:4.5rem}
+.pw-eye{position:absolute;right:.35rem;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;font:inherit;font-size:.85rem;color:var(--gold-deep,#8a6d2f);padding:.35rem .5rem;min-height:44px}
+.link-button{background:none;border:none;cursor:pointer;font:inherit;color:inherit;text-decoration:underline;padding:.35rem 0;min-height:44px}

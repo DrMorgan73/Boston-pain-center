@@ -367,7 +367,7 @@ def build_index():
 <section><div class="wrap"><div class="two-col">
   <div class="card">
     {t('Care from anywhere', 'Cuidado desde cualquier lugar', 'span', 'eyebrow')}
-    {t('Telehealth & second opinions', 'Telesalud y segundas opiniones', 'h2')}
+    {t('Telehealth & second opinions', 'Telesalud y segundas opiniones', 'h3')}
     {t('Meet your physician by secure video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.',
        'Reúnase con su médico por video seguro u obtenga una revisión independiente de su diagnóstico y opciones — dondequiera que esté, sujeto a licencia y ley aplicable.', 'p')}
     <div class="hero-ctas">
@@ -377,7 +377,7 @@ def build_index():
   </div>
   <div class="card">
     {t('Learn every week', 'Aprenda cada semana', 'span', 'eyebrow')}
-    {t('Dr. Feliz Podcast & daily tips', 'Podcast del Dr. Feliz y consejos diarios', 'h2')}
+    {t('Dr. Feliz Podcast & daily tips', 'Podcast del Dr. Feliz y consejos diarios', 'h3')}
     {t('A weekly podcast and short daily video tips with Dr. Roberto Feliz — plain-language education on pain, recovery, and regenerative medicine.',
        'Un podcast semanal y consejos breves diarios en video con el Dr. Roberto Feliz — educación en lenguaje claro sobre dolor, recuperación y medicina regenerativa.', 'p')}
     <div class="hero-ctas">
@@ -586,7 +586,7 @@ def build_memorial():
     body += f'''
   <div class="wrap mv2-block"><div class="mv2-duo">
     <div class="mv2-card">
-      {t('Adriana Feliz Legacy Fund — HLH Research & Scholarship', 'Fondo Legado Adriana Feliz — Investigación y Becas HLH', 'h2', 'mv2-cardh')}
+      {t('Adriana Feliz Legacy Fund — HLH Research & Scholarship', 'Fondo Legado Adriana Feliz — Investigación y Becas HLH', 'h3', 'mv2-cardh')}
       {t('A message from her father, Dr. Roberto Feliz', 'Un mensaje de su padre, el Dr. Roberto Feliz', 'p', 'mv2-from')}
       {t('My name is Dr. Roberto Feliz. My daughter, Adriana Feliz, MD, passed away at the age of 35 after a courageous fight for her life in the Intensive Care Unit at Duke University Hospital.',
          'Mi nombre es el Dr. Roberto Feliz. Mi hija, Adriana Feliz, MD, falleció a los 35 años después de una valiente lucha por su vida en la Unidad de Cuidados Intensivos del Hospital Universitario de Duke.', 'p')}
@@ -612,7 +612,7 @@ def build_memorial():
       <div class="mv2-qr"><img src="assets/images/adriana/qr-gofundme.png" alt="QR — GoFundMe" width="180" height="180" loading="lazy">{t('Scan to donate', 'Escanee para donar', 'p', 'mv2-qrcap')}</div>
     </div>
     <div class="mv2-card">
-      {t('Services', 'Servicios', 'h2', 'mv2-cardh')}
+      {t('Services', 'Servicios', 'h3', 'mv2-cardh')}
       {t('Viewing', 'Velatorio', 'h3', 'mv2-sub')}
       {t('Friday, October 23, 2026 · 5:00–8:00 PM', 'Viernes, 23 de octubre de 2026 · 5:00–8:00 PM', 'p')}
       {t('Dockray & Thomas Funeral Home', 'Dockray & Thomas Funeral Home', 'p', 'mv2-place')}
@@ -655,14 +655,14 @@ def vision_figure(src, alt_en, alt_es, cap_en, cap_es, wide=False):
   {t(cap_en, cap_es, 'figcaption', '', 'style="font-size:.86rem;color:var(--muted);margin-top:.6rem;text-align:center"')}
 </figure>'''
 
-def build_medical_city():
+def build_medical_city(part='vision'):
     body = page_hero('Our Vision', 'Nuestra visión',
         'Medical City of Boston', 'Medical City of Boston',
         'The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — led by physicians, hand by hand.',
         'El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano.',
         tagline_en='MCB · Made to Measure · Free to Choose · Boston',
         tagline_es='MCB · Hecho a Medida · Libre de Elegir · Boston')
-    body += f'''
+    body += (f'''
 <section><div class="wrap">
   <div style="margin-bottom:36px">{vision_figure('assets/images/medcity/campus-dawn.jpg',
     'Concept rendering of the future Medical City of Boston campus at dawn — pavilions and terraced gardens above the river, with the Boston skyline behind',
@@ -716,6 +716,7 @@ def build_medical_city():
     <div class="card">{t('Research and education', 'Investigación y educación', 'h3')}{t('Care that learns. Research and teaching advance alongside treatment — including the FELIZ Foundation’s HLH research mission, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.', 'Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de la Fundación FELIZ, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó.', 'p')}</div>
   </div>
 </div></section>
+''' if part == 'vision' else '') + ('' if part == 'vision' else f'''
 <section><div class="wrap">
   {t('Mission', 'Misión', 'span', 'eyebrow')}
   {t('What we are here to do', 'Lo que estamos aquí para hacer', 'h2')}<div class="gold-rule"></div>
@@ -738,8 +739,20 @@ def build_medical_city():
 {cta_band('Care today, at Boston Pain Clinic', 'Atención hoy, en Boston Pain Clinic',
           'The vision is being built. The care is already here — request a consultation with our physicians.',
           'La visión se está construyendo. La atención ya está aquí — solicite una consulta con nuestros médicos.')}
+''')
+    if part == 'vision':
+        body += f'''
+<section><div class="wrap" style="text-align:center">
+  {t('Our mission', 'Nuestra misión', 'span', 'eyebrow')}
+  {t('What we are here to do', 'Lo que estamos aquí para hacer', 'h2')}
+  <p><a class="btn btn-teal" href="medical-city-mission.html" data-en="Read the mission" data-es="Leer la misión">{'Leer la misión' if PAGE_LANG=='es' else 'Read the mission'}</a></p>
+</div></section>
 '''
-    return page('Medical City of Boston | Boston Pain Center', 'Medical City of Boston | Boston Pain Center', 'medcity', body,
+        return page('Medical City of Boston — Vision | Boston Pain Center', 'Medical City of Boston — Visión | Boston Pain Center', 'medcity', body,
+                desc_en='Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision.',
+                desc_es='Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión.')
+    # mission part: hero already rendered; retitle via page() below
+    return page('Medical City of Boston — Mission | Boston Pain Center', 'Medical City of Boston — Misión | Boston Pain Center', 'medcity', body,
                 desc_en='Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision and mission.',
                 desc_es='Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión y misión.')
 
@@ -1202,9 +1215,12 @@ def build_patient_portal():
     <form id="demoLoginForm" novalidate>
       {t('Demo sign-in', 'Inicio de sesión de demostración', 'h3')}
       <div class="field"><label data-en="Email" data-es="Correo electrónico">{'Correo electrónico' if PAGE_LANG=='es' else 'Email'}</label><input type="email" {tph('you@example.com', 'usted@ejemplo.com')}></div>
-      <div class="field"><label data-en="Password" data-es="Contraseña">{'Contraseña' if PAGE_LANG=='es' else 'Password'}</label><input type="password" {tph('Demo password', 'Contraseña de demostración')}></div>
+      <div class="field"><label data-en="Password" data-es="Contraseña">{'Contraseña' if PAGE_LANG=='es' else 'Password'}</label><span class="pw-wrap"><input id="demoPassword" type="password" {tph('Demo password', 'Contraseña de demostración')}><button type="button" class="pw-eye" data-eye-for="demoPassword" data-show="Show" data-hide="Hide" aria-pressed="false" aria-label="Show password">Show</button></span></div>
       <button class="btn btn-teal" type="submit" data-en="Enter Demo" data-es="Entrar a la demostración">{'Entrar a la demostración' if PAGE_LANG=='es' else 'Enter Demo'}</button>
       <p class="kbd-hint" style="margin-top:.8rem" data-en="Any email and password will enter the demo." data-es="Cualquier correo y contraseña entrará a la demostración.">{'Cualquier correo y contraseña entrará a la demostración.' if PAGE_LANG=='es' else 'Any email and password will enter the demo.'}</p>
+      <p><button type="button" class="link-button" id="demoForgot" aria-expanded="false" aria-controls="demoForgotPanel" data-en="Forgot password?" data-es="¿Olvidó su contraseña?">{'¿Olvidó su contraseña?' if PAGE_LANG=='es' else 'Forgot password?'}</button></p>
+      <div id="demoForgotPanel" hidden><p data-en="This is a demonstration — there is no real account or password to reset. Any email and password enter the demo. For real care, contact the clinic." data-es="Esto es una demostración: no hay una cuenta ni contraseña real que restablecer. Cualquier correo y contraseña entran a la demostración. Para atención real, contacte a la clínica.">{'Esto es una demostración: no hay una cuenta ni contraseña real que restablecer. Cualquier correo y contraseña entran a la demostración. Para atención real, contacte a la clínica.' if PAGE_LANG=='es' else 'This is a demonstration — there is no real account or password to reset. Any email and password enter the demo. For real care, contact the clinic.'}</p><p><a class="btn btn-ghost btn-sm" href="contact.html" data-en="Contact the clinic" data-es="Contactar a la clínica">{'Contactar a la clínica' if PAGE_LANG=='es' else 'Contact the clinic'}</a></p></div>
+      <script>document.getElementById('demoForgot').addEventListener('click',function(){{var p=document.getElementById('demoForgotPanel');p.hidden=!p.hidden;this.setAttribute('aria-expanded',p.hidden?'false':'true');}});</script>
     </form>
   </div>
   <div id="demoDash" style="display:none">
@@ -1621,7 +1637,8 @@ def main():
     jobs = [
         ('index.html', 'es', build_index),
         ('about.html', 'es', build_about),
-        ('medical-city.html', 'es', build_medical_city),
+        ('medical-city.html', 'es', lambda: build_medical_city('vision')),
+        ('medical-city-mission.html', 'es', lambda: build_medical_city('mission')),
         ('adriana.html', 'es', build_memorial),
         ('dr-roberto-feliz.html', 'es', build_roberto),
         ('dr-eddie-feliz.html', 'es', build_eddie),

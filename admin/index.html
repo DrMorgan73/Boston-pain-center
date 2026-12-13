@@ -20,6 +20,13 @@
 </header>
 
 <main class="admin-wrap">
+  <div class="card" id="passkeyCard">
+    <strong>Passkey (Face / fingerprint)</strong>
+    <p>Register this device for Back Office sign-in. After registering, set the value shown as <code>BPC_PASSKEY</code> in the Vercel environment and redeploy.</p>
+    <button class="btn btn-ghost btn-sm" id="passkeyRegisterBtn" type="button">Register a passkey on this device</button>
+    <p id="passkeyMsg" role="status"></p>
+    <p><code id="passkeyEnv" style="word-break:break-all"></code></p>
+  </div>
   <div class="notice err" id="loadError" hidden></div>
 
   <div class="stats" id="stats">
@@ -55,7 +62,17 @@
   </div>
 </main>
 
+<script src="../assets/js/passkey.js"></script>
 <script src="admin.js"></script>
+<script>
+document.getElementById('passkeyRegisterBtn').addEventListener('click', function () {
+  var msg = document.getElementById('passkeyMsg');
+  BpcPasskey.register().then(function (value) {
+    msg.textContent = 'Passkey created. Set this as BPC_PASSKEY in Vercel env, then redeploy:';
+    document.getElementById('passkeyEnv').textContent = 'BPC_PASSKEY=' + value;
+  }).catch(function (e) { msg.textContent = e.message; });
+});
+</script>
 <script>
 (function () {
   var A = window.BPCAdmin;

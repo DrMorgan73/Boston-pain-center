@@ -251,3 +251,17 @@ if(demoLogin){
   });
 }
 })();
+
+/* Credentials standard: show/hide eye on every password field. */
+document.querySelectorAll('[data-eye-for]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var input = document.getElementById(btn.getAttribute('data-eye-for'));
+    if (!input) return;
+    var show = input.type === 'password';
+    input.type = show ? 'text' : 'password';
+    btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+    btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+    btn.textContent = show ? (btn.getAttribute('data-hide') || 'Hide') : (btn.getAttribute('data-show') || 'Show');
+    input.focus();
+  });
+});

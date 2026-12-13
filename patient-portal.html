@@ -68,9 +68,12 @@
     <form id="demoLoginForm" novalidate>
       <h3 data-en="Demo sign-in" data-es="Inicio de sesión de demostración">Inicio de sesión de demostración</h3>
       <div class="field"><label data-en="Email" data-es="Correo electrónico">Correo electrónico</label><input type="email" data-en-ph="you@example.com" data-es-ph="usted@ejemplo.com" placeholder="usted@ejemplo.com"></div>
-      <div class="field"><label data-en="Password" data-es="Contraseña">Contraseña</label><input type="password" data-en-ph="Demo password" data-es-ph="Contraseña de demostración" placeholder="Contraseña de demostración"></div>
+      <div class="field"><label data-en="Password" data-es="Contraseña">Contraseña</label><span class="pw-wrap"><input id="demoPassword" type="password" data-en-ph="Demo password" data-es-ph="Contraseña de demostración" placeholder="Contraseña de demostración"><button type="button" class="pw-eye" data-eye-for="demoPassword" data-show="Show" data-hide="Hide" aria-pressed="false" aria-label="Show password">Show</button></span></div>
       <button class="btn btn-teal" type="submit" data-en="Enter Demo" data-es="Entrar a la demostración">Entrar a la demostración</button>
       <p class="kbd-hint" style="margin-top:.8rem" data-en="Any email and password will enter the demo." data-es="Cualquier correo y contraseña entrará a la demostración.">Cualquier correo y contraseña entrará a la demostración.</p>
+      <p><button type="button" class="link-button" id="demoForgot" aria-expanded="false" aria-controls="demoForgotPanel" data-en="Forgot password?" data-es="¿Olvidó su contraseña?">¿Olvidó su contraseña?</button></p>
+      <div id="demoForgotPanel" hidden><p data-en="This is a demonstration — there is no real account or password to reset. Any email and password enter the demo. For real care, contact the clinic." data-es="Esto es una demostración: no hay una cuenta ni contraseña real que restablecer. Cualquier correo y contraseña entran a la demostración. Para atención real, contacte a la clínica.">Esto es una demostración: no hay una cuenta ni contraseña real que restablecer. Cualquier correo y contraseña entran a la demostración. Para atención real, contacte a la clínica.</p><p><a class="btn btn-ghost btn-sm" href="contact.html" data-en="Contact the clinic" data-es="Contactar a la clínica">Contactar a la clínica</a></p></div>
+      <script>document.getElementById('demoForgot').addEventListener('click',function(){var p=document.getElementById('demoForgotPanel');p.hidden=!p.hidden;this.setAttribute('aria-expanded',p.hidden?'false':'true');});</script>
     </form>
   </div>
   <div id="demoDash" style="display:none">
