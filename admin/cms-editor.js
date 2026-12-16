@@ -107,6 +107,10 @@
           }, { href: 'index.html', label: { en: '', es: '' } }) + '</div>';
       }).join('') + field('YouTube URL', 'footer.social.youtube') + field('Facebook URL', 'footer.social.facebook') +
       field('Instagram URL', 'footer.social.instagram'));
+    html += section('backoffice', '🔐 Back Office button',
+      field('Show Back Office login button (header + footer)', 'backOffice.enabled', 'checkbox') +
+      pair('Button label', 'backOffice.label') +
+      '<p style="color:var(--muted);font-size:12px">Links to /admin/login.html (staff sign-in).</p>');
     html += section('booking', '📅 Booking form',
       field('Booking enabled', 'booking.enabled', 'checkbox') +
       '<p style="color:#fca5a5;font-size:13px">Demo-only until HIPAA/BAA backend decision — forms do not send.</p>' +
@@ -242,6 +246,7 @@
   function load() {
     return A.api('/api/bpc-content?admin=1').then(function (d) {
       me = d.me; C = d.draft; history = d.history || []; users = d.users || [];
+      if (!C.backOffice) C.backOffice = { enabled: true, label: { en: 'Back Office', es: 'Oficina' } };
       $('who').textContent = 'Signed in: ' + me.user + ' · role: ' + me.role;
       render(); loadFrame();
       status('Draft loaded. Changes preview instantly; Publish makes them live.');

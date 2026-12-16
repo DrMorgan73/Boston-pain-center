@@ -57,6 +57,9 @@ try {
   ok('published phone live', r.data.content.identity.phone==='(617) 555-0199');
   ok('published banner live', r.data.content.banner.enabled && r.data.content.banner.text.en==='TEST BANNER');
   ok('published theme live', r.data.content.theme.colors.primary==='#123456');
+  ok('backOffice button survives publish', r.data.content.backOffice?.enabled===true && r.data.content.backOffice.label.en==='Back Office' && r.data.content.backOffice.label.es==='Oficina');
+  r = await req('/'); ok('static footer Back Office -> login', r.text.includes('href="/admin/login.html" data-en="Back Office" data-es="Oficina"'));
+  r = await req('/assets/js/cms.js'); ok('renderer injects header+footer button', r.text.includes('bpc-backoffice-btn') && r.text.includes('/admin/login.html'));
   // add viewer + editor
   r = await req('/api/bpc-content',{method:'POST',cookie:owner,body:JSON.stringify({action:'addUser',username:'viewer1',password:'viewer-pass-123',role:'viewer'})});
   ok('owner adds viewer', r.status===200);

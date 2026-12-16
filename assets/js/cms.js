@@ -142,6 +142,44 @@
           col.links.map(function (l) { return '<li><a href="' + esc(l.href) + '" data-en="' + esc(l.label.en) + '" data-es="' + esc(l.label.es) + '">' + esc(pick(l.label)) + '</a></li>'; }).join('') + '</ul>';
       });
     }
+    // 5b) Back Office staff login button (header + footer), Theme-Editor controllable.
+    // Default ON with default label so already-published content (no backOffice
+    // field yet) still shows it; publish cycle cannot erase it.
+    document.querySelectorAll('.bpc-backoffice-btn').forEach(function (b) { b.remove(); });
+    var bo = C.backOffice || {};
+    var boLabel = (bo.label && (bo.label.en || bo.label.es)) ? bo.label : { en: 'Back Office', es: 'Oficina' };
+    var footerOffice = document.querySelector('.footer-bottom a[href="/admin/"], .footer-bottom a[href="/admin/login.html"]');
+    if (bo.enabled === false) {
+      if (footerOffice) footerOffice.style.display = 'none';
+    } else {
+      if (footerOffice) {
+        footerOffice.style.display = '';
+        footerOffice.setAttribute('href', '/admin/login.html');
+        footerOffice.setAttribute('data-en', boLabel.en || 'Back Office');
+        footerOffice.setAttribute('data-es', boLabel.es || 'Oficina');
+        footerOffice.textContent = pick(boLabel);
+      }
+      var mkBtn = function (dark) {
+        var a = document.createElement('a');
+        a.className = 'bpc-backoffice-btn';
+        a.href = '/admin/login.html';
+        a.setAttribute('data-en', boLabel.en || 'Back Office');
+        a.setAttribute('data-es', boLabel.es || 'Oficina');
+        a.setAttribute('aria-label', (boLabel.en || 'Back Office') + ' — staff login');
+        a.textContent = pick(boLabel);
+        a.style.cssText = 'display:inline-block;margin-left:10px;padding:3px 12px;border:1px solid ' +
+          (dark ? 'rgba(255,255,255,.45);color:#fff' : 'rgba(27,44,66,.35);color:inherit') +
+          ';border-radius:999px;font-size:.82em;font-weight:600;text-decoration:none;white-space:nowrap';
+        return a;
+      };
+      var headerTop = document.querySelector('.header-top .wrap > span:last-child');
+      if (headerTop) headerTop.appendChild(mkBtn(true));
+      var footerBottom = document.querySelector('.footer-bottom');
+      if (footerBottom && !footerOffice) footerBottom.appendChild(mkBtn(true));
+      else if (footerOffice) footerOffice.style.cssText =
+        'display:inline-block;padding:3px 12px;border:1px solid rgba(255,255,255,.45);' +
+        'border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap';
+    }
     // 6) homepage structured blocks
     if (slug === 'index') {
       var hero = document.querySelector('.hero');
