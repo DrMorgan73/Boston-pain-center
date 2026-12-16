@@ -78,7 +78,7 @@ export async function loadState() {
       const jsonBlobs = blobs.filter(b => b.pathname.endsWith('.json'))
         .sort((a, b) => new Date(b.uploadedAt) - new Date(a.uploadedAt));
       if (jsonBlobs.length) {
-        const r = await fetch(jsonBlobs[0].url);
+        const r = await fetch(jsonBlobs[0].url, { headers: { authorization: 'Bearer ' + process.env.BLOB_READ_WRITE_TOKEN } });
         if (r.ok) return await r.json();
       }
     } catch { /* fall through to seed */ }

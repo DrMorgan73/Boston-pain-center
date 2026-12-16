@@ -67,7 +67,7 @@ export default async function handler(req, res) {
 
   try {
     await put(`${PREFIX}${id}.json`, JSON.stringify(record), {
-      access: 'public', addRandomSuffix: false, contentType: 'application/json',
+      access: 'private', addRandomSuffix: false, contentType: 'application/json',
     });
   } catch (e) {
     return json(res, { ok: false, error: 'store_failed' }, 500);

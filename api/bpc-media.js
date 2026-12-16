@@ -62,7 +62,7 @@ async function allRecords() {
   for (const b of blobs) {
     if (!b.pathname.endsWith('.json')) continue;
     try {
-      const r = await fetch(b.url).then((x) => x.json());
+      const r = await fetch(b.url, { headers: { authorization: 'Bearer ' + process.env.BLOB_READ_WRITE_TOKEN } }).then((x) => x.json());
       if (r && r.id && r.url) out.push(r);
     } catch { /* skip unreadable */ }
   }
@@ -143,7 +143,7 @@ export default async function handler(req, res) {
       if (!record.title.es && !record.title.en)
         return json(res, { ok: false, error: 'no_title' }, 400);
       await put(`${PREFIX}${id}.json`, JSON.stringify(record), {
-        access: 'public', addRandomSuffix: false, contentType: 'application/json',
+        access: 'private', addRandomSuffix: false, contentType: 'application/json',
       });
       return json(res, { ok: true, item: record });
     }

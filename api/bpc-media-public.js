@@ -48,6 +48,25 @@ function fmtDate(iso) {
 }
 
 export default async function handler(req, res) {
+  // Private-Blob file proxy: ?file=bpc-media-files/<name> streams with token.
+  const file = String(req.query.file || '');
+  if (file) {
+    if (!/^bpc-media-files\/[A-Za-z0-9._-]+$/.test(file) || !process.env.BLOB_READ_WRITE_TOKEN)
+      return json(res, { ok: false, error: 'bad_file' }, 400);
+    try {
+      const { list } = await import('@vercel/blob');
+      const { blobs } = await list({ prefix: file, limit: 5 });
+      const hit = blobs.find(b => b.pathname === file);
+      if (!hit) return json(res, { ok: false, error: 'not_found' }, 404);
+      const r = await fetch(hit.url, { headers: { authorization: 'Bearer ' + process.env.BLOB_READ_WRITE_TOKEN } });
+      if (!r.ok) return json(res, { ok: false, error: 'fetch_failed' }, 502);
+      res.status(200);
+      res.setHeader('content-type', r.headers.get('content-type') || 'application/octet-stream');
+      res.setHeader('cache-control', 'public, s-maxage=3600');
+      res.end(Buffer.from(await r.arrayBuffer()));
+      return;
+    } catch { return json(res, { ok: false, error: 'failed' }, 500); }
+  }
   const type = String(req.query.type || '');
   if (!TYPES.includes(type)) return json(res, { ok: false, error: 'bad_type' }, 400);
   if (!process.env.BLOB_READ_WRITE_TOKEN) return json(res, { ok: true, items: [] });
@@ -58,7 +77,7 @@ export default async function handler(req, res) {
     for (const b of blobs) {
       if (!b.pathname.endsWith('.json')) continue;
       let r;
-      try { r = await fetch(b.url).then((x) => x.json()); } catch { continue; }
+      try { r = await fetch(b.url, { headers: { authorization: 'Bearer ' + process.env.BLOB_READ_WRITE_TOKEN } }).then((x) => x.json()); } catch { continue; }
       if (!r || r.type !== type || !r.url) continue;
       records.push(r);
     }
@@ -71,9 +90,10 @@ export default async function handler(req, res) {
         duration: r.duration || '',
         categories: r.category ? [r.category] : [],
       };
-      if (type === 'podcast') item.audioUrl = r.url;
-      else if (type === 'video') item.videoUrl = r.url;
-      else item.fileUrl = r.url;
+      const proxy = r.pathname ? '/api/bpc-media-public?file=' + encodeURIComponent(r.pathname) : r.url;
+      if (type === 'podcast') item.audioUrl = proxy;
+      else if (type === 'video') item.videoUrl = proxy;
+      else item.fileUrl = proxy;
       return item;
     });
     for (const yt of YOUTUBE_FEATURES[type] || []) items.push(yt);

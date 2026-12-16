@@ -200,7 +200,7 @@ uploadBtn.addEventListener('click', async () => {
     );
     const duration = await detectDuration(chosenFile);
     const blob = await put(tok.pathname, chosenFile, {
-      access: 'public',
+      access: 'private',
       token: tok.token,
       contentType: chosenFile.type,
       multipart: chosenFile.size > 8 * 1024 * 1024,

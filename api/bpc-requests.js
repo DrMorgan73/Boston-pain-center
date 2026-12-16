@@ -54,7 +54,7 @@ async function allRecords() {
   for (const b of blobs) {
     if (!b.pathname.endsWith('.json')) continue;
     try {
-      const r = await fetch(b.url).then(x => x.json());
+      const r = await fetch(b.url, { headers: { authorization: 'Bearer ' + process.env.BLOB_READ_WRITE_TOKEN } }).then(x => x.json());
       if (r && r.id && r.ref) out.push(r);
     } catch { /* skip unreadable blobs */ }
   }
@@ -64,7 +64,7 @@ async function allRecords() {
 
 async function saveRecord(r) {
   const blob = await put(`${PREFIX}${r.id}.json`, JSON.stringify(r), {
-    access: 'public', addRandomSuffix: false, contentType: 'application/json',
+    access: 'private', addRandomSuffix: false, contentType: 'application/json',
   });
   return blob;
 }

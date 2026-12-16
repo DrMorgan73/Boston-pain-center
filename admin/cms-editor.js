@@ -48,9 +48,12 @@
   }
 
   function render() {
-    var pages = Object.keys(C.pages || {});
+    var prev = $('pageSel').value;
+    var pages = Object.keys(C.pages || {}).sort(function (a, b) {
+      if (a === 'index') return -1; if (b === 'index') return 1; return a.localeCompare(b); });
     $('pageSel').innerHTML = pages.map(function (p) {
-      return '<option value="' + p + '">' + p + '.html</option>'; }).join('');
+      return '<option value="' + p + '">' + (p === 'index' ? 'Home (index.html)' : p + '.html') + '</option>'; }).join('');
+    $('pageSel').value = pages.includes(prev) ? prev : 'index';
     var cur = $('pageSel').value || 'index';
     var page = C.pages[cur] || { strings: [], seo: {} };
     var html = '';
@@ -170,11 +173,11 @@
     try {
       var tok = await A.api('/api/bpc-media?action=token&type=other&name=' + encodeURIComponent(file.name) + '&mime=' + encodeURIComponent(file.type));
       var mod = await import('https://esm.sh/@vercel/blob@2.8.0/client');
-      var blob = await mod.put(tok.pathname, file, { access: 'public', token: tok.token, contentType: file.type });
+      var blob = await mod.put(tok.pathname, file, { access: 'private', token: tok.token, contentType: file.type });
       await A.api('/api/bpc-media', { method: 'POST', body: JSON.stringify({
         type: 'other', title_en: file.name, title_es: file.name, desc_en: 'Theme editor image', desc_es: 'Imagen del editor',
         category: 'theme', url: blob.url, pathname: tok.pathname, contentType: file.type, size: file.size }) });
-      set('theme.heroImage', blob.url); render(); preview();
+      set('theme.heroImage', '/api/bpc-media-public?file=' + encodeURIComponent(tok.pathname)); render(); preview();
       status('Image uploaded and set as hero image. Save draft / Publish to keep.', 'ok');
     } catch (err) { status('Upload failed: ' + (err.code || err.message) + ' (media storage may not be configured locally)', 'err'); }
   }
