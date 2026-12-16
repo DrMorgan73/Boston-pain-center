@@ -91,7 +91,7 @@ export async function saveState(state) {
   if (process.env.BLOB_READ_WRITE_TOKEN) {
     const { put } = await blobStore();
     await put(`bpc-cms/state-${Date.now()}.json`, JSON.stringify(state), {
-      access: 'public', addRandomSuffix: true, contentType: 'application/json',
+      access: 'private', addRandomSuffix: true, contentType: 'application/json',
     });
     return;
   }
