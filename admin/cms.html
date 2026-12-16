@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Theme Editor — BPC Back Office</title>
+<link rel="stylesheet" href="admin.css">
+<style>
+body{margin:0}.editor{display:flex;height:100vh}
+.panel{width:400px;flex:none;overflow-y:auto;background:var(--bg1);border-right:1px solid var(--line);padding:16px}
+.preview{flex:1;display:flex;flex-direction:column;background:#222}
+.preview-bar{display:flex;gap:8px;align-items:center;padding:10px 14px;background:var(--bg0);flex-wrap:wrap}
+.preview-bar select,.panel select,.panel input,.panel textarea{background:#081627;color:#fff;border:1px solid var(--line-soft);border-radius:9px;padding:9px 11px;font-family:inherit;font-size:14px;width:100%}
+.preview-wrap{flex:1;overflow:auto;display:flex;justify-content:center;padding:14px}
+#frame{background:#fff;border:0;height:100%;width:100%;transition:width .25s;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+details{border:1px solid var(--line-soft);border-radius:12px;margin-bottom:10px;background:rgba(255,255,255,.02)}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#fff}
+.sec{padding:4px 14px 14px}.sec label{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px;font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair small{color:var(--muted)}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+.chipbtn{background:rgba(255,255,255,.06);border:1px solid var(--line-soft);color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer;font-weight:600}
+.chipbtn.on{background:var(--gold-grad);color:#2e2006}
+.mini{padding:5px 9px;font-size:12px;flex:none!important}
+.item{border:1px dashed var(--line-soft);border-radius:10px;padding:10px;margin:10px 0}
+#status{font-size:13px;color:var(--muted)} .ok{color:#6ee7a8!important}.err{color:#fca5a5!important}
+input[type=color]{height:42px;padding:3px}
+@media(max-width:900px){.editor{flex-direction:column;height:auto}.panel{width:100%}.preview{height:70vh}}
+</style></head>
+<body>
+<div class="editor">
+  <aside class="panel">
+    <div class="row"><div><small style="color:var(--muted)">Boston Pain Center</small><br><strong style="color:#fff;font-size:18px">Theme Editor</strong></div>
+    <a class="chipbtn" style="flex:none;text-decoration:none" href="/admin/">Requests</a></div>
+    <p id="who" style="color:var(--muted);font-size:13px"></p>
+    <div class="row" style="margin:12px 0">
+      <button class="btn btn-ghost btn-sm" id="saveBtn">Save draft</button>
+      <button class="btn btn-primary btn-sm" id="publishBtn" style="width:auto">Publish</button>
+    </div>
+    <p id="status">Loading…</p>
+    <div id="controls"></div>
+    <details id="sec-history"><summary>Publish history / rollback</summary><div class="sec" id="history"></div></details>
+    <details id="sec-users"><summary>Users &amp; roles (owner)</summary><div class="sec" id="users"></div></details>
+    <details><summary>Reset</summary><div class="sec">
+      <p style="color:var(--muted);font-size:13px">Restore default theme + original content. Current version is kept in history.</p>
+      <button class="btn btn-danger btn-sm" id="resetBtn">Reset to default</button></div></details>
+    <p style="margin-top:14px"><button class="btn btn-ghost btn-sm" id="logoutBtn">Sign out</button></p>
+  </aside>
+  <section class="preview">
+    <div class="preview-bar">
+      <select id="pageSel" style="width:auto;flex:1;min-width:180px"></select>
+      <button class="chipbtn dev on" data-w="100%">Desktop</button>
+      <button class="chipbtn dev" data-w="820px">Tablet</button>
+      <button class="chipbtn dev" data-w="390px">Phone</button>
+      <span style="color:var(--muted);font-size:13px">Click any section in preview to edit it</span>
+    </div>
+    <div class="preview-wrap"><iframe id="frame" title="Live preview"></iframe></div>
+  </section>
+</div>
+<script src="admin.js"></script>
+<script src="cms-editor.js"></script>
+</body></html>

@@ -38,3 +38,48 @@ python3 build.py
 ## Deploy
 
 Any static host (Vercel, Netlify, GitHub Pages). `404.html` included.
+## Back Office Theme Editor (CMS) — 100% site control
+
+Staff sign in at `/admin/login.html` (password eye + forgot-password link to IEC),
+then land in the **Theme Editor** (`/admin/cms.html`): left control panel, right
+live preview of the public site (Desktop/Tablet/Phone toggle). Click any section
+in the preview to jump to its controls. Changes preview instantly; nothing is
+live until **Publish**.
+
+- **Theme:** colors (primary/accent/background/text/header), fonts, logo, header
+  style (dark/light), hero layout/image, button style, announcement bar,
+  homepage section order (↑/↓) and show/hide.
+- **Content:** identity (phone/address/hours/email), hero, services, conditions,
+  doctors/team, nav, footer, booking settings, chat bot on/off + greeting,
+  and every page's text EN/ES side by side + SEO title/description + page on/off.
+- **Draft vs Publish:** Save draft (public unchanged) → Publish (live).
+  Publish history with one-click rollback. Reset to default (owner) keeps history.
+- **Users (owner only):** add/remove users, roles owner/editor/viewer.
+  Viewer is read-only (cannot save/publish). Passwords scrypt-hashed.
+  First owner is seeded from env `BPC_ADMIN_USER` / `BPC_ADMIN_PASS`;
+  `BPC_ADMIN_SECRET` signs session cookies. Rotate the seed password after
+  creating named users.
+- **Media:** image upload in Theme panel uses existing Media storage
+  (`/api/bpc-media`, Vercel Blob); manage files at `/admin/media.html`.
+- **Seed content:** `data/content.json`, extracted from the current site by
+  `node tools/extract-content.mjs` (no invented text). Public pages fetch
+  `/api/bpc-content` and render over static HTML; if the API is down the static
+  site (current content) stays up.
+- **Forms stay demo-only** (labeled) until the HIPAA/BAA backend decision.
+  Zero PHI in the CMS.
+- **Local run:** `BPC_ADMIN_USER=owner BPC_ADMIN_PASS=<choose> BPC_ADMIN_SECRET=<random> node tools/dev-server.mjs`
+  then http://localhost:8791/admin/login.html
+- **Tests:** `node tests/cms-test.mjs` (pages, draft/publish/rollback, roles, hashing).
+
+### Honest stubs / production notes
+- State persistence: Vercel Blob (random-suffix JSON) when `BLOB_READ_WRITE_TOKEN`
+  is set, else local `data/cms-state.json` (dev only). Blob state is last-write-wins:
+  simultaneous editors can overwrite each other — move to a real DB (Postgres/Neon)
+  before multi-editor production use. User password hashes live in that state file;
+  a private DB is the right long-term home.
+- Preview click-to-edit maps homepage sections + header/footer/banner; other pages
+  open the Page text panel. Section order/hide applies to homepage.
+- Chat bot FAQ answers (beyond greeting/title/on-off) still live in
+  `assets/js/bpc-bot-data.js`. Podcast/video content still in `content/*.json`
+  + Media.
+- Passkey MFA not yet wired (password + eye + forgot link only).

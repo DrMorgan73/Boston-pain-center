@@ -37,12 +37,13 @@ async function validSession(value) {
   const secret = process.env.BPC_ADMIN_SECRET;
   if (!secret) return false;
   const parts = String(value).split('.');
-  if (parts.length !== 3) return false;
-  const [user, exp, sig] = parts;
+  if (parts.length !== 3 && parts.length !== 4) return false;
+  const [user, exp, sig] = parts.length === 4 ? [parts[0], parts[2], parts[3]] : parts;
+  if (parts.length === 4 && !['owner','editor','viewer'].includes(parts[1])) return false;
   if (!/^[A-Za-z0-9_-]{1,64}$/.test(user)) return false;
   if (!/^\d+$/.test(exp)) return false;
   if (Number(exp) * 1000 < Date.now()) return false;
-  const expected = await hmacHex(secret, user + '.' + exp);
+  const expected = await hmacHex(secret, parts.length === 4 ? user + '.' + parts[1] + '.' + exp : user + '.' + exp);
   return timingSafeEqual(sig, expected);
 }
 

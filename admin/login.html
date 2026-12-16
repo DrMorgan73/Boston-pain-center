@@ -62,7 +62,7 @@
       })
     }).then(function (r) {
       btn.disabled = false;
-      if (r.ok) { location.href = '/admin/'; return; }
+      if (r.ok) { location.href = '/admin/cms.html'; return; }
       err.textContent = r.status === 401
         ? 'Wrong username or password.'
         : 'Sign-in is not available right now. Please try again later.';
@@ -93,7 +93,7 @@
 document.getElementById('passkeyBtn').addEventListener('click', function () {
   var err = document.getElementById('loginError');
   err.hidden = true;
-  BpcPasskey.login().then(function () { location.href = '/admin/'; })
+  BpcPasskey.login().then(function () { location.href = '/admin/cms.html'; })
     .catch(function (e) { err.textContent = e.message; err.hidden = false; });
 });
 </script>

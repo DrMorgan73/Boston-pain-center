@@ -208,6 +208,7 @@ def page(title_en, title_es, active, body, default_lang='es', desc_en='', desc_e
 <script src="assets/js/main.js"></script>
 <script src="assets/js/bpc-bot-data.js"></script>
 <script src="assets/js/bpc-bot.js"></script>
+<script src="assets/js/cms.js"></script>
 </body>
 </html>'''
 
@@ -1553,6 +1554,7 @@ def guide_shell(title_en, title_es, inner):
 <script src="../assets/js/main.js"></script>
 <script src="../assets/js/bpc-bot-data.js"></script>
 <script src="../assets/js/bpc-bot.js"></script>
+<script src="../assets/js/cms.js"></script>
 </body></html>'''
 
 def build_guide_crps():

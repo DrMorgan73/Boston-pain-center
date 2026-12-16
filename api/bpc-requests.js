@@ -16,6 +16,7 @@
 //   DELETE ?id=    -> deletes a request, samples only
 
 import crypto from 'node:crypto';
+import { sessionFrom } from './_cms.js';
 import { put, list, del } from '@vercel/blob';
 
 const PREFIX = 'bpc-requests/';
@@ -36,19 +37,7 @@ function getCookie(header, name) {
   return null;
 }
 
-function validSession(value) {
-  const secret = process.env.BPC_ADMIN_SECRET;
-  if (!secret || typeof value !== 'string') return false;
-  const parts = value.split('.');
-  if (parts.length !== 3) return false;
-  const [user, exp, sig] = parts;
-  if (!/^[A-Za-z0-9_-]{1,64}$/.test(user)) return false;
-  if (!/^\d+$/.test(exp)) return false;
-  if (Number(exp) * 1000 < Date.now()) return false;
-  const expected = crypto.createHmac('sha256', secret).update(user + '.' + exp).digest('hex');
-  if (sig.length !== expected.length) return false;
-  return crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expected));
-}
+function validSession(value) { return !!sessionFrom(value); }
 
 const clean = (v, max) =>
   String(v == null ? '' : v).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, '').trim().slice(0, max);
