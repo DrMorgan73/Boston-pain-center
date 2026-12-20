@@ -62,7 +62,7 @@ window.BPC_BOT_DATA = {
       id: "telehealth",
       kw: { en: ["telehealth", "video visit", "virtual visit", "online visit", "remote visit"],
             es: ["telesalud", "videoconsulta", "consulta por video", "visita virtual", "consulta virtual"] },
-      a: { en: "We offer secure video visits for consultations, follow-ups, and second opinions when clinically appropriate. Telehealth availability depends on where you are, physician licensure, and applicable law — we confirm eligibility before scheduling your video visit. You need a smartphone, tablet, or computer with a camera, plus a quiet, private space. Some evaluations and all procedures require an in-person visit; your doctor will tell you the right setting for your case.",
+      a: { en: "We offer video visits for consultations, follow-ups, and second opinions, when clinically appropriate. Telehealth availability depends on where you are, physician licensure, and applicable law — we confirm eligibility before scheduling your video visit. You need a smartphone, tablet, or computer with a camera, plus a quiet, private space. Some evaluations and all procedures require an in-person visit; your doctor will tell you the right setting for your case.",
            es: "Ofrecemos visitas por video seguro para consultas, seguimientos y segundas opiniones cuando es clínicamente apropiado. La disponibilidad de telesalud depende de dónde se encuentre usted, la licencia del médico y la ley aplicable — confirmamos la elegibilidad antes de agendar su visita por video. Necesita un teléfono inteligente, tableta o computadora con cámara, además de un espacio tranquilo y privado. Algunas evaluaciones y todos los procedimientos requieren una visita en persona; su médico le indicará el entorno adecuado para su caso." },
       link: { href: "telehealth.html", en: "Telehealth", es: "Telesalud" }
     },
@@ -70,7 +70,7 @@ window.BPC_BOT_DATA = {
       id: "second-opinion",
       kw: { en: ["second opinion", "second opinions", "independent review"],
             es: ["segunda opinión", "segundas opiniones", "revisión independiente"] },
-      a: { en: "We offer a structured, documented review of your diagnosis and options — for patients, physicians, and international cases. If your diagnosis is unclear or recommendations conflict, we review your records and imaging and give you a clear written evaluation with options. The steps are: request a second-opinion review, share your records and imaging through our secure process, and receive a documented evaluation with recommendations — by video or in person. For international patients without insurance, second opinions are offered on a self-pay basis, with fees confirmed before your review begins.",
+      a: { en: "We offer a structured, documented review of your diagnosis and options — for patients, physicians, and international cases. If your diagnosis is unclear or recommendations conflict, we review your records and imaging and give you a clear written evaluation with options. The steps are: request a second-opinion review, we will tell you how to share your records and imaging securely (please do not send them until we do), and you receive a written evaluation with recommendations, by video or in person. If you are an international patient without insurance, second opinions are self-pay, with the fee confirmed before your review begins.",
            es: "Ofrecemos una revisión estructurada y documentada de su diagnóstico y opciones — para pacientes, médicos y casos internacionales. Si su diagnóstico no está claro o las recomendaciones son contradictorias, revisamos sus registros e imágenes y le damos una evaluación clara y escrita con opciones. Los pasos son: solicitar una revisión de segunda opinión, compartir sus registros e imágenes a través de nuestro proceso seguro, y recibir una evaluación documentada con recomendaciones — por video o en persona. Para pacientes internacionales sin seguro, las segundas opiniones se ofrecen con pago directo, y los honorarios se confirman antes de comenzar su revisión." },
       link: { href: "second-opinions.html", en: "Second Opinions", es: "Segundas opiniones" }
     },
@@ -102,7 +102,7 @@ window.BPC_BOT_DATA = {
       id: "booking",
       kw: { en: ["book", "booking", "appointment", "schedule", "consultation", "request a consultation", "make an appointment"],
             es: ["reservar", "reserva", "cita", "agendar", "consulta", "solicitar una consulta", "pedir una cita"] },
-      a: { en: "You can request a consultation or second opinion on our booking page — for local and international patients, including patients without insurance. Please note honestly: that request form is currently a demonstration. Nothing you enter there is sent to the clinic, and it does not reserve an appointment, so please do not enter sensitive medical details there. Live, HIPAA-connected intake has not been announced yet.",
+      a: { en: "You can request a consultation or second opinion on our booking page — for local and international patients, including patients without insurance. One honest note: that request form is currently a demonstration. Nothing you enter there is sent to the clinic, and it does not reserve an appointment — so please do not enter sensitive medical details there. Online intake through a HIPAA-compliant system has not been announced yet.",
            es: "Puede solicitar una consulta o segunda opinión en nuestra página de reservas — para pacientes locales e internacionales, incluyendo quienes no tienen seguro. Tenga en cuenta con honestidad: ese formulario de solicitud es actualmente una demostración. Nada de lo que ingrese allí se envía a la clínica, y no reserva una cita, así que por favor no ingrese detalles médicos sensibles allí. La recepción en vivo conectada a HIPAA aún no se ha anunciado." },
       link: { href: "booking.html", en: "Request a Consultation", es: "Solicitar una consulta" }
     },
@@ -163,7 +163,7 @@ window.BPC_BOT_DATA = {
     }
   ],
   emergency: {
-    en: "If this is a medical emergency, call 911 or go to your nearest emergency department right now. Do not use this site's forms for urgent medical needs — they are demonstrations and no one follows up from them.",
+    en: "If this is a medical emergency, call 911 or go to your nearest emergency room right now. Do not use this site's forms for urgent medical needs — they are demonstrations and no one follows up from them.",
     es: "Si esto es una emergencia médica, llame al 911 o acuda al departamento de emergencias más cercano ahora mismo. No use los formularios de este sitio para necesidades médicas urgentes — son demostraciones y nadie les da seguimiento."
   },
   guard: {

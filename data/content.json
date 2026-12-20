@@ -168,7 +168,7 @@
     "es": "Médico — Boston Pain Center"
    },
    "note": {
-    "en": "Physician details pending verification — published only after review.",
+    "en": "Details are still being verified, so we are not publishing them yet.",
     "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
    },
    "photo": "assets/images/roberto-feliz-portrait.jpg",
@@ -184,7 +184,7 @@
     "es": "Médico — Boston Pain Center"
    },
    "note": {
-    "en": "Physician details pending verification — published only after review.",
+    "en": "Details are still being verified, so we are not publishing them yet.",
     "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
    },
    "photo": "",
@@ -259,14 +259,14 @@
    "href": null,
    "label": {
     "en": "Regenerative",
-    "es": "Medicina regenerativa"
+    "es": "Regenerativa"
    },
    "children": [
     {
      "href": "regenerative-medicine.html",
      "label": {
       "en": "Overview",
-      "es": "Vista general"
+      "es": "Resumen"
      }
     },
     {
@@ -470,7 +470,7 @@
    {
     "title": {
      "en": "Practice",
-     "es": "La clínica"
+     "es": "Práctica"
     },
     "links": [
      {
@@ -519,7 +519,7 @@
       "href": "privacy-disclaimer.html",
       "label": {
        "en": "Privacy & Medical Disclaimer",
-       "es": "Privacidad y aviso legal de responsabilidad médica"
+       "es": "Privacidad y descargo médico"
       }
      }
     ]
@@ -862,7 +862,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -1215,7 +1215,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -1712,7 +1712,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -1888,7 +1888,7 @@
      "es": "Solicite su consulta"
     },
     {
-     "en": "Consultations and second opinions for local and international patients — including those without insurance. This is a demonstration request form: nothing you enter here is sent to the clinic.",
+     "en": "Consultations and second opinions for local and international patients — including people without insurance. Please note: this form is a demonstration. Nothing you enter here is sent to the clinic.",
      "es": "Consultas y segundas opiniones para pacientes locales e internacionales — incluyendo quienes no tienen seguro. Este es un formulario de demostración: nada de lo que ingrese aquí se envía a la clínica."
     },
     {
@@ -1908,7 +1908,7 @@
      "es": "Solicitud de demostración"
     },
     {
-     "en": "This request form is a demonstration until a HIPAA-compliant backend is connected. Please do not enter sensitive medical details.",
+     "en": "This form is a demonstration for now, until a secure, HIPAA-compliant system is connected. Please do not enter sensitive medical details.",
      "es": "Este formulario de solicitud es una demostración hasta que se conecte un sistema compatible con HIPAA. Por favor no ingrese detalles médicos sensibles."
     },
     {
@@ -2081,7 +2081,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -2287,7 +2287,7 @@
     },
     {
      "en": "Call 911 or go to your nearest emergency department. Do not use this form for urgent medical needs.",
-     "es": "Llame al 911 o acuda a la sala de emergencias más cercana. No use este formulario para necesidades médicas urgentes."
+     "es": "Llame al 911 o acuda al departamento de emergencias más cercano. No use este formulario para necesidades médicas urgentes."
     },
     {
      "en": "Send an inquiry",
@@ -2366,7 +2366,7 @@
      "es": "Solo demostración — consulta NO enviada"
     },
     {
-     "en": "This form did not transmit your inquiry, and no follow-up will come from it. Your demonstration reference number:",
+     "en": "Your inquiry was not sent, so no one will follow up from this form. Your demonstration reference number:",
      "es": "Este formulario no transmitió su consulta y no habrá seguimiento a partir de él. Su número de referencia de demostración:"
     },
     {
@@ -2479,7 +2479,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -2837,7 +2837,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3025,7 +3025,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3041,7 +3041,7 @@
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Eddie Feliz después de la revisión."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3053,7 +3053,7 @@
      "es": "Se publican después de la verificación."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3065,7 +3065,7 @@
      "es": "La disponibilidad para visitas por telesalud y revisiones de segunda opinión se indicará aquí después de la verificación."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3077,7 +3077,7 @@
      "es": "Aquí aparecerá una lista verificada de procedimientos y servicios."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3190,7 +3190,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3378,7 +3378,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3390,7 +3390,7 @@
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Roberto Feliz después de la revisión."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3402,7 +3402,7 @@
      "es": "Se publican después de la verificación. El Dr. Feliz presenta el podcast semanal Dr. Feliz y la serie diaria de consejos en video."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3414,7 +3414,7 @@
      "es": "Aquí aparecerá una lista verificada de procedimientos y servicios."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3426,7 +3426,7 @@
      "es": "Presentador del podcast semanal y educador de los consejos diarios en video — contenido nuevo cada semana."
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3539,7 +3539,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3884,7 +3884,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -4156,7 +4156,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -4172,7 +4172,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Physician details pending verification — published only after review.",
+     "en": "Details are still being verified, so we are not publishing them yet.",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -4288,7 +4288,7 @@
      "es": "Telesalud y segundas opiniones"
     },
     {
-     "en": "Meet your physician by secure video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.",
+     "en": "Meet your physician by video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.",
      "es": "Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable."
     },
     {
@@ -4425,7 +4425,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -4794,7 +4794,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -4974,7 +4974,7 @@
      "es": "MCB · Hecho a Medida · Libre de Elegir · Boston"
     },
     {
-     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — led by physicians, hand by hand.",
+     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.",
      "es": "El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano."
     },
     {
@@ -4986,15 +4986,15 @@
      "es": "Lo que estamos aquí para hacer"
     },
     {
-     "en": "Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced hand by hand. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.",
+     "en": "Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced side by side. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.",
      "es": "Nuestra misión es construir esa ciudad del cuidado en Boston: medicina coordinada, dirigida por médicos, practicada mano a mano. Abriremos las puertas del cuidado avanzado a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras que siempre han estado en el corazón de nuestra práctica. Cada paciente seguirá un solo plan personal — antes, durante y después del tratamiento — llevado por un único equipo que conoce su nombre, su historia y sus metas. Y cuando la enfermedad esté más avanzada, mantendremos la dignidad y a la familia en el centro del cuidado, siempre."
     },
     {
-     "en": "Led by physicians, hand by hand",
+     "en": "Led by physicians, side by side",
      "es": "Dirigido por médicos, mano a mano"
     },
     {
-     "en": "Physicians lead the care and stay accountable for it — Dr. Roberto Feliz and Dr. Mohammed Morgan, hand by hand, with one team around each patient.",
+     "en": "Physicians lead the care and stay accountable for it — Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.",
      "es": "Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente."
     },
     {
@@ -5139,7 +5139,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -5319,7 +5319,7 @@
      "es": "MCB · Hecho a Medida · Libre de Elegir · Boston"
     },
     {
-     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — led by physicians, hand by hand.",
+     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.",
      "es": "El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano."
     },
     {
@@ -5363,7 +5363,7 @@
      "es": "pies²"
     },
     {
-     "en": "At full build-out, Medical City of Boston is envisioned as a 400,000 square foot medical city — a hub large enough to hold the whole journey of care under one roof.",
+     "en": "At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — a hub large enough to hold the whole journey of care under one roof.",
      "es": "En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo."
     },
     {
@@ -5375,8 +5375,8 @@
      "es": "Lo que vemos"
     },
     {
-     "en": "We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the FELIZ Foundation’s mission to find answers for HLH — so that what is learned in Boston reaches patients everywhere.",
-     "es": "Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de la Fundación FELIZ de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes."
+     "en": "We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH — so that what is learned in Boston reaches patients everywhere.",
+     "es": "Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de Dr.Adriana Feliz Foundation,Inc de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes."
     },
     {
      "en": "Concept rendering — the healing hall: light and gardens at the heart of the city.",
@@ -5419,8 +5419,8 @@
      "es": "Investigación y educación"
     },
     {
-     "en": "Care that learns. Research and teaching advance alongside treatment — including the FELIZ Foundation’s HLH research mission, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.",
-     "es": "Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de la Fundación FELIZ, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó."
+     "en": "Care that learns. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.",
+     "es": "Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó."
     },
     {
      "en": "Our mission",
@@ -5524,7 +5524,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -5877,7 +5877,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6226,7 +6226,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6568,7 +6568,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6913,7 +6913,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7230,7 +7230,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7270,7 +7270,7 @@
    "seo": {
     "title": {
      "en": "Privacy & Medical Disclaimer | Boston Pain Center",
-     "es": "Privacidad y aviso legal | Boston Pain Center"
+     "es": "Privacidad y descargo | Boston Pain Center"
     },
     "description": {
      "en": "Privacy notice and medical disclaimer.",
@@ -7280,7 +7280,7 @@
    "strings": [
     {
      "en": "Privacy & Medical Disclaimer | Boston Pain Center",
-     "es": "Privacidad y aviso legal | Boston Pain Center"
+     "es": "Privacidad y descargo | Boston Pain Center"
     },
     {
      "en": "Privacy notice and medical disclaimer.",
@@ -7408,14 +7408,14 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo médico"
     },
     {
      "en": "How we handle information — and what this site is",
      "es": "Cómo manejamos la información — y qué es este sitio"
     },
     {
-     "en": "Plain-language privacy notice and medical disclaimer for bostonpaincenter.com.",
+     "en": "Our privacy notice and medical disclaimer, in plain language, for bostonpaincenter.org.",
      "es": "Aviso de privacidad y descargo médico en lenguaje claro para este sitio."
     },
     {
@@ -7540,7 +7540,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7575,7 +7575,7 @@
     },
     "description": {
      "en": "Professional intake for physicians, attorneys, employers, insurers, and partners.",
-     "es": ""
+     "es": "Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios."
     }
    },
    "strings": [
@@ -7585,7 +7585,7 @@
     },
     {
      "en": "Professional intake for physicians, attorneys, employers, insurers, and partners.",
-     "es": ""
+     "es": "Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios."
     },
     {
      "en": "Skip to content",
@@ -7724,7 +7724,7 @@
      "es": "Recepción de demostración"
     },
     {
-     "en": "This is a front-end demonstration. Submissions are not transmitted to a secure system yet. Do not include patient-identifiable information.",
+     "en": "This is a demonstration only. Submissions are not yet transmitted to a secure system, so please do not include any patient-identifiable information.",
      "es": "Esta es una demostración. Las solicitudes aún no se transmiten a un sistema seguro. No incluya información identificable de pacientes."
     },
     {
@@ -7949,7 +7949,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8310,7 +8310,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8651,7 +8651,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8859,7 +8859,7 @@
      "es": "Cómo funciona una segunda opinión"
     },
     {
-     "en": "1. Request a second-opinion review. 2. Share your records and imaging through our secure process. 3. Receive a documented assessment with recommendations — by video or in person.",
+     "en": "1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations — by video or in person.",
      "es": "1. Solicite una revisión de segunda opinión. 2. Comparta sus registros e imágenes a través de nuestro proceso seguro. 3. Reciba una evaluación documentada con recomendaciones — por video o en persona."
     },
     {
@@ -8964,7 +8964,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9309,7 +9309,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9343,7 +9343,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     "description": {
-     "en": "Secure video visits — eligibility, workflow, and booking.",
+     "en": "Video visits — eligibility, workflow, and booking.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     }
    },
@@ -9353,7 +9353,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     {
-     "en": "Secure video visits — eligibility, workflow, and booking.",
+     "en": "Video visits — eligibility, workflow, and booking.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     },
     {
@@ -9485,7 +9485,7 @@
      "es": "Cuidado desde donde esté"
     },
     {
-     "en": "Secure video visits for consultations, follow-ups, and second opinions — where clinically appropriate.",
+     "en": "Video visits for consultations, follow-ups, and second opinions — where clinically appropriate.",
      "es": "Visitas por video seguro para consultas, seguimientos y segundas opiniones — cuando sea clínicamente apropiado."
     },
     {
@@ -9501,7 +9501,7 @@
      "es": "Cómo funciona"
     },
     {
-     "en": "1. Book a telehealth consultation below. 2. We confirm eligibility and send your secure video link. 3. Meet your physician from home.",
+     "en": "1. Book a telehealth consultation below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.",
      "es": "1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar."
     },
     {
@@ -9630,7 +9630,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9919,7 +9919,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y aviso legal de responsabilidad médica"
+     "es": "Privacidad y descargo de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -10259,13 +10259,6 @@
     }
    ],
    "placeholders": []
-  }
- },
- "backOffice": {
-  "enabled": true,
-  "label": {
-   "en": "Back Office",
-   "es": "Oficina"
   }
  }
 }

@@ -256,7 +256,7 @@ def faq(items):
     return '\n'.join(out)
 
 def verify_badge():
-    return t('Physician details pending verification — published only after review.',
+    return t('Details are still being verified, so we are not publishing them yet.',
              'Datos del médico pendientes de verificación — se publican solo después de la revisión.',
              'span', 'verify-note')
 
@@ -369,7 +369,7 @@ def build_index():
   <div class="card">
     {t('Care from anywhere', 'Atención desde donde esté', 'span', 'eyebrow')}
     {t('Telehealth & second opinions', 'Telesalud y segundas opiniones', 'h3')}
-    {t('Meet your physician by secure video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.',
+    {t('Meet your physician by video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.',
        'Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable.', 'p')}
     <div class="hero-ctas">
       <a class="btn btn-teal" href="telehealth.html" data-en="How Telehealth Works" data-es="Cómo funciona la telesalud">{'Cómo funciona la telesalud' if PAGE_LANG=='es' else 'How Telehealth Works'}</a>
@@ -659,7 +659,7 @@ def vision_figure(src, alt_en, alt_es, cap_en, cap_es, wide=False):
 def build_medical_city(part='vision'):
     body = page_hero('Our Vision', 'Nuestra visión',
         'Medical City of Boston', 'Medical City of Boston',
-        'The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — led by physicians, hand by hand.',
+        'The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.',
         'El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano.',
         tagline_en='MCB · Made to Measure · Free to Choose · Boston',
         tagline_es='MCB · Hecho a Medida · Libre de Elegir · Boston')
@@ -685,14 +685,14 @@ def build_medical_city(part='vision'):
   </div>
   <div class="card" style="margin-top:18px;text-align:center">{t('The scale of the vision', 'La escala de la visión', 'h3')}
   <p style="font-size:2rem;font-weight:800;margin:.2rem 0">400,000 <span data-en="sq ft" data-es="pies²">{'pies²' if PAGE_LANG=='es' else 'sq ft'}</span></p>
-  {t('At full build-out, Medical City of Boston is envisioned as a 400,000 square foot medical city — a hub large enough to hold the whole journey of care under one roof.', 'En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo.', 'p')}
+  {t('At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — a hub large enough to hold the whole journey of care under one roof.', 'En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo.', 'p')}
   </div>
 </div></div></div></section>
 <section class="section-alt"><div class="wrap">
   {t('Vision', 'Visión', 'span', 'eyebrow')}
   {t('What we see', 'Lo que vemos', 'h2')}<div class="gold-rule"></div>
-  {t('We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the FELIZ Foundation’s mission to find answers for HLH — so that what is learned in Boston reaches patients everywhere.',
-     'Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de la Fundación FELIZ de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes.', 'p', 'lead')}
+  {t('We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH — so that what is learned in Boston reaches patients everywhere.',
+     'Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de Dr.Adriana Feliz Foundation,Inc de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes.', 'p', 'lead')}
   <div class="grid grid-3" style="margin:0 0 22px">
     {vision_figure('assets/images/medcity/atrium.jpg',
     'Concept rendering of the central healing hall — a light-filled atrium with trees, gardens, and a reflecting pool',
@@ -714,17 +714,17 @@ def build_medical_city(part='vision'):
     <div class="card">{t('Integrated, whole-person care', 'Cuidado integral de la persona completa', 'h3')}{t('Prevention, diagnosis, treatment, rehabilitation, and recovery are not separate stops. In the medical city they are one continuous plan, built around the whole person — body, mind, and family.', 'La prevención, el diagnóstico, el tratamiento, la rehabilitación y la recuperación no son paradas separadas. En la ciudad médica son un solo plan continuo, construido alrededor de la persona completa — cuerpo, mente y familia.', 'p')}</div>
     <div class="card">{t('One hub, neighborhood doors', 'Un centro, puertas en los barrios', 'h3')}{t('A network of neighborhood clinics brings care close to home and feeds one central hub — so a patient can start nearby and, when their condition demands it, continue at the highest level without starting over.', 'Una red de clínicas de barrio acerca el cuidado al hogar y alimenta un centro principal — para que el paciente pueda comenzar cerca y, cuando su condición lo exige, continuar al más alto nivel sin empezar de nuevo.', 'p')}</div>
     <div class="card">{t('The Right to Try Infirmary', 'El Right to Try Infirmary', 'h3')}{t('A dedicated advanced-care division for patients with complex, refractory, or life-threatening conditions who have run out of ordinary options. Its name describes a mission — exploring remaining options — never a promise: every possibility is weighed with discipline, evidence, and informed consent.', 'Una división dedicada de cuidado avanzado para pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias. Su nombre describe una misión — explorar las opciones restantes — nunca una promesa: cada posibilidad se evalúa con disciplina, evidencia y consentimiento informado.', 'p')}</div>
-    <div class="card">{t('Research and education', 'Investigación y educación', 'h3')}{t('Care that learns. Research and teaching advance alongside treatment — including the FELIZ Foundation’s HLH research mission, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.', 'Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de la Fundación FELIZ, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó.', 'p')}</div>
+    <div class="card">{t('Research and education', 'Investigación y educación', 'h3')}{t('Care that learns. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.', 'Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó.', 'p')}</div>
   </div>
 </div></section>
 ''' if part == 'vision' else '') + ('' if part == 'vision' else f'''
 <section><div class="wrap">
   {t('Mission', 'Misión', 'span', 'eyebrow')}
   {t('What we are here to do', 'Lo que estamos aquí para hacer', 'h2')}<div class="gold-rule"></div>
-  {t('Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced hand by hand. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.',
+  {t('Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced side by side. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.',
      'Nuestra misión es construir esa ciudad del cuidado en Boston: medicina coordinada, dirigida por médicos, practicada mano a mano. Abriremos las puertas del cuidado avanzado a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras que siempre han estado en el corazón de nuestra práctica. Cada paciente seguirá un solo plan personal — antes, durante y después del tratamiento — llevado por un único equipo que conoce su nombre, su historia y sus metas. Y cuando la enfermedad esté más avanzada, mantendremos la dignidad y a la familia en el centro del cuidado, siempre.', 'p', 'lead')}
   <div class="grid grid-2">
-    <div class="card">{t('Led by physicians, hand by hand', 'Dirigido por médicos, mano a mano', 'h3')}{t('Physicians lead the care and stay accountable for it — Dr. Roberto Feliz and Dr. Mohammed Morgan, hand by hand, with one team around each patient.', 'Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente.', 'p')}</div>
+    <div class="card">{t('Led by physicians, side by side', 'Dirigido por médicos, mano a mano', 'h3')}{t('Physicians lead the care and stay accountable for it — Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.', 'Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente.', 'p')}</div>
     <div class="card">{t('Access for our communities', 'Acceso para nuestras comunidades', 'h3')}{t('Advanced care belongs to the communities we serve — including Latino and working families. Care in English and Spanish, explained in plain language, close to home.', 'El cuidado avanzado pertenece a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras. Atención en inglés y español, explicada en lenguaje claro, cerca de casa.', 'p')}</div>
     <div class="card">{t('One personal plan', 'Un solo plan personal', 'h3')}{t('Before, during, and after treatment, every patient follows one personal plan — no repeated stories, no lost threads, no one navigating the system alone.', 'Antes, durante y después del tratamiento, cada paciente sigue un solo plan personal — sin historias repetidas, sin hilos perdidos, sin nadie navegando el sistema solo.', 'p')}</div>
     <div class="card">{t('Dignity and family at the center', 'La dignidad y la familia en el centro', 'h3')}{t('Especially in advanced care, dignity is not an extra. Family presence, honest conversation, and comfort stand at the center of how we will practice.', 'Especialmente en el cuidado avanzado, la dignidad no es un extra. La presencia de la familia, la conversación honesta y el consuelo están en el centro de cómo practicaremos.', 'p')}</div>
@@ -1095,7 +1095,7 @@ def build_crps():
 def build_telehealth():
     body = page_hero('Telehealth', 'Telesalud',
         'Care from where you are', 'Cuidado desde donde esté',
-        'Secure video visits for consultations, follow-ups, and second opinions — where clinically appropriate.',
+        'Video visits for consultations, follow-ups, and second opinions — where clinically appropriate.',
         'Visitas por video seguro para consultas, seguimientos y segundas opiniones — cuando sea clínicamente apropiado.')
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
@@ -1104,7 +1104,7 @@ def build_telehealth():
      'La disponibilidad de telesalud depende de dónde se encuentre usted, la licencia del médico y la ley aplicable. Confirmamos la elegibilidad antes de agendar su visita por video.', 'p')}</div>
   <div class="grid grid-2">
     <div class="card">{t('How it works', 'Cómo funciona', 'h3')}
-    {t('1. Book a telehealth consultation below. 2. We confirm eligibility and send your secure video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
+    {t('1. Book a telehealth consultation below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
     <div class="card">{t('Good fit for', 'Adecuado para', 'h3')}
     {t('New consultations, follow-up visits, medication reviews, and second opinions — whenever a physical examination is not required.', 'Nuevas consultas, visitas de seguimiento, revisiones de medicamentos y segundas opiniones — cuando no se requiera un examen físico.', 'p')}</div>
     <div class="card">{t('What you need', 'Lo que necesita', 'h3')}
@@ -1120,7 +1120,7 @@ def build_telehealth():
 </div></div></div></section>
 '''
     return page('Telehealth | Boston Pain Center', 'Telesalud | Boston Pain Center', 'telehealth', body,
-                desc_en='Secure video visits — eligibility, workflow, and booking.',
+                desc_en='Video visits — eligibility, workflow, and booking.',
                 desc_es='Visitas por video seguro — elegibilidad, proceso y reserva.')
 
 def build_second():
@@ -1142,7 +1142,7 @@ def build_second():
 </div>
 <div class="card" style="margin-top:26px"><div class="two-col"><div>
   {t('How a second opinion works', 'Cómo funciona una segunda opinión', 'h3')}
-  {t('1. Request a second-opinion review. 2. Share your records and imaging through our secure process. 3. Receive a documented assessment with recommendations — by video or in person.',
+  {t('1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations — by video or in person.',
      '1. Solicite una revisión de segunda opinión. 2. Comparta sus registros e imágenes a través de nuestro proceso seguro. 3. Reciba una evaluación documentada con recomendaciones — por video o en persona.', 'p')}
   {t('For international patients without insurance, consultations and second opinions are offered on a self-pay basis. Fees are confirmed with you before your review begins.',
      'Para pacientes internacionales sin seguro, las consultas y segundas opiniones se ofrecen con pago directo. Los honorarios se confirman con usted antes de comenzar su revisión.', 'p')}
@@ -1166,7 +1166,7 @@ def build_professional():
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
   <div class="notice notice-demo"><h4 data-en="Demonstration intake" data-es="Recepción de demostración">Demonstration intake</h4>
-  <p style="margin:.3rem 0 0" data-en="This is a front-end demonstration. Submissions are not transmitted to a secure system yet. Do not include patient-identifiable information." data-es="Esta es una demostración. Las solicitudes aún no se transmiten a un sistema seguro. No incluya información identificable de pacientes.">This is a front-end demonstration. Submissions are not transmitted to a secure system yet. Do not include patient-identifiable information.</p></div>
+  <p style="margin:.3rem 0 0" data-en="This is a demonstration only. Submissions are not yet transmitted to a secure system, so please do not include any patient-identifiable information." data-es="Esta es una demostración. Las solicitudes aún no se transmiten a un sistema seguro. No incluya información identificable de pacientes.">This is a demonstration only. Submissions are not yet transmitted to a secure system, so please do not include any patient-identifiable information.</p></div>
   <div class="form-card"><form class="bpc-form" data-ref-prefix="BPC-PRO" novalidate>
     <div class="field"><label for="pf-org" data-en="Organization type *" data-es="Tipo de organización *">Organization type *</label>
       <select id="pf-org" data-required><option value="" data-en="Select…" data-es="Seleccione…">Select…</option>
@@ -1199,8 +1199,9 @@ def build_professional():
 </div></div></div></section>
 '''
     return page('Professional Portal | Boston Pain Center', 'Portal profesional | Boston Pain Center', 'pro', body,
-                default_lang='en',
-                desc_en='Professional intake for physicians, attorneys, employers, insurers, and partners.')
+                default_lang='es',
+                desc_en='Professional intake for physicians, attorneys, employers, insurers, and partners.',
+                desc_es='Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios.')
 
 def build_patient_portal():
     body = page_hero('Patient Portal', 'Portal del paciente',
@@ -1395,7 +1396,7 @@ def build_resources():
 def build_booking():
     body = page_hero('Request a Consultation', 'Solicitar una consulta',
         'Request your consultation', 'Solicite su consulta',
-        'Consultations and second opinions for local and international patients — including those without insurance. This is a demonstration request form: nothing you enter here is sent to the clinic.',
+        'Consultations and second opinions for local and international patients — including people without insurance. Please note: this form is a demonstration. Nothing you enter here is sent to the clinic.',
         'Consultas y segundas opiniones para pacientes locales e internacionales — incluyendo quienes no tienen seguro. Este es un formulario de demostración: nada de lo que ingrese aquí se envía a la clínica.')
     body += f'''
 <section><div class="wrap" id="bookingApp">
@@ -1405,7 +1406,7 @@ def build_booking():
     <div class="step" data-en="3. Demo complete" data-es="3. Demostración completada">{'3. Demostración completada' if PAGE_LANG=='es' else '3. Demo complete'}</div>
   </div>
   <div class="notice notice-demo"><h4 data-en="Demonstration request" data-es="Solicitud de demostración">{'Solicitud de demostración' if PAGE_LANG=='es' else 'Demonstration request'}</h4>
-  {t('This request form is a demonstration until a HIPAA-compliant backend is connected. Please do not enter sensitive medical details.',
+  {t('This form is a demonstration for now, until a secure, HIPAA-compliant system is connected. Please do not enter sensitive medical details.',
      'Este formulario de solicitud es una demostración hasta que se conecte un sistema compatible con HIPAA. Por favor no ingrese detalles médicos sensibles.', 'p')}</div>
   <div id="svcGrid" class="service-pick"></div>
   <div id="bookStep2" style="display:none"><div class="form-card">
@@ -1473,7 +1474,7 @@ def build_contact():
     <button class="btn btn-teal" type="submit" data-en="Send Inquiry" data-es="Enviar consulta">{'Enviar consulta' if PAGE_LANG=='es' else 'Send Inquiry'}</button>
   </form>
   <div class="form-confirm">{t('Demonstration only — inquiry NOT sent', 'Solo demostración — consulta NO enviada', 'h3')}
-    {t('This form did not transmit your inquiry, and no follow-up will come from it. Your demonstration reference number:', 'Este formulario no transmitió su consulta y no habrá seguimiento a partir de él. Su número de referencia de demostración:', 'p')}
+    {t('Your inquiry was not sent, so no one will follow up from this form. Your demonstration reference number:', 'Este formulario no transmitió su consulta y no habrá seguimiento a partir de él. Su número de referencia de demostración:', 'p')}
     <div class="ref-number">BPC-…</div></div></div>
 </div><div>
   <div class="card">{t('Prefer to request directly?', '¿Prefiere solicitar directamente?', 'h3')}
@@ -1490,7 +1491,7 @@ def build_contact():
 def build_privacy():
     body = page_hero('Privacy & Medical Disclaimer', 'Privacidad y descargo médico',
         'How we handle information — and what this site is', 'Cómo manejamos la información — y qué es este sitio',
-        'Plain-language privacy notice and medical disclaimer for bostonpaincenter.com.',
+        'Our privacy notice and medical disclaimer, in plain language, for bostonpaincenter.org.',
         'Aviso de privacidad y descargo médico en lenguaje claro para este sitio.')
     body += f'''
 <section><div class="wrap" style="max-width:820px">
@@ -1654,7 +1655,7 @@ def main():
         ('crps-center.html', 'es', build_crps),
         ('telehealth.html', 'es', build_telehealth),
         ('second-opinions.html', 'es', build_second),
-        ('professional-portal.html', 'en', build_professional),
+        ('professional-portal.html', 'es', build_professional),
         ('patient-portal.html', 'es', build_patient_portal),
         ('podcast.html', 'es', build_podcast),
         ('video-tips.html', 'es', build_tips),
