@@ -1038,7 +1038,7 @@
      "es": "Cuidado centrado en la persona, no solo en el dolor"
     },
     {
-     "en": "Our mission is straightforward: careful evaluation, honest guidance, and coordinated care for people living with pain.",
+     "en": "Our mission is simple: evaluate carefully, guide honestly, and coordinate care for people living with pain.",
      "es": "Nuestra misión es clara: evaluación cuidadosa, orientación honesta y cuidado coordinado para personas que viven con dolor."
     },
     {
@@ -1050,11 +1050,11 @@
      "es": "Escuchar primero. Luego planificar."
     },
     {
-     "en": "Pain is personal. Two people with the same diagnosis can have very different experiences — so we start by listening. Your history, your goals, and your response to prior treatments shape everything that follows.",
+     "en": "Pain is personal. Two people can share a diagnosis and live it very differently — so we start by listening. Your history, your goals, what has helped before and what has not: all of that shapes what follows.",
      "es": "El dolor es personal. Dos personas con el mismo diagnóstico pueden tener experiencias muy diferentes — por eso comenzamos escuchando. Su historial, sus objetivos y su respuesta a tratamientos previos dan forma a todo lo que sigue."
     },
     {
-     "en": "From there, your physician builds a plan that may combine interventional procedures, regenerative options, infusion therapy, rehabilitation coordination, and medication stewardship — always explained in plain language, in English or Spanish.",
+     "en": "From there, your physician builds a plan with you. It may combine interventional procedures, regenerative options, infusion therapy, rehabilitation, and careful medication use — always explained in plain language, in English or Spanish.",
      "es": "A partir de ahí, su médico elabora un plan que puede combinar procedimientos intervencionistas, opciones regenerativas, terapia de infusión, coordinación de rehabilitación y manejo de medicamentos — siempre explicado en lenguaje claro, en inglés o español."
     },
     {
@@ -1090,7 +1090,7 @@
      "es": "Orientación honesta"
     },
     {
-     "en": "If a treatment is unlikely to help you, we will tell you — and explain what might.",
+     "en": "If a treatment is unlikely to help you, we will say so — and explain what might.",
      "es": "Si es poco probable que un tratamiento le ayude, se lo diremos — y le explicaremos qué podría ayudar."
     },
     {
@@ -1098,7 +1098,7 @@
      "es": "Sin promesas de resultados"
     },
     {
-     "en": "Medicine has uncertainties. We discuss realistic expectations, never guarantees.",
+     "en": "Medicine has uncertainties. We talk about realistic expectations — never guarantees.",
      "es": "La medicina tiene incertidumbres. Discutimos expectativas realistas, nunca garantías."
     },
     {
@@ -1106,7 +1106,7 @@
      "es": "Atención bilingüe"
     },
     {
-     "en": "Full care in English and Spanish — because understanding your plan matters.",
+     "en": "Full care in English and Spanish. Understanding your plan matters.",
      "es": "Atención completa en inglés y español — porque entender su plan es importante."
     },
     {
@@ -1114,7 +1114,7 @@
      "es": "Conozca a los médicos detrás de la misión"
     },
     {
-     "en": "Physician-led care, with profiles published after verification.",
+     "en": "Care led by physicians. Their profiles will be published once verified.",
      "es": "Atención dirigida por médicos, con perfiles publicados después de la verificación."
     },
     {
@@ -1888,7 +1888,7 @@
      "es": "Solicite su consulta"
     },
     {
-     "en": "Consultations and second opinions for local and international patients — including people without insurance. Please note: this form is a demonstration. Nothing you enter here is sent to the clinic.",
+     "en": "Consultations and second opinions for local and international patients, including people without insurance. Please note: this form is a demonstration. Nothing you enter here is sent to the clinic.",
      "es": "Consultas y segundas opiniones para pacientes locales e internacionales — incluyendo quienes no tienen seguro. Este es un formulario de demostración: nada de lo que ingrese aquí se envía a la clínica."
     },
     {
@@ -1984,7 +1984,7 @@
      "es": "Su referencia de solicitud:"
     },
     {
-     "en": "For international patients without insurance, consultations and second opinions are offered on a self-pay basis. Fees will be confirmed by the clinic when live intake opens.",
+     "en": "If you are an international patient without insurance, consultations and second opinions are self-pay. The clinic will confirm the fees when online intake opens.",
      "es": "Para pacientes internacionales sin seguro, las consultas y segundas opiniones se ofrecen con pago directo. Los honorarios serán confirmados por la clínica cuando se abra la recepción en vivo."
     },
     {
@@ -2286,7 +2286,7 @@
      "es": "En una emergencia"
     },
     {
-     "en": "Call 911 or go to your nearest emergency department. Do not use this form for urgent medical needs.",
+     "en": "Call 911, or go to your nearest emergency room. Please do not use this form for urgent medical needs.",
      "es": "Llame al 911 o acuda al departamento de emergencias más cercano. No use este formulario para necesidades médicas urgentes."
     },
     {
@@ -2518,7 +2518,7 @@
      "es": "Centro de CRPS | Boston Pain Center"
     },
     "description": {
-     "en": "Specialized evaluation and coordinated management for complex regional pain syndrome — a condition that deserves focused expertise.",
+     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     }
    },
@@ -2528,7 +2528,7 @@
      "es": "Centro de CRPS | Boston Pain Center"
     },
     {
-     "en": "Specialized evaluation and coordinated management for complex regional pain syndrome — a condition that deserves focused expertise.",
+     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     },
     {
@@ -2660,7 +2660,7 @@
      "es": "Centro de CRPS"
     },
     {
-     "en": "Specialized evaluation and coordinated management for complex regional pain syndrome — a condition that deserves focused expertise.",
+     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     },
     {
@@ -2676,7 +2676,7 @@
      "es": "Cómo evaluamos"
     },
     {
-     "en": "Diagnosis is clinical, supported by careful history, examination, and exclusion of other causes. We review prior records and imaging to build the full picture.",
+     "en": "Diagnosis is clinical. We take a careful history, examine you, and rule out other causes — and we review your prior records and imaging to see the full picture.",
      "es": "El diagnóstico es clínico, apoyado por un historial cuidadoso, examen y exclusión de otras causas. Revisamos registros e imágenes previas para construir el panorama completo."
     },
     {
@@ -2692,7 +2692,7 @@
      "es": "Segundas opiniones bienvenidas"
     },
     {
-     "en": "CRPS is complex, and a fresh review can help. We offer structured second-opinion reviews for patients, physicians, and international cases.",
+     "en": "CRPS is complex. A fresh review can help. We offer structured second opinions for patients, physicians, and international cases.",
      "es": "El CRPS es complejo y una revisión nueva puede ayudar. Ofrecemos revisiones estructuradas de segunda opinión para pacientes, médicos y casos internacionales."
     },
     {
@@ -2712,7 +2712,7 @@
      "es": "¿El CRPS tiene cura?"
     },
     {
-     "en": "There is no single cure, but early, coordinated care can improve function and reduce pain for many patients. We focus on realistic, measurable goals.",
+     "en": "There is no single cure. But early, coordinated care can improve function and ease pain for many people. We set goals that are realistic — and measurable.",
      "es": "No existe una cura única, pero el cuidado temprano y coordinado puede mejorar la función y reducir el dolor en muchos pacientes. Nos enfocamos en objetivos realistas y medibles."
     },
     {
@@ -2728,7 +2728,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -2744,7 +2744,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -3013,7 +3013,7 @@
      "es": "Dr. Eddie Feliz"
     },
     {
-     "en": "Physician — Boston Pain Center. Full biography and credentials are published after verification.",
+     "en": "Physician at Boston Pain Center. We will publish the full biography and credentials once they are verified.",
      "es": "Médico — Boston Pain Center. La biografía completa y las credenciales se publican después de la verificación."
     },
     {
@@ -3037,7 +3037,7 @@
      "es": "Biografía"
     },
     {
-     "en": "Verified biography pending — this section will describe Dr. Eddie Feliz’s background, training, and clinical focus after review.",
+     "en": "We are still verifying this biography. Once reviewed, this section will describe Dr. Eddie Feliz’s background, training, and clinical focus.",
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Eddie Feliz después de la revisión."
     },
     {
@@ -3097,7 +3097,7 @@
      "es": "Una nota sobre las credenciales"
     },
     {
-     "en": "Titles, training, certifications, affiliations, and licensing are published only after verification. Nothing on this page should be read as a credential claim until verified information appears here.",
+     "en": "We publish titles, training, certifications, affiliations, and licensing only after verification. Until verified information appears here, nothing on this page should be read as a credential claim.",
      "es": "Títulos, formación, certificaciones, afiliaciones y licencias se publican solo después de la verificación. Nada en esta página debe interpretarse como una credencial hasta que aparezca aquí la información verificada."
     },
     {
@@ -3366,7 +3366,7 @@
      "es": "Dr. Roberto Feliz"
     },
     {
-     "en": "Physician — Boston Pain Center. Full biography and credentials are published after verification.",
+     "en": "Physician at Boston Pain Center. We will publish the full biography and credentials once they are verified.",
      "es": "Médico — Boston Pain Center. La biografía completa y las credenciales se publican después de la verificación."
     },
     {
@@ -3386,7 +3386,7 @@
      "es": "Biografía"
     },
     {
-     "en": "Verified biography pending — this section will describe Dr. Roberto Feliz’s background, training, and clinical focus after review.",
+     "en": "We are still verifying this biography. Once reviewed, this section will describe Dr. Roberto Feliz’s background, training, and clinical focus.",
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Roberto Feliz después de la revisión."
     },
     {
@@ -3446,7 +3446,7 @@
      "es": "Una nota sobre las credenciales"
     },
     {
-     "en": "Titles, training, certifications, affiliations, and licensing are published only after verification. Nothing on this page should be read as a credential claim until verified information appears here.",
+     "en": "We publish titles, training, certifications, affiliations, and licensing only after verification. Until verified information appears here, nothing on this page should be read as a credential claim.",
      "es": "Títulos, formación, certificaciones, afiliaciones y licencias se publican solo después de la verificación. Nada en esta página debe interpretarse como una credencial hasta que aparezca aquí la información verificada."
     },
     {
@@ -3723,7 +3723,7 @@
      "es": "Aviso regulatorio"
     },
     {
-     "en": "Exosome-based interventions are an emerging, investigational area. Evidence is evolving and regulatory frameworks continue to develop. Any exosome-related care at Boston Pain Center follows careful physician evaluation and applicable regulations. This page is educational and does not promise any outcome.",
+     "en": "Exosome treatments are new, and still investigational. The evidence is evolving; so are the rules. Any exosome-related care here starts with a careful physician evaluation and follows the regulations that apply. This page is educational, and it promises no outcome.",
      "es": "Las intervenciones basadas en exosomas son un área emergente y de investigación. La evidencia está en evolución y los marcos regulatorios continúan desarrollándose. Cualquier cuidado relacionado con exosomas en Boston Pain Center sigue una cuidadosa evaluación médica y las regulaciones aplicables. Esta página es educativa y no promete ningún resultado."
     },
     {
@@ -3775,7 +3775,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -3791,7 +3791,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -4609,7 +4609,7 @@
      "es": "Aviso regulatorio"
     },
     {
-     "en": "Ketamine infusion for pain and mood conditions is an off-label use administered in a monitored clinical setting. Candidacy requires medical screening, and treatment follows established safety protocols under physician supervision. This page is educational and does not promise any outcome.",
+     "en": "Ketamine infusion for pain and mood disorders is an off-label use, given in a monitored clinical setting. First comes medical screening. Treatment then follows established safety protocols, with a physician supervising. This page is educational and promises no outcome.",
      "es": "La infusión de ketamina para condiciones de dolor y del estado de ánimo es un uso fuera de indicación (off-label) administrado en un entorno clínico monitoreado. La candidatura requiere evaluación médica y el tratamiento sigue protocolos de seguridad establecidos bajo supervisión médica. Esta página es educativa y no promete ningún resultado."
     },
     {
@@ -4617,7 +4617,7 @@
      "es": "Primero la evaluación"
     },
     {
-     "en": "Candidacy begins with a thorough medical and psychiatric screening to determine whether infusion therapy is appropriate and safe for you.",
+     "en": "It starts with a thorough medical and psychiatric screening, to determine whether infusion therapy is appropriate — and safe — for you.",
      "es": "La candidatura comienza con una evaluación médica y psiquiátrica exhaustiva para determinar si la terapia de infusión es apropiada y segura para usted."
     },
     {
@@ -4685,7 +4685,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -4701,7 +4701,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -4994,7 +4994,7 @@
      "es": "Dirigido por médicos, mano a mano"
     },
     {
-     "en": "Physicians lead the care and stay accountable for it — Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.",
+     "en": "Physicians lead the care, and they stay accountable for it: Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.",
      "es": "Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente."
     },
     {
@@ -5002,7 +5002,7 @@
      "es": "Acceso para nuestras comunidades"
     },
     {
-     "en": "Advanced care belongs to the communities we serve — including Latino and working families. Care in English and Spanish, explained in plain language, close to home.",
+     "en": "Advanced care belongs to the communities we serve, including Latino and working families. Care in English and Spanish, explained plainly, close to home.",
      "es": "El cuidado avanzado pertenece a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras. Atención en inglés y español, explicada en lenguaje claro, cerca de casa."
     },
     {
@@ -5018,7 +5018,7 @@
      "es": "La dignidad y la familia en el centro"
     },
     {
-     "en": "Especially in advanced care, dignity is not an extra. Family presence, honest conversation, and comfort stand at the center of how we will practice.",
+     "en": "Especially in advanced care, dignity is not an extra. Family nearby, honest conversation, real comfort — that is the center of how we will practice.",
      "es": "Especialmente en el cuidado avanzado, la dignidad no es un extra. La presencia de la familia, la conversación honesta y el consuelo están en el centro de cómo practicaremos."
     },
     {
@@ -5026,7 +5026,7 @@
      "es": "Dónde está la visión"
     },
     {
-     "en": "Medical City of Boston is a vision in development. It is not yet open, and no services are offered under its name today. Care is available now at Boston Pain Clinic — and every patient we serve today is part of building toward it.",
+     "en": "Medical City of Boston is still a vision in development. It is not open yet, and no services are offered under its name today. Care is available now at Boston Pain Clinic — and every patient we serve today helps build toward it.",
      "es": "Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella."
     },
     {
@@ -5331,7 +5331,7 @@
      "es": "Por qué una ciudad médica"
     },
     {
-     "en": "Care today is fragmented. We are building it whole.",
+     "en": "Care today is fragmented. We are building it whole again.",
      "es": "Hoy el cuidado está fragmentado. Lo estamos construyendo completo."
     },
     {
@@ -5363,7 +5363,7 @@
      "es": "pies²"
     },
     {
-     "en": "At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — a hub large enough to hold the whole journey of care under one roof.",
+     "en": "At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — large enough to hold the whole journey of care under one roof.",
      "es": "En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo."
     },
     {
@@ -5419,7 +5419,7 @@
      "es": "Investigación y educación"
     },
     {
-     "en": "Care that learns. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.",
+     "en": "Care that learns as it goes. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.",
      "es": "Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó."
     },
     {
@@ -5768,7 +5768,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -5784,7 +5784,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -6061,7 +6061,7 @@
      "es": "Solo demostración"
     },
     {
-     "en": "This is a non-production preview. Do not enter real personal or medical information.",
+     "en": "This is only a preview — it is not connected to anything real. Please do not enter real personal or medical information.",
      "es": "Esta es una vista previa no productiva. No ingrese información personal o médica real."
     },
     {
@@ -6081,7 +6081,7 @@
      "es": "Entrar a la demostración"
     },
     {
-     "en": "Any email and password will enter the demo.",
+     "en": "Any email and password will work — this is only a demo.",
      "es": "Cualquier correo y contraseña entrará a la demostración."
     },
     {
@@ -6411,7 +6411,7 @@
      "es": "Prepárese con confianza"
     },
     {
-     "en": "Checklists, preparation guides, and education to make every visit count.",
+     "en": "Checklists and preparation guides, so every visit counts.",
      "es": "Listas de verificación, guías de preparación y educación para aprovechar cada visita."
     },
     {
@@ -6752,7 +6752,7 @@
      "es": "Aviso regulatorio"
     },
     {
-     "en": "Peptide therapies are individualized, and some uses are considered off-label. A Boston Pain Center physician will review whether a peptide-related plan is appropriate for you, including risks, alternatives, and applicable regulations. This page is educational and does not promise any outcome.",
+     "en": "Peptide therapy is never one-size-fits-all, and some uses are off-label. One of our physicians will review whether it could be right for you — risks, alternatives, and the rules included. This page is educational. It promises no outcome.",
      "es": "Las terapias con péptidos son individualizadas y algunos usos se consideran fuera de indicación (off-label). Un médico de Boston Pain Center revisará si un plan relacionado con péptidos es apropiado para usted, incluyendo riesgos, alternativas y regulaciones aplicables. Esta página es educativa y no promete ningún resultado."
     },
     {
@@ -6804,7 +6804,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -6820,7 +6820,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -7097,11 +7097,11 @@
      "es": "Archivo de episodios"
     },
     {
-     "en": "New episodes weekly — check back soon.",
+     "en": "New episodes every week. Check back soon.",
      "es": "Nuevos episodios cada semana — vuelva pronto."
     },
     {
-     "en": "Subscribe below and we will let you know when the next episode drops.",
+     "en": "Subscribe below, and we will let you know when the next episode is out.",
      "es": "Suscríbase abajo y le avisaremos cuando salga el próximo episodio."
     },
     {
@@ -8201,7 +8201,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -8217,7 +8217,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -8494,7 +8494,7 @@
      "es": "Nuestro enfoque del cuidado regenerativo"
     },
     {
-     "en": "Regenerative medicine holds promise — and it also carries real uncertainties and regulations. We explain candidacy, evidence, and limits plainly before any decision, and we never promise outcomes.",
+     "en": "Regenerative medicine holds real promise. It also carries real uncertainty, and real regulations. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes.",
      "es": "La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados."
     },
     {
@@ -8502,7 +8502,7 @@
      "es": "Terapia PRP"
     },
     {
-     "en": "Platelet-rich plasma — candidacy, uses, and FAQs.",
+     "en": "Platelet-rich plasma: who may be a candidate, uses, and FAQs.",
      "es": "Plasma rico en plaquetas — candidatura, usos y preguntas frecuentes."
     },
     {
@@ -8538,7 +8538,7 @@
      "es": "Terapia con péptidos"
     },
     {
-     "en": "Individualized consultation with compliance clarity.",
+     "en": "An individual consultation, with the rules explained clearly.",
      "es": "Consulta individualizada con claridad regulatoria."
     },
     {
@@ -8550,7 +8550,7 @@
      "es": "¿Se pregunta si el cuidado regenerativo es para usted?"
     },
     {
-     "en": "Start with a physician evaluation — candidacy, evidence, and alternatives discussed openly.",
+     "en": "Start with a physician evaluation. We will talk openly about candidacy, evidence, and alternatives.",
      "es": "Comience con una evaluación médica — candidatura, evidencia y alternativas discutidas abiertamente."
     },
     {
@@ -8859,11 +8859,11 @@
      "es": "Cómo funciona una segunda opinión"
     },
     {
-     "en": "1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations — by video or in person.",
+     "en": "1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations, by video or in person.",
      "es": "1. Solicite una revisión de segunda opinión. 2. Comparta sus registros e imágenes a través de nuestro proceso seguro. 3. Reciba una evaluación documentada con recomendaciones — por video o en persona."
     },
     {
-     "en": "For international patients without insurance, consultations and second opinions are offered on a self-pay basis. Fees are confirmed with you before your review begins.",
+     "en": "If you are an international patient without insurance, consultations and second opinions are self-pay. We confirm the fee with you before your review begins.",
      "es": "Para pacientes internacionales sin seguro, las consultas y segundas opiniones se ofrecen con pago directo. Los honorarios se confirman con usted antes de comenzar su revisión."
     },
     {
@@ -9148,7 +9148,7 @@
      "es": "Aviso regulatorio"
     },
     {
-     "en": "Many stem cell applications remain investigational and are subject to FDA regulation. Boston Pain Center offers stem cell–related evaluation and care only where appropriate under applicable law, and only after individualized physician assessment. This page is educational and does not promise any outcome.",
+     "en": "Many stem cell uses are still investigational, and the FDA regulates them. At Boston Pain Center, we consider stem cell–related care only where the law allows it, and only after a physician has assessed you in person. This page is educational. It promises no outcome.",
      "es": "Muchas aplicaciones de células madre siguen siendo de investigación y están sujetas a la regulación de la FDA. Boston Pain Center ofrece evaluación y cuidado relacionados con células madre solo cuando es apropiado según la ley aplicable, y solo después de una evaluación médica individualizada. Esta página es educativa y no promete ningún resultado."
     },
     {
@@ -9200,7 +9200,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Request a consultation to discuss your options — including second opinions for international patients.",
+     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -9216,7 +9216,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan starts with an individualized physician evaluation. Educational content on this site is not medical advice for your specific situation.",
+     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -9343,7 +9343,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     "description": {
-     "en": "Video visits — eligibility, workflow, and booking.",
+     "en": "Video visits — eligibility, how it works, and booking.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     }
    },
@@ -9353,7 +9353,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     {
-     "en": "Video visits — eligibility, workflow, and booking.",
+     "en": "Video visits — eligibility, how it works, and booking.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     },
     {
@@ -9485,7 +9485,7 @@
      "es": "Cuidado desde donde esté"
     },
     {
-     "en": "Video visits for consultations, follow-ups, and second opinions — where clinically appropriate.",
+     "en": "Video visits for consultations, follow-ups, and second opinions, where clinically appropriate.",
      "es": "Visitas por video seguro para consultas, seguimientos y segundas opiniones — cuando sea clínicamente apropiado."
     },
     {
@@ -9806,7 +9806,7 @@
      "es": "Un consejo breve, cada día"
     },
     {
-     "en": "Dr. Roberto Feliz shares a quick, practical video tip daily — movement, recovery, and living better with pain.",
+     "en": "Every day, Dr. Roberto Feliz shares a short, practical video tip: movement, recovery, and living better with pain.",
      "es": "El Dr. Roberto Feliz comparte un consejo breve y práctico en video cada día — movimiento, recuperación y vivir mejor con dolor."
     },
     {
@@ -9826,7 +9826,7 @@
      "es": "Solo educativo"
     },
     {
-     "en": "Video tips are general education, not medical advice for your situation. Always consult your physician about your own care.",
+     "en": "These tips are general education. They are not medical advice for your situation — always talk to your own physician about your care.",
      "es": "Los consejos en video son educación general, no consejo médico para su situación. Siempre consulte a su médico sobre su propio cuidado."
     },
     {
@@ -9984,7 +9984,7 @@
      "es": "Lista de verificación de preparación para CRPS"
     },
     {
-     "en": "Bring these to your CRPS evaluation — the more complete your records, the more productive your visit.",
+     "en": "Bring these to your CRPS evaluation. The more complete your records, the more we can do in the visit.",
      "es": "Traiga estos elementos a su evaluación de CRPS — mientras más completos sean sus registros, más productiva será su visita."
     },
     {
@@ -10048,7 +10048,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material — not medical advice. Bring questions to your visit.",
+     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {
@@ -10101,7 +10101,7 @@
      "es": "Evaluación"
     },
     {
-     "en": "Complete medical and psychiatric screening honestly — it determines safety and candidacy",
+     "en": "Answer the medical and psychiatric screening honestly — your safety depends on it.",
      "es": "Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura"
     },
     {
@@ -10117,7 +10117,7 @@
      "es": "El día de la infusión"
     },
     {
-     "en": "You MUST have a responsible adult drive you home — no driving after the session",
+     "en": "A responsible adult must drive you home. No driving after the session.",
      "es": "DEBE tener un adulto responsable que le lleve a casa — no conduzca después de la sesión"
     },
     {
@@ -10129,7 +10129,7 @@
      "es": "Use ropa cómoda; traiga una lista de sus medicamentos actuales"
     },
     {
-     "en": "Plan a calm, restful remainder of the day",
+     "en": "Keep the rest of the day calm and restful.",
      "es": "Planifique un resto del día tranquilo y de descanso"
     },
     {
@@ -10153,7 +10153,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material — not medical advice. Bring questions to your visit.",
+     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {
@@ -10198,7 +10198,7 @@
      "es": "Guía de preparación para PRP"
     },
     {
-     "en": "How to prepare for — and recover from — your platelet-rich plasma visit.",
+     "en": "How to prepare for your platelet-rich plasma visit — and how to recover after it.",
      "es": "Cómo prepararse para — y recuperarse de — su visita de plasma rico en plaquetas."
     },
     {
@@ -10230,7 +10230,7 @@
      "es": "Después de su visita"
     },
     {
-     "en": "Expect mild soreness for a few days — this is common",
+     "en": "Expect mild soreness for a few days. That is common.",
      "es": "Espere una molestia leve por unos días — esto es común"
     },
     {
@@ -10250,7 +10250,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material — not medical advice. Bring questions to your visit.",
+     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {

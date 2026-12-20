@@ -38,7 +38,7 @@ window.BPC_BOT_DATA = {
       id: "ketamine",
       kw: { en: ["ketamine", "infusion", "infusion therapy"],
             es: ["ketamina", "infusión", "infusion"] },
-      a: { en: "We offer evaluated and monitored infusion care for selected pain and mood conditions. When properly evaluated and monitored, ketamine infusion has an established safety history in clinical settings — but it is not without risks, which your doctor will review with you. Treatment courses vary, and your doctor will propose a plan and reevaluate it based on your response. After each session, a responsible adult must take you home — you cannot drive yourself.",
+      a: { en: "We offer ketamine infusion, with screening first and monitoring throughout, for certain pain and mood disorders. With proper screening and monitoring it has an established safety history in clinical settings — but it is not without risks, and your doctor will review those with you. Treatment courses vary, and your doctor will propose a plan and reevaluate it based on your response. After each session, a responsible adult must take you home — you cannot drive yourself.",
            es: "Ofrecemos cuidado de infusión evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo. Cuando se evalúa y monitorea adecuadamente, la infusión de ketamina tiene un historial de seguridad establecido en entornos clínicos — pero no está exenta de riesgos, que su médico revisará con usted. Los cursos de tratamiento varían; su médico le propondrá un plan y lo reevaluará según su respuesta. Después de cada sesión, un adulto responsable debe llevarle a casa — no puede conducir usted mismo." },
       link: { href: "ketamine-infusion.html", en: "Ketamine Infusion Center", es: "Centro de infusión de ketamina" }
     },
@@ -46,7 +46,7 @@ window.BPC_BOT_DATA = {
       id: "crps",
       kw: { en: ["crps", "complex regional pain", "regional pain syndrome"],
             es: ["crps", "síndrome de dolor regional complejo", "dolor regional complejo"] },
-      a: { en: "We provide specialized evaluation and management for complex regional pain syndrome (CRPS). There is no single cure, but early, coordinated care can improve function and reduce pain in many patients — we focus on realistic, measurable goals. Bringing complete records, imaging, medication lists, and symptom notes makes your evaluation more productive.",
+      a: { en: "We provide specialized evaluation and management for complex regional pain syndrome (CRPS). There is no single cure. But early, coordinated care can improve function and ease pain for many people, and we set realistic, measurable goals. Bring complete records, imaging, a medication list, and symptom notes — it makes the evaluation far more productive.",
            es: "Ofrecemos evaluación y manejo especializados para el síndrome de dolor regional complejo (CRPS). No existe una cura única, pero el cuidado temprano y coordinado puede mejorar la función y reducir el dolor en muchos pacientes — nos enfocamos en objetivos realistas y medibles. Traer registros completos, imágenes, listas de medicamentos y notas de síntomas hace su evaluación más productiva." },
       link: { href: "crps-center.html", en: "CRPS Center", es: "Centro de CRPS" }
     },
@@ -54,7 +54,7 @@ window.BPC_BOT_DATA = {
       id: "regenerative",
       kw: { en: ["regenerative", "prp", "platelet", "stem cell", "exosome", "peptide"],
             es: ["regenerativa", "regenerativo", "prp", "células madre", "exosomas", "péptidos"] },
-      a: { en: "Our regenerative medicine care includes education on PRP, stem cells, exosomes, and peptides, with clear and honest regulatory guidance. Whether regenerative care fits you is decided through an individualized evaluation — never a guarantee.",
+      a: { en: "Our regenerative medicine care includes education on PRP, stem cells, exosomes, and peptides, with clear and honest regulatory guidance. Whether regenerative medicine fits you is decided in an individual evaluation — never with a guarantee.",
            es: "Nuestro cuidado de medicina regenerativa incluye educación sobre PRP, células madre, exosomas y péptidos, con orientación regulatoria clara y honesta. Si el cuidado regenerativo es adecuado para usted se decide mediante una evaluación individualizada — nunca es una garantía." },
       link: { href: "regenerative-medicine.html", en: "Regenerative Medicine", es: "Medicina regenerativa" }
     },
@@ -78,7 +78,7 @@ window.BPC_BOT_DATA = {
       id: "pain",
       kw: { en: ["pain management", "pain", "back pain", "chronic pain", "treat my condition", "do you treat", "conditions"],
             es: ["manejo del dolor", "dolor", "dolor crónico", "dolor lumbar", "tratan mi condición", "condiciones"] },
-      a: { en: "Our pain management starts with a careful evaluation — history, examination, and review of imaging and prior treatments — then a coordinated plan that may include image-guided interventional procedures, rehabilitation, and carefully monitored medication, always discussing benefits, risks, and alternatives. Procedures are one tool among several; your doctor will recommend only what fits your evaluation. We evaluate a wide range of painful conditions — a consultation is the right way to determine whether our care fits your situation.",
+      a: { en: "Our pain management starts with a careful evaluation — history, examination, and review of imaging and prior treatments — then a coordinated plan that may include image-guided interventional procedures, rehabilitation, and carefully monitored medication, always talking through benefits, risks, and alternatives. Procedures are one tool among several; your doctor will recommend only what fits your evaluation. We evaluate a wide range of painful conditions. A consultation is the best way to find out whether our care fits your situation.",
            es: "Nuestro manejo del dolor comienza con una evaluación cuidadosa — historial, examen y revisión de imágenes y tratamientos previos — y luego un plan coordinado que puede incluir procedimientos intervencionistas guiados por imagen, rehabilitación y manejo cuidadoso y monitoreado de medicamentos, siempre discutiendo beneficios, riesgos y alternativas. Los procedimientos son una herramienta entre varias; su médico recomendará solo lo que corresponda a su evaluación. Evaluamos una amplia gama de condiciones dolorosas — una consulta es la forma correcta de determinar si nuestro cuidado se adapta a su situación." },
       link: { href: "pain-management.html", en: "Pain Management", es: "Manejo del dolor" }
     },
@@ -118,7 +118,7 @@ window.BPC_BOT_DATA = {
       id: "insurance",
       kw: { en: ["insurance", "coverage", "cost", "price", "fees", "self-pay", "uninsured", "payment"],
             es: ["seguro", "cobertura", "costo", "precio", "honorarios", "pago directo", "sin seguro", "pago"] },
-      a: { en: "The site does not list which insurance plans are accepted. Consultations and second opinions are offered for local and international patients, including patients without insurance. For international patients without insurance, consultations and second opinions are offered on a self-pay basis, with fees confirmed before your review begins.",
+      a: { en: "The site does not list which insurance plans are accepted. Consultations and second opinions are offered for local and international patients, including patients without insurance. If you are an international patient without insurance, consultations and second opinions are self-pay, with the fee confirmed before your review begins.",
            es: "El sitio no publica qué planes de seguro se aceptan. Las consultas y segundas opiniones se ofrecen para pacientes locales e internacionales, incluyendo quienes no tienen seguro. Para pacientes internacionales sin seguro, las consultas y segundas opiniones se ofrecen con pago directo, y los honorarios se confirman antes de comenzar su revisión." },
       link: { href: "booking.html", en: "Request a Consultation", es: "Solicitar una consulta" }
     },
@@ -134,7 +134,7 @@ window.BPC_BOT_DATA = {
       id: "doctors",
       kw: { en: ["doctor", "doctors", "physician", "feliz", "roberto", "eddie", "who are the doctors"],
             es: ["médico", "médicos", "doctor", "feliz", "roberto", "eddie", "quiénes son los médicos"] },
-      a: { en: "Our physicians listed on this site are Dr. Roberto Feliz and Dr. Eddie Feliz. Physician profiles are published after verification, so I will not state credentials here beyond what the site publishes. Care here is physician-led, with listening first and a plan shaped around your history, goals, and prior treatment response.",
+      a: { en: "Our physicians listed on this site are Dr. Roberto Feliz and Dr. Eddie Feliz. We publish physician profiles only after verification, so I will not state credentials here beyond what the site publishes. Care here is physician-led, with listening first and a plan shaped around your history, goals, and prior treatment response.",
            es: "Nuestros médicos publicados en este sitio son el Dr. Roberto Feliz y el Dr. Eddie Feliz. Los perfiles de los médicos se publican después de la verificación, así que no afirmaré credenciales aquí más allá de lo que publica el sitio. La atención aquí está dirigida por médicos, escuchando primero y con un plan basado en su historial, objetivos y respuesta a tratamientos previos." },
       link: { href: "about.html", en: "Meet the physicians", es: "Conozca a los médicos" }
     },
