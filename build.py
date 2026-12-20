@@ -355,7 +355,7 @@ def build_index():
   <div class="gold-rule"></div>
   <div class="hero-badges" style="margin-top:0">{cond_chips}</div>
   {t('Not sure if your condition fits? A consultation is the right first step.',
-     '¿No está seguro si su condición aplica? Una consulta es el primer paso correcto.', 'p', 'kbd-hint')}
+     '¿No está seguro de si su condición aplica? Una consulta es el primer paso correcto.', 'p', 'kbd-hint')}
 </div></section>
 
 <section class="section-alt"><div class="wrap">
