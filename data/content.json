@@ -33,7 +33,7 @@
   },
   "lead": {
    "en": "Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.",
-   "es": "Manejo integral del dolor, medicina regenerativa y cuidado intervencionista — centrados en usted y sus objetivos."
+   "es": "Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos."
   },
   "ctas": [
    {
@@ -69,7 +69,7 @@
    },
    {
     "en": "In-person & telehealth",
-    "es": "Presencial y telesalud"
+    "es": "En persona y por telesalud"
    }
   ]
  },
@@ -82,7 +82,7 @@
    },
    "desc": {
     "en": "Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.",
-    "es": "Evaluación integral, cuidado intervencionista guiado por imagen y planes de tratamiento coordinados."
+    "es": "Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados."
    },
    "href": "pain-management.html"
   },
@@ -118,7 +118,7 @@
    },
    "desc": {
     "en": "Screened, monitored infusion care for selected pain and mood conditions.",
-    "es": "Cuidado de infusión evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo."
+    "es": "Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo."
    },
    "href": "ketamine-infusion.html"
   }
@@ -154,7 +154,7 @@
   },
   {
    "en": "Peripheral nerve pain",
-   "es": "Dolor de nervios periféricos"
+   "es": "Dolor en los nervios periféricos"
   }
  ],
  "doctors": [
@@ -259,14 +259,14 @@
    "href": null,
    "label": {
     "en": "Regenerative",
-    "es": "Regenerativa"
+    "es": "Medicina regenerativa"
    },
    "children": [
     {
      "href": "regenerative-medicine.html",
      "label": {
       "en": "Overview",
-      "es": "Resumen"
+      "es": "Vista general"
      }
     },
     {
@@ -470,7 +470,7 @@
    {
     "title": {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     "links": [
      {
@@ -519,7 +519,7 @@
       "href": "privacy-disclaimer.html",
       "label": {
        "en": "Privacy & Medical Disclaimer",
-       "es": "Privacidad y descargo médico"
+       "es": "Privacidad y aviso legal de responsabilidad médica"
       }
      }
     ]
@@ -698,11 +698,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -778,7 +778,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -838,7 +838,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -862,7 +862,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -874,7 +874,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -882,7 +882,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -963,11 +963,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -1131,7 +1131,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -1191,7 +1191,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -1215,7 +1215,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -1227,7 +1227,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -1235,7 +1235,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -1316,11 +1316,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -1628,7 +1628,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -1688,7 +1688,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -1712,7 +1712,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -1724,7 +1724,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -1732,7 +1732,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -1813,11 +1813,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -1997,7 +1997,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -2057,7 +2057,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -2081,7 +2081,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -2093,7 +2093,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -2101,7 +2101,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": [
@@ -2187,11 +2187,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -2287,7 +2287,7 @@
     },
     {
      "en": "Call 911 or go to your nearest emergency department. Do not use this form for urgent medical needs.",
-     "es": "Llame al 911 o acuda al departamento de emergencias más cercano. No use este formulario para necesidades médicas urgentes."
+     "es": "Llame al 911 o acuda a la sala de emergencias más cercana. No use este formulario para necesidades médicas urgentes."
     },
     {
      "en": "Send an inquiry",
@@ -2375,7 +2375,7 @@
     },
     {
      "en": "Request a consultation or second opinion — including for international patients without insurance.",
-     "es": "Solicite una consulta o segunda opinión — incluyendo para pacientes internacionales sin seguro."
+     "es": "Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro."
     },
     {
      "en": "Request a Consultation",
@@ -2395,7 +2395,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -2455,7 +2455,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -2479,7 +2479,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -2491,7 +2491,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -2499,7 +2499,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": [
@@ -2585,11 +2585,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -2753,7 +2753,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -2813,7 +2813,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -2837,7 +2837,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -2849,7 +2849,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -2857,7 +2857,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -2938,11 +2938,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -3106,7 +3106,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -3166,7 +3166,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -3190,7 +3190,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3202,7 +3202,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -3210,7 +3210,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -3291,11 +3291,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -3455,7 +3455,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -3515,7 +3515,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -3539,7 +3539,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3551,7 +3551,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -3559,7 +3559,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -3640,11 +3640,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -3800,7 +3800,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -3860,7 +3860,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -3884,7 +3884,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -3896,7 +3896,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -3904,7 +3904,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -3985,11 +3985,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -4057,7 +4057,7 @@
     },
     {
      "en": "Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.",
-     "es": "Manejo integral del dolor, medicina regenerativa y cuidado intervencionista — centrados en usted y sus objetivos."
+     "es": "Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos."
     },
     {
      "en": "Request a Consultation",
@@ -4081,7 +4081,7 @@
     },
     {
      "en": "In-person & telehealth",
-     "es": "Presencial y telesalud"
+     "es": "En persona y por telesalud"
     },
     {
      "en": "Centers of Excellence",
@@ -4089,7 +4089,7 @@
     },
     {
      "en": "Specialized care, one roof",
-     "es": "Cuidado especializado, un solo techo"
+     "es": "Atención especializada bajo un mismo techo"
     },
     {
      "en": "Pain Management",
@@ -4097,7 +4097,7 @@
     },
     {
      "en": "Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.",
-     "es": "Evaluación integral, cuidado intervencionista guiado por imagen y planes de tratamiento coordinados."
+     "es": "Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados."
     },
     {
      "en": "Learn more →",
@@ -4133,7 +4133,7 @@
     },
     {
      "en": "Screened, monitored infusion care for selected pain and mood conditions.",
-     "es": "Cuidado de infusión evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo."
+     "es": "Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo."
     },
     {
      "en": "Learn more →",
@@ -4145,7 +4145,7 @@
     },
     {
      "en": "Physician-led, patient-first",
-     "es": "Dirigido por médicos, centrado en el paciente"
+     "es": "Atención dirigida por médicos, con el paciente primero"
     },
     {
      "en": "Dr. Roberto Feliz",
@@ -4181,11 +4181,11 @@
     },
     {
      "en": "Conditions we evaluate",
-     "es": "Condiciones que evaluamos"
+     "es": "Afecciones que evaluamos"
     },
     {
      "en": "Where we may be able to help",
-     "es": "Donde podemos ayudarle"
+     "es": "En qué podemos ayudarle"
     },
     {
      "en": "CRPS",
@@ -4217,11 +4217,11 @@
     },
     {
      "en": "Peripheral nerve pain",
-     "es": "Dolor de nervios periféricos"
+     "es": "Dolor en los nervios periféricos"
     },
     {
      "en": "Not sure if your condition fits? A consultation is the right first step.",
-     "es": "¿No está seguro de si su condición aplica? Una consulta es el primer paso correcto."
+     "es": "¿No sabe si su afección es de las que tratamos? Una consulta es el mejor primer paso."
     },
     {
      "en": "Why Boston Pain Center",
@@ -4233,7 +4233,7 @@
     },
     {
      "en": "Evidence-based care",
-     "es": "Atención basada en evidencia"
+     "es": "Atención basada en la evidencia"
     },
     {
      "en": "Evaluation and treatment grounded in current clinical evidence.",
@@ -4245,7 +4245,7 @@
     },
     {
      "en": "Precision techniques supported by imaging where appropriate.",
-     "es": "Técnicas de precisión apoyadas por imagen cuando es apropiado."
+     "es": "Técnicas de precisión, con apoyo de imágenes cuando corresponde."
     },
     {
      "en": "Individualized plans",
@@ -4253,23 +4253,23 @@
     },
     {
      "en": "Care plans shaped around your history, goals, and response.",
-     "es": "Planes de cuidado adaptados a su historial, objetivos y respuesta."
+     "es": "Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento."
     },
     {
      "en": "Infusion capability",
-     "es": "Capacidad de infusión"
+     "es": "Infusiones monitoreadas"
     },
     {
      "en": "A monitored infusion setting for selected therapies.",
-     "es": "Un entorno de infusión monitoreado para terapias seleccionadas."
+     "es": "Un espacio de infusión con monitoreo constante, para ciertas terapias."
     },
     {
      "en": "Coordinated care",
-     "es": "Cuidado coordinado"
+     "es": "Atención coordinada"
     },
     {
      "en": "Communication with your existing physicians and care team.",
-     "es": "Comunicación con sus médicos actuales y su equipo de cuidado."
+     "es": "Comunicación con sus médicos actuales y con su equipo de atención."
     },
     {
      "en": "Patient-centered experience",
@@ -4281,7 +4281,7 @@
     },
     {
      "en": "Care from anywhere",
-     "es": "Cuidado desde cualquier lugar"
+     "es": "Atención desde donde esté"
     },
     {
      "en": "Telehealth & second opinions",
@@ -4289,7 +4289,7 @@
     },
     {
      "en": "Meet your physician by secure video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.",
-     "es": "Reúnase con su médico por video seguro u obtenga una revisión independiente de su diagnóstico y opciones — dondequiera que esté, sujeto a licencia y ley aplicable."
+     "es": "Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable."
     },
     {
      "en": "How Telehealth Works",
@@ -4309,7 +4309,7 @@
     },
     {
      "en": "A weekly podcast and short daily video tips with Dr. Roberto Feliz — plain-language education on pain, recovery, and regenerative medicine.",
-     "es": "Un podcast semanal y consejos breves diarios en video con el Dr. Roberto Feliz — educación en lenguaje claro sobre dolor, recuperación y medicina regenerativa."
+     "es": "Un podcast semanal y videos breves con consejos diarios del Dr. Roberto Feliz: explicaciones en lenguaje sencillo sobre el dolor, la recuperación y la medicina regenerativa."
     },
     {
      "en": "Listen",
@@ -4321,11 +4321,11 @@
     },
     {
      "en": "Ready to take the first step?",
-     "es": "¿Listo para dar el primer paso?"
+     "es": "Dé el primer paso"
     },
     {
      "en": "Request a consultation or second opinion — including for international patients without insurance.",
-     "es": "Solicite una consulta o segunda opinión — incluyendo para pacientes internacionales sin seguro."
+     "es": "Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro."
     },
     {
      "en": "Request a Consultation",
@@ -4341,7 +4341,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -4401,7 +4401,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -4425,7 +4425,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -4437,7 +4437,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -4445,7 +4445,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -4526,11 +4526,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -4710,7 +4710,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -4770,7 +4770,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -4794,7 +4794,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -4806,7 +4806,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -4814,7 +4814,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -4895,11 +4895,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -5055,7 +5055,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -5115,7 +5115,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -5139,7 +5139,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -5151,7 +5151,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -5159,7 +5159,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -5240,11 +5240,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -5440,7 +5440,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -5500,7 +5500,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -5524,7 +5524,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -5536,7 +5536,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -5544,7 +5544,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -5625,11 +5625,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -5793,7 +5793,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -5853,7 +5853,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -5877,7 +5877,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -5889,7 +5889,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -5897,7 +5897,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -5978,11 +5978,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -6142,7 +6142,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -6202,7 +6202,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -6226,7 +6226,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6238,7 +6238,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -6246,7 +6246,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": [
@@ -6336,11 +6336,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -6484,7 +6484,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -6544,7 +6544,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -6568,7 +6568,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6580,7 +6580,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -6588,7 +6588,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -6669,11 +6669,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -6829,7 +6829,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -6889,7 +6889,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -6913,7 +6913,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -6925,7 +6925,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -6933,7 +6933,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -7014,11 +7014,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -7146,7 +7146,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -7206,7 +7206,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -7230,7 +7230,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7242,7 +7242,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -7250,7 +7250,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": [
@@ -7270,7 +7270,7 @@
    "seo": {
     "title": {
      "en": "Privacy & Medical Disclaimer | Boston Pain Center",
-     "es": "Privacidad y descargo | Boston Pain Center"
+     "es": "Privacidad y aviso legal | Boston Pain Center"
     },
     "description": {
      "en": "Privacy notice and medical disclaimer.",
@@ -7280,7 +7280,7 @@
    "strings": [
     {
      "en": "Privacy & Medical Disclaimer | Boston Pain Center",
-     "es": "Privacidad y descargo | Boston Pain Center"
+     "es": "Privacidad y aviso legal | Boston Pain Center"
     },
     {
      "en": "Privacy notice and medical disclaimer.",
@@ -7340,11 +7340,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -7408,7 +7408,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "How we handle information — and what this site is",
@@ -7456,7 +7456,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -7516,7 +7516,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -7540,7 +7540,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7552,7 +7552,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -7560,7 +7560,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -7641,11 +7641,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -7865,7 +7865,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -7925,7 +7925,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -7949,7 +7949,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -7961,7 +7961,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -7969,7 +7969,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -8050,11 +8050,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -8226,7 +8226,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -8286,7 +8286,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -8310,7 +8310,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8322,7 +8322,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -8330,7 +8330,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -8411,11 +8411,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -8567,7 +8567,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -8627,7 +8627,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -8651,7 +8651,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8663,7 +8663,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -8671,7 +8671,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -8752,11 +8752,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -8880,7 +8880,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -8940,7 +8940,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -8964,7 +8964,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -8976,7 +8976,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -8984,7 +8984,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -9065,11 +9065,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -9225,7 +9225,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -9285,7 +9285,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -9309,7 +9309,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9321,7 +9321,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -9329,7 +9329,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -9410,11 +9410,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -9546,7 +9546,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -9606,7 +9606,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -9630,7 +9630,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9642,7 +9642,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -9650,7 +9650,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": []
@@ -9731,11 +9731,11 @@
     },
     {
      "en": "Regenerative",
-     "es": "Regenerativa"
+     "es": "Medicina regenerativa"
     },
     {
      "en": "Overview",
-     "es": "Resumen"
+     "es": "Vista general"
     },
     {
      "en": "PRP Therapy",
@@ -9835,7 +9835,7 @@
     },
     {
      "en": " or go to your nearest emergency department.",
-     "es": " o acuda al departamento de emergencias más cercano."
+     "es": " o acuda a la sala de emergencias más cercana."
     },
     {
      "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
@@ -9895,7 +9895,7 @@
     },
     {
      "en": "Practice",
-     "es": "Práctica"
+     "es": "La clínica"
     },
     {
      "en": "About",
@@ -9919,7 +9919,7 @@
     },
     {
      "en": "Privacy & Medical Disclaimer",
-     "es": "Privacidad y descargo médico"
+     "es": "Privacidad y aviso legal de responsabilidad médica"
     },
     {
      "en": "Follow us",
@@ -9931,7 +9931,7 @@
     },
     {
      "en": "Privacy & Disclaimer",
-     "es": "Privacidad y descargo"
+     "es": "Privacidad y aviso legal"
     },
     {
      "en": "Back Office",
@@ -9939,7 +9939,7 @@
     },
     {
      "en": "Educational content only — not medical advice.",
-     "es": "Contenido educativo únicamente — no es consejo médico."
+     "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
    "placeholders": [

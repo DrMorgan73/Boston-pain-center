@@ -37,8 +37,8 @@ NAV = [
         ('eddie', 'dr-eddie-feliz.html', 'Dr. Eddie Feliz', 'Dr. Eddie Feliz'),
     ]),
     ('pain', 'pain-management.html', 'Pain Management', 'Manejo del dolor', None),
-    ('regen', None, 'Regenerative', 'Regenerativa', [
-        ('regen-overview', 'regenerative-medicine.html', 'Overview', 'Resumen'),
+    ('regen', None, 'Regenerative', 'Medicina regenerativa', [
+        ('regen-overview', 'regenerative-medicine.html', 'Overview', 'Vista general'),
         ('prp', 'prp-therapy.html', 'PRP Therapy', 'Terapia PRP'),
         ('stem', 'stem-cell-therapy.html', 'Stem Cell Therapy', 'Terapia con células madre'),
         ('exosome', 'exosome-therapy.html', 'Exosome Therapy', 'Terapia con exosomas'),
@@ -122,7 +122,7 @@ def social_html():
             + ''.join(links) + '</div>')
 
 def footer_html():
-    return f'''<div class="emergency-strip" role="alert"><span data-en="Medical emergency? Call " data-es="¿Emergencia médica? Llame al ">¿Emergencia médica? Llame al </span><a href="tel:911">911</a><span data-en=" or go to your nearest emergency department." data-es=" o acuda al departamento de emergencias más cercano."> o acuda al departamento de emergencias más cercano.</span></div>
+    return f'''<div class="emergency-strip" role="alert"><span data-en="Medical emergency? Call " data-es="¿Emergencia médica? Llame al ">¿Emergencia médica? Llame al </span><a href="tel:911">911</a><span data-en=" or go to your nearest emergency department." data-es=" o acuda a la sala de emergencias más cercana."> o acuda a la sala de emergencias más cercana.</span></div>
 <footer class="site-footer"><div class="wrap">
   <div class="footer-grid">
     <div>
@@ -145,19 +145,19 @@ def footer_html():
       <li><a href="podcast.html" data-en="Podcast" data-es="Podcast">Podcast</a></li>
       <li><a href="video-tips.html" data-en="Daily Video Tips" data-es="Consejos diarios en video">Consejos diarios en video</a></li>
     </ul></div>
-    <div><h4 data-en="Practice" data-es="Práctica">Práctica</h4><ul>
+    <div><h4 data-en="Practice" data-es="La clínica">La clínica</h4><ul>
       <li><a href="about.html" data-en="About" data-es="Nosotros">Nosotros</a></li>
       <li><a href="dr-roberto-feliz.html" data-en="Dr. Roberto Feliz" data-es="Dr. Roberto Feliz">Dr. Roberto Feliz</a></li>
       <li><a href="dr-eddie-feliz.html" data-en="Dr. Eddie Feliz" data-es="Dr. Eddie Feliz">Dr. Eddie Feliz</a></li>
       <li><a href="professional-portal.html" data-en="Professional Portal" data-es="Portal profesional">Portal profesional</a></li>
       <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contacto</a></li>
-      <li><a href="privacy-disclaimer.html" data-en="Privacy &amp; Medical Disclaimer" data-es="Privacidad y descargo médico">Privacidad y descargo médico</a></li>
+      <li><a href="privacy-disclaimer.html" data-en="Privacy &amp; Medical Disclaimer" data-es="Privacidad y descargo de responsabilidad médica">Privacidad y descargo de responsabilidad médica</a></li>
     </ul></div>
   </div>
 {social_html()}
   <div class="footer-bottom">
     <span>© <span data-year></span> <span data-en="Boston Pain Center. All rights reserved." data-es="Boston Pain Center. Todos los derechos reservados.">Boston Pain Center. Todos los derechos reservados.</span></span>
-    <span><a href="privacy-disclaimer.html" data-en="Privacy &amp; Disclaimer" data-es="Privacidad y descargo">Privacidad y descargo</a> · <a href="/admin/login.html" data-en="Back Office" data-es="Oficina">Oficina</a> · <span data-en="Educational content only — not medical advice." data-es="Contenido educativo únicamente — no es consejo médico.">Contenido educativo únicamente — no es consejo médico.</span></span>
+    <span><a href="privacy-disclaimer.html" data-en="Privacy &amp; Disclaimer" data-es="Privacidad y aviso legal">Privacidad y aviso legal</a> · <a href="/admin/login.html" data-en="Back Office" data-es="Oficina">Oficina</a> · <span data-en="Educational content only — not medical advice." data-es="Contenido solo educativo: no sustituye el consejo médico.">Contenido solo educativo: no sustituye el consejo médico.</span></span>
   </div>
 </div></footer>'''
 
@@ -271,7 +271,7 @@ def build_index():
     centers = [
         ('pain-management.html', '🎯', 'Pain Management', 'Manejo del dolor',
          'Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.',
-         'Evaluación integral, cuidado intervencionista guiado por imagen y planes de tratamiento coordinados.'),
+         'Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados.'),
         ('regenerative-medicine.html', '🌱', 'Regenerative Medicine', 'Medicina regenerativa',
          'PRP, stem cell, exosome, and peptide education — with clear, honest regulatory guidance.',
          'Educación sobre PRP, células madre, exosomas y péptidos — con orientación regulatoria clara y honesta.'),
@@ -280,7 +280,7 @@ def build_index():
          'Evaluación y manejo especializados para el síndrome de dolor regional complejo.'),
         ('ketamine-infusion.html', '💧', 'Ketamine Infusion Center', 'Centro de infusión de ketamina',
          'Screened, monitored infusion care for selected pain and mood conditions.',
-         'Cuidado de infusión evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo.'),
+         'Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo.'),
     ]
     center_cards = '\n'.join(
         f'''<div class="card"><div class="icon-badge">{icon}</div><h3 data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=='es' else en)}</h3>
@@ -288,15 +288,15 @@ def build_index():
         <a class="card-link" href="{href}" data-en="Learn more →" data-es="Más información →">{'Más información →' if PAGE_LANG=='es' else 'Learn more →'}</a></div>'''
         for href, icon, en, es, den, des in centers)
     conditions = ['CRPS', 'Neuropathic pain', 'Spine disorders', 'Joint pain', 'Fibromyalgia', 'Migraine', 'Tendon injuries', 'Peripheral nerve pain']
-    conditions_es = ['CRPS', 'Dolor neuropático', 'Trastornos de la columna', 'Dolor articular', 'Fibromialgia', 'Migraña', 'Lesiones de tendones', 'Dolor de nervios periféricos']
+    conditions_es = ['CRPS', 'Dolor neuropático', 'Trastornos de la columna', 'Dolor articular', 'Fibromialgia', 'Migraña', 'Lesiones de tendones', 'Dolor en los nervios periféricos']
     cond_chips = '\n'.join(
         f'<span data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=="es" else en)}</span>' for en, es in zip(conditions, conditions_es))
     why = [
-        ('Evidence-based care', 'Atención basada en evidencia', 'Evaluation and treatment grounded in current clinical evidence.', 'Evaluación y tratamiento basados en la evidencia clínica actual.'),
-        ('Image-guided procedures', 'Procedimientos guiados por imagen', 'Precision techniques supported by imaging where appropriate.', 'Técnicas de precisión apoyadas por imagen cuando es apropiado.'),
-        ('Individualized plans', 'Planes individualizados', 'Care plans shaped around your history, goals, and response.', 'Planes de cuidado adaptados a su historial, objetivos y respuesta.'),
-        ('Infusion capability', 'Capacidad de infusión', 'A monitored infusion setting for selected therapies.', 'Un entorno de infusión monitoreado para terapias seleccionadas.'),
-        ('Coordinated care', 'Cuidado coordinado', 'Communication with your existing physicians and care team.', 'Comunicación con sus médicos actuales y su equipo de cuidado.'),
+        ('Evidence-based care', 'Atención basada en la evidencia', 'Evaluation and treatment grounded in current clinical evidence.', 'Evaluación y tratamiento basados en la evidencia clínica actual.'),
+        ('Image-guided procedures', 'Procedimientos guiados por imagen', 'Precision techniques supported by imaging where appropriate.', 'Técnicas de precisión, con apoyo de imágenes cuando corresponde.'),
+        ('Individualized plans', 'Planes individualizados', 'Care plans shaped around your history, goals, and response.', 'Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento.'),
+        ('Infusion capability', 'Infusiones monitoreadas', 'A monitored infusion setting for selected therapies.', 'Un espacio de infusión con monitoreo constante, para ciertas terapias.'),
+        ('Coordinated care', 'Atención coordinada', 'Communication with your existing physicians and care team.', 'Comunicación con sus médicos actuales y con su equipo de atención.'),
         ('Patient-centered experience', 'Experiencia centrada en el paciente', 'Clear explanations, unhurried visits, and bilingual care.', 'Explicaciones claras, visitas sin prisa y atención bilingüe.'),
     ]
     why_cards = '\n'.join(
@@ -309,7 +309,7 @@ def build_index():
   {t('Regenerate. Restore. Relieve.', 'Regenerar. Restaurar. Aliviar.', 'h1')}
   <div class="gold-rule"></div>
   {t('Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.',
-     'Manejo integral del dolor, medicina regenerativa y cuidado intervencionista — centrados en usted y sus objetivos.', 'p', 'lead')}
+     'Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos.', 'p', 'lead')}
   <div class="hero-ctas">
     <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a>
     <a class="btn btn-ghost-light" href="telehealth.html" data-en="Telehealth Visit" data-es="Visita por telesalud">{'Visita por telesalud' if PAGE_LANG=='es' else 'Telehealth Visit'}</a>
@@ -318,20 +318,20 @@ def build_index():
   <div class="hero-badges">
     <span data-en="Se habla español" data-es="Se habla español">Se habla español</span>
     <span data-en="Physician-led care" data-es="Atención dirigida por médicos">Atención dirigida por médicos</span>
-    <span data-en="In-person &amp; telehealth" data-es="Presencial y telesalud">Presencial y telesalud</span>
+    <span data-en="In-person &amp; telehealth" data-es="En persona y por telesalud">En persona y por telesalud</span>
   </div>
 </div></section>
 
 <section><div class="wrap">
   {t('Centers of Excellence', 'Centros de excelencia', 'span', 'eyebrow')}
-  {t('Specialized care, one roof', 'Cuidado especializado, un solo techo', 'h2')}
+  {t('Specialized care, one roof', 'Atención especializada bajo un mismo techo', 'h2')}
   <div class="gold-rule"></div>
   <div class="grid grid-4">{center_cards}</div>
 </div></section>
 
 <section class="section-alt"><div class="wrap">
   {t('Meet our physicians', 'Conozca a nuestros médicos', 'span', 'eyebrow')}
-  {t('Physician-led, patient-first', 'Dirigido por médicos, centrado en el paciente', 'h2')}
+  {t('Physician-led, patient-first', 'Atención dirigida por médicos, con el paciente primero', 'h2')}
   <div class="gold-rule"></div>
   <div class="grid grid-2">
     <div class="card doc-card"><img class="doc-photo" src="assets/images/roberto-feliz-portrait.jpg" alt="Dr. Roberto Feliz — Boston Pain Center">
@@ -350,12 +350,12 @@ def build_index():
 </div></section>
 
 <section><div class="wrap">
-  {t('Conditions we evaluate', 'Condiciones que evaluamos', 'span', 'eyebrow')}
-  {t('Where we may be able to help', 'Donde podemos ayudarle', 'h2')}
+  {t('Conditions we evaluate', 'Afecciones que evaluamos', 'span', 'eyebrow')}
+  {t('Where we may be able to help', 'En qué podemos ayudarle', 'h2')}
   <div class="gold-rule"></div>
   <div class="hero-badges" style="margin-top:0">{cond_chips}</div>
   {t('Not sure if your condition fits? A consultation is the right first step.',
-     '¿No está seguro de si su condición aplica? Una consulta es el primer paso correcto.', 'p', 'kbd-hint')}
+     '¿No sabe si su afección es de las que tratamos? Una consulta es el mejor primer paso.', 'p', 'kbd-hint')}
 </div></section>
 
 <section class="section-alt"><div class="wrap">
@@ -367,10 +367,10 @@ def build_index():
 
 <section><div class="wrap"><div class="two-col">
   <div class="card">
-    {t('Care from anywhere', 'Cuidado desde cualquier lugar', 'span', 'eyebrow')}
+    {t('Care from anywhere', 'Atención desde donde esté', 'span', 'eyebrow')}
     {t('Telehealth & second opinions', 'Telesalud y segundas opiniones', 'h3')}
     {t('Meet your physician by secure video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.',
-       'Reúnase con su médico por video seguro u obtenga una revisión independiente de su diagnóstico y opciones — dondequiera que esté, sujeto a licencia y ley aplicable.', 'p')}
+       'Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable.', 'p')}
     <div class="hero-ctas">
       <a class="btn btn-teal" href="telehealth.html" data-en="How Telehealth Works" data-es="Cómo funciona la telesalud">{'Cómo funciona la telesalud' if PAGE_LANG=='es' else 'How Telehealth Works'}</a>
       <a class="btn btn-outline" href="second-opinions.html" data-en="Request a Second Opinion" data-es="Solicitar una segunda opinión">{'Solicitar una segunda opinión' if PAGE_LANG=='es' else 'Request a Second Opinion'}</a>
@@ -380,16 +380,16 @@ def build_index():
     {t('Learn every week', 'Aprenda cada semana', 'span', 'eyebrow')}
     {t('Dr. Feliz Podcast & daily tips', 'Podcast del Dr. Feliz y consejos diarios', 'h3')}
     {t('A weekly podcast and short daily video tips with Dr. Roberto Feliz — plain-language education on pain, recovery, and regenerative medicine.',
-       'Un podcast semanal y consejos breves diarios en video con el Dr. Roberto Feliz — educación en lenguaje claro sobre dolor, recuperación y medicina regenerativa.', 'p')}
+       'Un podcast semanal y videos breves con consejos diarios del Dr. Roberto Feliz: explicaciones en lenguaje sencillo sobre el dolor, la recuperación y la medicina regenerativa.', 'p')}
     <div class="hero-ctas">
       <a class="btn btn-teal btn-sm" href="podcast.html" data-en="Listen" data-es="Escuchar">{'Escuchar' if PAGE_LANG=='es' else 'Listen'}</a>
       <a class="btn btn-outline btn-sm" href="video-tips.html" data-en="Daily Tips" data-es="Consejos diarios">{'Consejos diarios' if PAGE_LANG=='es' else 'Daily Tips'}</a>
     </div>
   </div>
 </div></div></section>
-{cta_band('Ready to take the first step?', '¿Listo para dar el primer paso?',
+{cta_band('Ready to take the first step?', 'Dé el primer paso',
           'Request a consultation or second opinion — including for international patients without insurance.',
-          'Solicite una consulta o segunda opinión — incluyendo para pacientes internacionales sin seguro.')}
+          'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.')}
 '''
     return page('Boston Pain Center | Regenerate. Restore. Relieve.',
                 'Boston Pain Center | Regenerar. Restaurar. Aliviar.', 'home', body,
@@ -1477,7 +1477,7 @@ def build_contact():
     <div class="ref-number">BPC-…</div></div></div>
 </div><div>
   <div class="card">{t('Prefer to request directly?', '¿Prefiere solicitar directamente?', 'h3')}
-  {t('Request a consultation or second opinion — including for international patients without insurance.', 'Solicite una consulta o segunda opinión — incluyendo para pacientes internacionales sin seguro.', 'p')}
+  {t('Request a consultation or second opinion — including for international patients without insurance.', 'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.', 'p')}
   <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a></div>
   <div class="card" style="margin-top:18px">{t('Hours', 'Horario', 'h3')}
   {t('Monday–Friday 9:00 AM – 5:00 PM · Saturday 9:00 AM – 1:00 PM · Sunday closed', 'Lunes a viernes 9:00 AM – 5:00 PM · Sábado 9:00 AM – 1:00 PM · Domingo cerrado', 'p')}</div>
