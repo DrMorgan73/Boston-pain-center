@@ -28,11 +28,11 @@
    "es": "Boston Pain Center — Boston, Massachusetts"
   },
   "h1": {
-   "en": "Regenerate. Restore. Relieve.",
+   "en": "Pain care in Hyde Park, Boston",
    "es": "Regenerar. Restaurar. Aliviar."
   },
   "lead": {
-   "en": "Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.",
+   "en": "If pain is running your days, come in and talk with a physician about what can actually be done. We offer interventional procedures and regenerative options, and we will be straight with you about both.",
    "es": "Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos."
   },
   "ctas": [
@@ -81,7 +81,7 @@
     "es": "Manejo del dolor"
    },
    "desc": {
-    "en": "Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.",
+    "en": "We start by finding out where the pain is coming from. If a procedure makes sense, imaging helps us place it accurately, and we keep your other doctors in the loop.",
     "es": "Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados."
    },
    "href": "pain-management.html"
@@ -93,7 +93,7 @@
     "es": "Medicina regenerativa"
    },
    "desc": {
-    "en": "PRP, stem cell, exosome, and peptide education — with clear, honest regulatory guidance.",
+    "en": "Plain answers about PRP, stem cells, exosomes, and peptides, including what the rules allow and what is still unproven.",
     "es": "Educación sobre PRP, células madre, exosomas y péptidos — con orientación regulatoria clara y honesta."
    },
    "href": "regenerative-medicine.html"
@@ -105,7 +105,7 @@
     "es": "Centro de CRPS"
    },
    "desc": {
-    "en": "Specialized evaluation and management for complex regional pain syndrome.",
+    "en": "CRPS needs time and a careful exam. That is what this clinic within the clinic is for.",
     "es": "Evaluación y manejo especializados para el síndrome de dolor regional complejo."
    },
    "href": "crps-center.html"
@@ -117,7 +117,7 @@
     "es": "Centro de infusión de ketamina"
    },
    "desc": {
-    "en": "Screened, monitored infusion care for selected pain and mood conditions.",
+    "en": "Infusions for certain pain and mood conditions, after screening, with monitoring the whole time you are here.",
     "es": "Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo."
    },
    "href": "ketamine-infusion.html"
@@ -555,7 +555,7 @@
      "es": "Consulta de paciente nuevo"
     },
     "desc": {
-     "en": "Comprehensive first visit: history, evaluation, and a personalized care plan.",
+     "en": "A first visit that takes the time it needs: your history, an evaluation, and a plan built around you.",
      "es": "Primera visita integral: historial, evaluación y un plan de cuidado personalizado."
     }
    },
@@ -566,7 +566,7 @@
      "es": "Segunda opinión"
     },
     "desc": {
-     "en": "Independent review of your diagnosis and treatment options.",
+     "en": "An independent look at your diagnosis and your treatment options.",
      "es": "Revisión independiente de su diagnóstico y opciones de tratamiento."
     }
    },
@@ -590,7 +590,7 @@
    "es": "Asistente de Boston Pain Center"
   },
   "greeting": {
-   "en": "Hello! I am the Boston Pain Center visitor assistant. I can answer questions about our services, telehealth, second opinions, and how to request a consultation — in English or Spanish. Use the EN/ES toggle at the top of the site to switch my language too. What would you like to know?",
+   "en": "Hello. I am the Boston Pain Center visitor assistant. Ask me about our services, telehealth, second opinions, or how to request a consultation. I work in English and Spanish; use the EN/ES toggle at the top of the site to switch me. What would you like to know?",
    "es": "¡Hola! Soy el asistente de Boston Pain Center. Puedo responder preguntas sobre nuestros servicios, telesalud, segundas opiniones y cómo solicitar una consulta — en inglés o español. Use el botón EN/ES en la parte superior del sitio para cambiar mi idioma también. ¿Qué desea saber?"
   }
  },
@@ -781,7 +781,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -881,7 +881,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -896,7 +896,7 @@
      "es": "Nosotros | Boston Pain Center"
     },
     "description": {
-     "en": "Mission, philosophy, and care model of Boston Pain Center.",
+     "en": "How Boston Pain Center works: careful evaluation, honest guidance, and care in English and Spanish.",
      "es": "Misión, filosofía y modelo de cuidado de Boston Pain Center."
     }
    },
@@ -906,7 +906,7 @@
      "es": "Nosotros | Boston Pain Center"
     },
     {
-     "en": "Mission, philosophy, and care model of Boston Pain Center.",
+     "en": "How Boston Pain Center works: careful evaluation, honest guidance, and care in English and Spanish.",
      "es": "Misión, filosofía y modelo de cuidado de Boston Pain Center."
     },
     {
@@ -1034,11 +1034,11 @@
      "es": "Sobre Boston Pain Center"
     },
     {
-     "en": "Care built around the person, not just the pain",
+     "en": "We treat the person, not only the pain",
      "es": "Cuidado centrado en la persona, no solo en el dolor"
     },
     {
-     "en": "Our mission is simple: evaluate carefully, guide honestly, and coordinate care for people living with pain.",
+     "en": "People come to us because pain has narrowed their lives. Our job is to examine carefully, say honestly what may help, and keep the rest of your care team informed.",
      "es": "Nuestra misión es clara: evaluación cuidadosa, orientación honesta y cuidado coordinado para personas que viven con dolor."
     },
     {
@@ -1050,11 +1050,11 @@
      "es": "Escuchar primero. Luego planificar."
     },
     {
-     "en": "Pain is personal. Two people can share a diagnosis and live it very differently — so we start by listening. Your history, your goals, what has helped before and what has not: all of that shapes what follows.",
+     "en": "Two people can carry the same diagnosis and live with it very differently. One cannot sleep. The other cannot work. So the first visit is mostly listening: your history, what you have already tried, and what you need your body to do again.",
      "es": "El dolor es personal. Dos personas con el mismo diagnóstico pueden tener experiencias muy diferentes — por eso comenzamos escuchando. Su historial, sus objetivos y su respuesta a tratamientos previos dan forma a todo lo que sigue."
     },
     {
-     "en": "From there, your physician builds a plan with you. It may combine interventional procedures, regenerative options, infusion therapy, rehabilitation, and careful medication use — always explained in plain language, in English or Spanish.",
+     "en": "Then your physician builds a plan with you. Depending on the case, that might mean a procedure, a regenerative option, infusion therapy, rehabilitation, medication, or some combination. Whatever we propose, we explain it in plain language, in English or Spanish, before you decide.",
      "es": "A partir de ahí, su médico elabora un plan que puede combinar procedimientos intervencionistas, opciones regenerativas, terapia de infusión, coordinación de rehabilitación y manejo de medicamentos — siempre explicado en lenguaje claro, en inglés o español."
     },
     {
@@ -1062,19 +1062,19 @@
      "es": "Nuestro modelo de cuidado"
     },
     {
-     "en": "1. Comprehensive evaluation — history, examination, and review of prior imaging and records.",
+     "en": "1. A full evaluation. We take your history, examine you, and read your prior imaging and records.",
      "es": "1. Evaluación integral — historial, examen y revisión de imágenes y registros previos."
     },
     {
-     "en": "2. Plain-language diagnosis — what we found and what it means for you.",
+     "en": "2. A diagnosis in plain words: what we found, and what it means for your daily life.",
      "es": "2. Diagnóstico en lenguaje claro — lo que encontramos y lo que significa para usted."
     },
     {
-     "en": "3. Individualized plan — options, benefits, risks, and alternatives discussed openly.",
+     "en": "3. Your options, laid out openly, with benefits, risks, and the alternatives, including doing nothing for now.",
      "es": "3. Plan individualizado — opciones, beneficios, riesgos y alternativas discutidos abiertamente."
     },
     {
-     "en": "4. Coordinated follow-through — we stay in communication with your care team.",
+     "en": "4. Follow-through. We stay in touch with your other doctors and adjust the plan as you respond.",
      "es": "4. Seguimiento coordinado — nos mantenemos en comunicación con su equipo de cuidado."
     },
     {
@@ -1090,7 +1090,7 @@
      "es": "Orientación honesta"
     },
     {
-     "en": "If a treatment is unlikely to help you, we will say so — and explain what might.",
+     "en": "If we think a treatment is unlikely to help you, we will say so, and we will talk about what might.",
      "es": "Si es poco probable que un tratamiento le ayude, se lo diremos — y le explicaremos qué podría ayudar."
     },
     {
@@ -1098,7 +1098,7 @@
      "es": "Sin promesas de resultados"
     },
     {
-     "en": "Medicine has uncertainties. We talk about realistic expectations — never guarantees.",
+     "en": "No honest physician can guarantee a result. We would rather set expectations you can plan around.",
      "es": "La medicina tiene incertidumbres. Discutimos expectativas realistas, nunca garantías."
     },
     {
@@ -1106,15 +1106,15 @@
      "es": "Atención bilingüe"
     },
     {
-     "en": "Full care in English and Spanish. Understanding your plan matters.",
+     "en": "Everything here happens in English or Spanish, from the front desk to the procedure room. You should never leave unsure of what was said.",
      "es": "Atención completa en inglés y español — porque entender su plan es importante."
     },
     {
-     "en": "Meet the physicians behind the mission",
+     "en": "Meet the physicians",
      "es": "Conozca a los médicos detrás de la misión"
     },
     {
-     "en": "Care led by physicians.",
+     "en": "Your care here is led by physicians, not handed off.",
      "es": "Atención dirigida por médicos, con perfiles publicados después de la verificación."
     },
     {
@@ -1134,7 +1134,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -1234,7 +1234,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -1631,7 +1631,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -1731,7 +1731,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -1746,7 +1746,7 @@
      "es": "Solicitar una consulta | Boston Pain Center"
     },
     "description": {
-     "en": "Request a consultation or second opinion — for local and international patients, including those without insurance.",
+     "en": "Request a consultation or a second opinion. Local and international patients, including people without insurance.",
      "es": "Solicite una consulta o segunda opinión — para pacientes locales e internacionales, incluyendo quienes no tienen seguro."
     }
    },
@@ -1756,7 +1756,7 @@
      "es": "Solicitar una consulta | Boston Pain Center"
     },
     {
-     "en": "Request a consultation or second opinion — for local and international patients, including those without insurance.",
+     "en": "Request a consultation or a second opinion. Local and international patients, including people without insurance.",
      "es": "Solicite una consulta o segunda opinión — para pacientes locales e internacionales, incluyendo quienes no tienen seguro."
     },
     {
@@ -2000,7 +2000,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -2100,7 +2100,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -2120,7 +2120,7 @@
      "es": "Contacto | Boston Pain Center"
     },
     "description": {
-     "en": "Contact Boston Pain Center — call, visit, or send an inquiry.",
+     "en": "Contact Boston Pain Center in Hyde Park, Boston. Phone, address, hours, and directions.",
      "es": "Contacte a Boston Pain Center — llame, visítenos o envíe una consulta."
     }
    },
@@ -2130,7 +2130,7 @@
      "es": "Contacto | Boston Pain Center"
     },
     {
-     "en": "Contact Boston Pain Center — call, visit, or send an inquiry.",
+     "en": "Contact Boston Pain Center in Hyde Park, Boston. Phone, address, hours, and directions.",
      "es": "Contacte a Boston Pain Center — llame, visítenos o envíe una consulta."
     },
     {
@@ -2258,11 +2258,11 @@
      "es": "Contacto"
     },
     {
-     "en": "We are here to help",
+     "en": "Talk to us",
      "es": "Estamos aquí para ayudarle"
     },
     {
-     "en": "Call, write, or send an inquiry — in English or Spanish.",
+     "en": "Call, write, or send an inquiry. English or Spanish, whichever you prefer.",
      "es": "Llámenos, escríbanos o envíe una consulta — en inglés o español."
     },
     {
@@ -2270,7 +2270,7 @@
      "es": "Llámenos"
     },
     {
-     "en": "Call us — we are here to help.",
+     "en": "We answer in English and Spanish.",
      "es": "Llámenos — estamos para ayudarle."
     },
     {
@@ -2398,7 +2398,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -2498,7 +2498,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -2518,7 +2518,7 @@
      "es": "Centro de CRPS | Boston Pain Center"
     },
     "description": {
-     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
+     "en": "CRPS care in Boston: clinical diagnosis, coordinated treatment, second opinions, and a printable preparation checklist.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     }
    },
@@ -2528,7 +2528,7 @@
      "es": "Centro de CRPS | Boston Pain Center"
     },
     {
-     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
+     "en": "CRPS care in Boston: clinical diagnosis, coordinated treatment, second opinions, and a printable preparation checklist.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     },
     {
@@ -2660,7 +2660,7 @@
      "es": "Centro de CRPS"
     },
     {
-     "en": "Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.",
+     "en": "Evaluation and care for complex regional pain syndrome, a condition that is often misunderstood and deserves focused attention.",
      "es": "Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada."
     },
     {
@@ -2668,7 +2668,7 @@
      "es": "Reconociendo el CRPS"
     },
     {
-     "en": "CRPS often follows an injury or surgery, with pain disproportionate to the event — plus changes in skin color or temperature, swelling, sweating, or movement difficulty in the affected limb.",
+     "en": "CRPS often starts after an injury or surgery, but the pain is far out of proportion to what happened. The limb may change color or temperature, swell, sweat differently, or become hard to move.",
      "es": "El CRPS a menudo sigue a una lesión o cirugía, con un dolor desproporcionado al evento — además de cambios en el color o la temperatura de la piel, hinchazón, sudoración o dificultad de movimiento en la extremidad afectada."
     },
     {
@@ -2676,15 +2676,15 @@
      "es": "Cómo evaluamos"
     },
     {
-     "en": "Diagnosis is clinical. We take a careful history, examine you, and rule out other causes — and we review your prior records and imaging to see the full picture.",
+     "en": "There is no single test for CRPS. Diagnosis is clinical, so we take a careful history, examine you, rule out other causes, and read your prior records and imaging to see the full picture.",
      "es": "El diagnóstico es clínico, apoyado por un historial cuidadoso, examen y exclusión de otras causas. Revisamos registros e imágenes previas para construir el panorama completo."
     },
     {
-     "en": "Coordinated management",
+     "en": "How treatment is organized",
      "es": "Manejo coordinado"
     },
     {
-     "en": "Care may combine interventional options, rehabilitation coordination, medication stewardship, and — where fitting — infusion or regenerative evaluation. Plans are individualized and reassessed over time.",
+     "en": "Treatment may combine interventional options, rehabilitation, careful medication use, and, where it fits, infusion or regenerative evaluation. Plans are built for the individual and reassessed over time.",
      "es": "El cuidado puede combinar opciones intervencionistas, coordinación de rehabilitación, manejo de medicamentos y — cuando corresponda — evaluación de infusión o regenerativa. Los planes son individualizados y se reevalúan en el tiempo."
     },
     {
@@ -2692,7 +2692,7 @@
      "es": "Segundas opiniones bienvenidas"
     },
     {
-     "en": "CRPS is complex. A fresh review can help. We offer structured second opinions for patients, physicians, and international cases.",
+     "en": "CRPS is complex, and a fresh review can help. We offer second opinions for patients, for physicians, and for international cases.",
      "es": "El CRPS es complejo y una revisión nueva puede ayudar. Ofrecemos revisiones estructuradas de segunda opinión para pacientes, médicos y casos internacionales."
     },
     {
@@ -2712,7 +2712,7 @@
      "es": "¿El CRPS tiene cura?"
     },
     {
-     "en": "There is no single cure. But early, coordinated care can improve function and ease pain for many people. We set goals that are realistic — and measurable.",
+     "en": "There is no single cure. Early, coordinated care can still improve function and ease pain for many people, and we set goals that are realistic and measurable.",
      "es": "No existe una cura única, pero el cuidado temprano y coordinado puede mejorar la función y reducir el dolor en muchos pacientes. Nos enfocamos en objetivos realistas y medibles."
     },
     {
@@ -2720,7 +2720,7 @@
      "es": "¿Qué debo llevar?"
     },
     {
-     "en": "Our preparation checklist below covers records, imaging, medication lists, and symptom notes that make your evaluation more productive.",
+     "en": "Our checklist below covers the records, imaging, medication lists, and symptom notes that make your evaluation more productive.",
      "es": "Nuestra lista de verificación a continuación cubre registros, imágenes, listas de medicamentos y notas de síntomas que hacen su evaluación más productiva."
     },
     {
@@ -2728,7 +2728,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "Living with CRPS, or told you might have it? Come in with your records and let us look at the whole picture. Second opinions for international patients are welcome too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -2744,7 +2744,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "CRPS care here starts with a careful in-person evaluation. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -2756,7 +2756,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -2856,7 +2856,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -3085,7 +3085,7 @@
      "es": "Agendar con Dr. Eddie Feliz"
     },
     {
-     "en": "Consultations are available in person and by telehealth, where appropriate.",
+     "en": "You can be seen in person, or by telehealth when that fits your case.",
      "es": "Consultas disponibles en persona y por telesalud, cuando sea apropiado."
     },
     {
@@ -3109,7 +3109,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -3209,7 +3209,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -3398,7 +3398,7 @@
      "es": "Intereses clínicos"
     },
     {
-     "en": "Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.",
+     "en": "Outside the clinic, Dr. Feliz hosts the weekly Dr. Feliz Podcast and records the daily video tips.",
      "es": "Se publican después de la verificación. El Dr. Feliz presenta el podcast semanal Dr. Feliz y la serie diaria de consejos en video."
     },
     {
@@ -3422,7 +3422,7 @@
      "es": "Medios y educación"
     },
     {
-     "en": "Weekly podcast host and daily video tips educator — new content every week.",
+     "en": "He hosts the weekly podcast and the daily video tips, with new content every week.",
      "es": "Presentador del podcast semanal y educador de los consejos diarios en video — contenido nuevo cada semana."
     },
     {
@@ -3434,7 +3434,7 @@
      "es": "Agendar con Dr. Roberto Feliz"
     },
     {
-     "en": "Consultations are available in person and by telehealth, where appropriate.",
+     "en": "You can be seen in person, or by telehealth when that fits your case.",
      "es": "Consultas disponibles en persona y por telesalud, cuando sea apropiado."
     },
     {
@@ -3458,7 +3458,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -3558,7 +3558,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -3573,7 +3573,7 @@
      "es": "Terapia con exosomas | Boston Pain Center"
     },
     "description": {
-     "en": "Exosomes are tiny messengers between cells — an emerging, investigational area of regenerative science we explain with care.",
+     "en": "Exosomes explained: what these cell messengers are, why treatment use is still investigational, and how regulation applies.",
      "es": "Los exosomas son pequeños mensajeros entre células — un área emergente y de investigación de la ciencia regenerativa que explicamos con cuidado."
     }
    },
@@ -3583,7 +3583,7 @@
      "es": "Terapia con exosomas | Boston Pain Center"
     },
     {
-     "en": "Exosomes are tiny messengers between cells — an emerging, investigational area of regenerative science we explain with care.",
+     "en": "Exosomes explained: what these cell messengers are, why treatment use is still investigational, and how regulation applies.",
      "es": "Los exosomas son pequeños mensajeros entre células — un área emergente y de investigación de la ciencia regenerativa que explicamos con cuidado."
     },
     {
@@ -3715,7 +3715,7 @@
      "es": "Terapia con exosomas"
     },
     {
-     "en": "Exosomes are tiny messengers between cells — an emerging, investigational area of regenerative science we explain with care.",
+     "en": "Exosomes are tiny messengers that cells use to signal each other. As a treatment area, this is new and investigational, and we explain it that way.",
      "es": "Los exosomas son pequeños mensajeros entre células — un área emergente y de investigación de la ciencia regenerativa que explicamos con cuidado."
     },
     {
@@ -3731,15 +3731,15 @@
      "es": "Qué son los exosomas"
     },
     {
-     "en": "Exosomes are nano-sized vesicles released by cells that carry signals involved in communication and repair processes. Research interest is growing rapidly.",
+     "en": "Exosomes are nano-sized vesicles released by cells. They carry signals involved in communication and repair, and research interest in them is growing fast.",
      "es": "Los exosomas son vesículas de tamaño nanométrico liberadas por las células que transportan señales involucradas en procesos de comunicación y reparación. El interés de la investigación crece rápidamente."
     },
     {
-     "en": "An investigational landscape",
+     "en": "Still investigational",
      "es": "Un panorama de investigación"
     },
     {
-     "en": "Evidence is early and evolving, and regulatory frameworks are still developing. We give you a candid picture of what is known — and what is not.",
+     "en": "The evidence is early and still evolving, and the regulatory frameworks are developing too. We give you a candid picture of what is known and what is not.",
      "es": "La evidencia es temprana y está en evolución, y los marcos regulatorios aún se están desarrollando. Le ofrecemos una imagen sincera de lo que se sabe — y lo que no."
     },
     {
@@ -3747,7 +3747,7 @@
      "es": "Primero la evaluación médica"
     },
     {
-     "en": "Any exosome-related discussion at Boston Pain Center begins with careful physician evaluation and follows applicable regulations.",
+     "en": "Any conversation about exosomes here begins with a careful physician evaluation, and it follows the regulations that apply.",
      "es": "Cualquier discusión relacionada con exosomas en Boston Pain Center comienza con una cuidadosa evaluación médica y sigue las regulaciones aplicables."
     },
     {
@@ -3759,7 +3759,7 @@
      "es": "¿Los tratamientos con exosomas están probados?"
     },
     {
-     "en": "No — this remains an investigational area. We discuss the current state of evidence openly so you can make an informed decision.",
+     "en": "No. This remains an investigational area. We discuss the current evidence openly so you can make an informed decision.",
      "es": "No — sigue siendo un área de investigación. Discutimos abiertamente el estado actual de la evidencia para que pueda tomar una decisión informada."
     },
     {
@@ -3767,7 +3767,7 @@
      "es": "¿Es legal?"
     },
     {
-     "en": "Regulations are evolving. We proceed only within applicable law and after individualized physician assessment.",
+     "en": "The regulations are evolving. We proceed only within applicable law, and only after an individual physician assessment.",
      "es": "Las regulaciones están en evolución. Procedemos solo dentro de la ley aplicable y después de una evaluación médica individualizada."
     },
     {
@@ -3775,7 +3775,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "If you have read claims about exosomes elsewhere, bring them in. We will go through what is known and what is not, and international second opinions are welcome.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -3791,7 +3791,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "Exosome discussions here start with a physician evaluation, never with a sale. This page is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -3803,7 +3803,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -3903,7 +3903,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -3914,21 +3914,21 @@
    "enabled": true,
    "seo": {
     "title": {
-     "en": "Boston Pain Center | Regenerate. Restore. Relieve.",
+     "en": "Boston Pain Center | Pain care in Hyde Park, Boston",
      "es": "Boston Pain Center | Regenerar. Restaurar. Aliviar."
     },
     "description": {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, MA. Request a consultation or second opinion online.",
+     "en": "Boston Pain Center in Hyde Park, Boston: physician-led pain management, regenerative medicine, telehealth, and second opinions in English and Spanish.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, MA. Solicite una consulta o segunda opinión en línea."
     }
    },
    "strings": [
     {
-     "en": "Boston Pain Center | Regenerate. Restore. Relieve.",
+     "en": "Boston Pain Center | Pain care in Hyde Park, Boston",
      "es": "Boston Pain Center | Regenerar. Restaurar. Aliviar."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, MA. Request a consultation or second opinion online.",
+     "en": "Boston Pain Center in Hyde Park, Boston: physician-led pain management, regenerative medicine, telehealth, and second opinions in English and Spanish.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, MA. Solicite una consulta o segunda opinión en línea."
     },
     {
@@ -4052,11 +4052,11 @@
      "es": "Boston Pain Center — Boston, Massachusetts"
     },
     {
-     "en": "Regenerate. Restore. Relieve.",
+     "en": "Pain care in Hyde Park, Boston",
      "es": "Regenerar. Restaurar. Aliviar."
     },
     {
-     "en": "Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.",
+     "en": "If pain is running your days, come in and talk with a physician about what can actually be done. We offer interventional procedures and regenerative options, and we will be straight with you about both.",
      "es": "Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos."
     },
     {
@@ -4084,11 +4084,11 @@
      "es": "En persona y por telesalud"
     },
     {
-     "en": "Centers of Excellence",
+     "en": "What we do here",
      "es": "Centros de excelencia"
     },
     {
-     "en": "Specialized care, one roof",
+     "en": "Four areas of care, one clinic",
      "es": "Atención especializada bajo un mismo techo"
     },
     {
@@ -4096,7 +4096,7 @@
      "es": "Manejo del dolor"
     },
     {
-     "en": "Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.",
+     "en": "We start by finding out where the pain is coming from. If a procedure makes sense, imaging helps us place it accurately, and we keep your other doctors in the loop.",
      "es": "Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados."
     },
     {
@@ -4108,7 +4108,7 @@
      "es": "Medicina regenerativa"
     },
     {
-     "en": "PRP, stem cell, exosome, and peptide education — with clear, honest regulatory guidance.",
+     "en": "Plain answers about PRP, stem cells, exosomes, and peptides, including what the rules allow and what is still unproven.",
      "es": "Educación sobre PRP, células madre, exosomas y péptidos — con orientación regulatoria clara y honesta."
     },
     {
@@ -4120,7 +4120,7 @@
      "es": "Centro de CRPS"
     },
     {
-     "en": "Specialized evaluation and management for complex regional pain syndrome.",
+     "en": "CRPS needs time and a careful exam. That is what this clinic within the clinic is for.",
      "es": "Evaluación y manejo especializados para el síndrome de dolor regional complejo."
     },
     {
@@ -4132,7 +4132,7 @@
      "es": "Centro de infusión de ketamina"
     },
     {
-     "en": "Screened, monitored infusion care for selected pain and mood conditions.",
+     "en": "Infusions for certain pain and mood conditions, after screening, with monitoring the whole time you are here.",
      "es": "Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo."
     },
     {
@@ -4144,7 +4144,7 @@
      "es": "Conozca a nuestros médicos"
     },
     {
-     "en": "Physician-led, patient-first",
+     "en": "You will see a physician",
      "es": "Atención dirigida por médicos, con el paciente primero"
     },
     {
@@ -4184,7 +4184,7 @@
      "es": "Afecciones que evaluamos"
     },
     {
-     "en": "Where we may be able to help",
+     "en": "Problems people bring to us",
      "es": "En qué podemos ayudarle"
     },
     {
@@ -4220,7 +4220,7 @@
      "es": "Dolor en los nervios periféricos"
     },
     {
-     "en": "Not sure if your condition fits? A consultation is the right first step.",
+     "en": "Not on this list? It may still belong here. A consultation is how we find out.",
      "es": "¿No sabe si su afección es de las que tratamos? Una consulta es el mejor primer paso."
     },
     {
@@ -4228,15 +4228,15 @@
      "es": "Por qué Boston Pain Center"
     },
     {
-     "en": "A careful, coordinated approach",
+     "en": "How we work",
      "es": "Un enfoque cuidadoso y coordinado"
     },
     {
-     "en": "Evidence-based care",
+     "en": "Care based on evidence",
      "es": "Atención basada en la evidencia"
     },
     {
-     "en": "Evaluation and treatment grounded in current clinical evidence.",
+     "en": "We use treatments the current evidence supports, and we will tell you when it does not.",
      "es": "Evaluación y tratamiento basados en la evidencia clínica actual."
     },
     {
@@ -4244,15 +4244,15 @@
      "es": "Procedimientos guiados por imagen"
     },
     {
-     "en": "Precision techniques supported by imaging where appropriate.",
+     "en": "When a needle needs to go somewhere exact, we use imaging to guide it.",
      "es": "Técnicas de precisión, con apoyo de imágenes cuando corresponde."
     },
     {
-     "en": "Individualized plans",
+     "en": "A plan that fits you",
      "es": "Planes individualizados"
     },
     {
-     "en": "Care plans shaped around your history, goals, and response.",
+     "en": "Your history matters here, and so does what you want to get back to doing. If something is not working, the plan changes.",
      "es": "Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento."
     },
     {
@@ -4260,27 +4260,27 @@
      "es": "Infusiones monitoreadas"
     },
     {
-     "en": "A monitored infusion setting for selected therapies.",
+     "en": "Some therapies need watching. Our infusion area is set up for that.",
      "es": "Un espacio de infusión con monitoreo constante, para ciertas terapias."
     },
     {
-     "en": "Coordinated care",
+     "en": "We talk to your other doctors",
      "es": "Atención coordinada"
     },
     {
-     "en": "Communication with your existing physicians and care team.",
+     "en": "With your permission, we share notes with the physicians and therapists already treating you, so nobody is working blind.",
      "es": "Comunicación con sus médicos actuales y con su equipo de atención."
     },
     {
-     "en": "Patient-centered experience",
+     "en": "Visits that are not rushed",
      "es": "Experiencia centrada en el paciente"
     },
     {
-     "en": "Clear explanations, unhurried visits, and bilingual care.",
+     "en": "We explain things in plain English or Spanish, and we leave time for your questions.",
      "es": "Explicaciones claras, visitas sin prisa y atención bilingüe."
     },
     {
-     "en": "Care from anywhere",
+     "en": "If you cannot come in",
      "es": "Atención desde donde esté"
     },
     {
@@ -4288,7 +4288,7 @@
      "es": "Telesalud y segundas opiniones"
     },
     {
-     "en": "Meet your physician by video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.",
+     "en": "A video visit can work for a consultation or a second look at your records. Where you live and where the physician is licensed both matter, so we check that first.",
      "es": "Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable."
     },
     {
@@ -4300,7 +4300,7 @@
      "es": "Solicitar una segunda opinión"
     },
     {
-     "en": "Learn every week",
+     "en": "Between visits",
      "es": "Aprenda cada semana"
     },
     {
@@ -4308,7 +4308,7 @@
      "es": "Podcast del Dr. Feliz y consejos diarios"
     },
     {
-     "en": "A weekly podcast and short daily video tips with Dr. Roberto Feliz — plain-language education on pain, recovery, and regenerative medicine.",
+     "en": "Dr. Roberto Feliz records a weekly podcast and short daily video tips. They are meant to be useful, not technical: pain, recovery, and regenerative medicine in ordinary words.",
      "es": "Un podcast semanal y videos breves con consejos diarios del Dr. Roberto Feliz: explicaciones en lenguaje sencillo sobre el dolor, la recuperación y la medicina regenerativa."
     },
     {
@@ -4320,7 +4320,7 @@
      "es": "Consejos diarios"
     },
     {
-     "en": "Ready to take the first step?",
+     "en": "Not sure where to start?",
      "es": "Dé el primer paso"
     },
     {
@@ -4344,7 +4344,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -4444,7 +4444,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -4459,7 +4459,7 @@
      "es": "Centro de infusión de ketamina | Boston Pain Center"
     },
     "description": {
-     "en": "Screened, monitored ketamine infusion care for selected pain and mood conditions — with safety protocols at every step.",
+     "en": "Ketamine infusion center in Boston: screening, monitored sessions, off-label use for selected pain and mood conditions, and aftercare.",
      "es": "Cuidado de infusión de ketamina evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo — con protocolos de seguridad en cada paso."
     }
    },
@@ -4469,7 +4469,7 @@
      "es": "Centro de infusión de ketamina | Boston Pain Center"
     },
     {
-     "en": "Screened, monitored ketamine infusion care for selected pain and mood conditions — with safety protocols at every step.",
+     "en": "Ketamine infusion center in Boston: screening, monitored sessions, off-label use for selected pain and mood conditions, and aftercare.",
      "es": "Cuidado de infusión de ketamina evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo — con protocolos de seguridad en cada paso."
     },
     {
@@ -4601,7 +4601,7 @@
      "es": "Centro de infusión de ketamina"
     },
     {
-     "en": "Screened, monitored ketamine infusion care for selected pain and mood conditions — with safety protocols at every step.",
+     "en": "Ketamine infusions for selected pain and mood conditions, with screening before and monitoring throughout.",
      "es": "Cuidado de infusión de ketamina evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo — con protocolos de seguridad en cada paso."
     },
     {
@@ -4617,7 +4617,7 @@
      "es": "Primero la evaluación"
     },
     {
-     "en": "It starts with a thorough medical and psychiatric screening, to determine whether infusion therapy is appropriate — and safe — for you.",
+     "en": "It starts with screening, medical and psychiatric, to decide whether infusion therapy is appropriate for you and safe for you. Both questions matter.",
      "es": "La candidatura comienza con una evaluación médica y psiquiátrica exhaustiva para determinar si la terapia de infusión es apropiada y segura para usted."
     },
     {
@@ -4625,23 +4625,23 @@
      "es": "Un entorno monitoreado"
     },
     {
-     "en": "Infusions take place in a clinical setting with vital-sign monitoring and physician oversight throughout the session.",
+     "en": "Infusions happen in a clinical setting. Your vital signs are monitored and a physician oversees the session from start to finish.",
      "es": "Las infusiones se realizan en un entorno clínico con monitoreo de signos vitales y supervisión médica durante toda la sesión."
     },
     {
-     "en": "Selected indications",
+     "en": "Who it is discussed for",
      "es": "Indicaciones seleccionadas"
     },
     {
-     "en": "Ketamine infusion is discussed for certain chronic pain and mood conditions, as an off-label use, when prior approaches have been inadequate — a decision made carefully with your physician.",
+     "en": "Ketamine infusion is discussed for certain chronic pain and mood conditions, as an off-label use, usually when earlier approaches have not been enough. It is a decision made carefully, with your physician.",
      "es": "La infusión de ketamina se discute para ciertas condiciones crónicas de dolor y del estado de ánimo, como uso fuera de indicación, cuando los enfoques previos han sido inadecuados — una decisión tomada con cuidado junto a su médico."
     },
     {
-     "en": "Ongoing assessment",
+     "en": "We keep checking",
      "es": "Evaluación continua"
     },
     {
-     "en": "Response is reassessed over time, and the plan is adjusted — or stopped — based on benefit, side effects, and your goals.",
+     "en": "We reassess your response over time. The plan gets adjusted, or stopped, based on benefit, side effects, and your goals.",
      "es": "La respuesta se reevalúa en el tiempo, y el plan se ajusta — o se detiene — según el beneficio, los efectos secundarios y sus objetivos."
     },
     {
@@ -4661,7 +4661,7 @@
      "es": "¿Es seguro el tratamiento con ketamina?"
     },
     {
-     "en": "When screened and monitored appropriately, ketamine infusion has an established safety record in clinical settings — but it is not without risks, which your physician will review with you.",
+     "en": "With proper screening and monitoring, ketamine infusion has an established safety record in clinical settings. It is not without risks, though, and your physician will review those with you.",
      "es": "Cuando se evalúa y monitorea adecuadamente, la infusión de ketamina tiene un historial de seguridad establecido en entornos clínicos — pero no está exenta de riesgos, que su médico revisará con usted."
     },
     {
@@ -4669,7 +4669,7 @@
      "es": "¿Necesitaré múltiples sesiones?"
     },
     {
-     "en": "Treatment courses vary. Your physician will propose a plan and reassess based on your response.",
+     "en": "Treatment courses vary from person to person. Your physician will propose a plan and reassess it based on your response.",
      "es": "Los cursos de tratamiento varían. Su médico le propondrá un plan y lo reevaluará según su respuesta."
     },
     {
@@ -4677,7 +4677,7 @@
      "es": "¿Puedo conducir después?"
     },
     {
-     "en": "No — you will need a responsible adult to take you home after each session.",
+     "en": "No. A responsible adult has to take you home after each session.",
      "es": "No — necesitará que un adulto responsable le lleve a casa después de cada sesión."
     },
     {
@@ -4685,7 +4685,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "If other approaches have not been enough, ask us whether ketamine infusion belongs in the conversation. Screening comes first, and international second opinions are welcome.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -4701,7 +4701,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "No infusion happens without screening and a physician’s judgment that it is appropriate. This page is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -4713,7 +4713,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -4813,7 +4813,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -4828,7 +4828,7 @@
      "es": "Medical City of Boston — Misión | Boston Pain Center"
     },
     "description": {
-     "en": "Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision and mission.",
+     "en": "The mission behind Medical City of Boston, presented by Boston Pain Clinic and IEC, Inc.",
      "es": "Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión y misión."
     }
    },
@@ -4838,7 +4838,7 @@
      "es": "Medical City of Boston — Misión | Boston Pain Center"
     },
     {
-     "en": "Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision and mission.",
+     "en": "The mission behind Medical City of Boston, presented by Boston Pain Clinic and IEC, Inc.",
      "es": "Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión y misión."
     },
     {
@@ -4974,7 +4974,7 @@
      "es": "MCB · Hecho a Medida · Libre de Elegir · Boston"
     },
     {
-     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.",
+     "en": "The idea is a single place in Boston where prevention, treatment, recovery, and more complex care sit together, with physicians leading the work side by side.",
      "es": "El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano."
     },
     {
@@ -4986,7 +4986,7 @@
      "es": "Lo que estamos aquí para hacer"
     },
     {
-     "en": "Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced side by side. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.",
+     "en": "Our mission is to build that city of care in Boston. Physicians would lead it, working side by side, and its doors would be open to the communities we serve, including the Latino and working families who have always been at the heart of our practice. Each patient would follow one personal plan before, during, and after treatment, carried by a single team that knows their name and their history. And when illness is at its most advanced, dignity and family stay at the center. Always.",
      "es": "Nuestra misión es construir esa ciudad del cuidado en Boston: medicina coordinada, dirigida por médicos, practicada mano a mano. Abriremos las puertas del cuidado avanzado a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras que siempre han estado en el corazón de nuestra práctica. Cada paciente seguirá un solo plan personal — antes, durante y después del tratamiento — llevado por un único equipo que conoce su nombre, su historia y sus metas. Y cuando la enfermedad esté más avanzada, mantendremos la dignidad y a la familia en el centro del cuidado, siempre."
     },
     {
@@ -4994,7 +4994,7 @@
      "es": "Dirigido por médicos, mano a mano"
     },
     {
-     "en": "Physicians lead the care, and they stay accountable for it: Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.",
+     "en": "Dr. Roberto Feliz and Dr. Mohammed Morgan would lead the care themselves and answer for it, with one team around each patient.",
      "es": "Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente."
     },
     {
@@ -5002,7 +5002,7 @@
      "es": "Acceso para nuestras comunidades"
     },
     {
-     "en": "Advanced care belongs to the communities we serve, including Latino and working families. Care in English and Spanish, explained plainly, close to home.",
+     "en": "Complex care should not belong only to people who can travel for it. It belongs in the communities we serve, including Latino and working families, in English and Spanish, explained plainly and close to home.",
      "es": "El cuidado avanzado pertenece a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras. Atención en inglés y español, explicada en lenguaje claro, cerca de casa."
     },
     {
@@ -5010,7 +5010,7 @@
      "es": "Un solo plan personal"
     },
     {
-     "en": "Before, during, and after treatment, every patient follows one personal plan — no repeated stories, no lost threads, no one navigating the system alone.",
+     "en": "One plan, from the first visit through recovery. No repeating your story at every door. No lost threads. Nobody left to navigate the system alone.",
      "es": "Antes, durante y después del tratamiento, cada paciente sigue un solo plan personal — sin historias repetidas, sin hilos perdidos, sin nadie navegando el sistema solo."
     },
     {
@@ -5018,7 +5018,7 @@
      "es": "La dignidad y la familia en el centro"
     },
     {
-     "en": "Especially in advanced care, dignity is not an extra. Family nearby, honest conversation, real comfort — that is the center of how we will practice.",
+     "en": "When care gets complicated, dignity is not a decoration. Family nearby, honest conversation, real comfort: that is how we intend to practice.",
      "es": "Especialmente en el cuidado avanzado, la dignidad no es un extra. La presencia de la familia, la conversación honesta y el consuelo están en el centro de cómo practicaremos."
     },
     {
@@ -5026,11 +5026,11 @@
      "es": "Dónde está la visión"
     },
     {
-     "en": "Medical City of Boston is still a vision in development. It is not open yet, and no services are offered under its name today. Care is available now at Boston Pain Clinic — and every patient we serve today helps build toward it.",
+     "en": "To be clear about where things stand: Medical City of Boston is still a vision in development. It is not open, and no services are offered under its name today. Care is available now at Boston Pain Clinic, and every patient we serve today is part of building toward it.",
      "es": "Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella."
     },
     {
-     "en": "Boston, Massachusetts — the city this vision calls home. (Photograph: Andrés García, via Pexels.)",
+     "en": "Boston, Massachusetts, the city this vision calls home. Photograph: Andrés García, via Pexels.",
      "es": "Boston, Massachusetts — la ciudad que esta visión llama hogar. (Fotografía: Andrés García, vía Pexels.)"
     },
     {
@@ -5038,7 +5038,7 @@
      "es": "Atención hoy, en Boston Pain Clinic"
     },
     {
-     "en": "The vision is being built. The care is already here — request a consultation with our physicians.",
+     "en": "The vision is still being built. The care is already here. Request a consultation with our physicians.",
      "es": "La visión se está construyendo. La atención ya está aquí — solicite una consulta con nuestros médicos."
     },
     {
@@ -5058,7 +5058,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -5158,7 +5158,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -5173,7 +5173,7 @@
      "es": "Medical City of Boston — Visión | Boston Pain Center"
     },
     "description": {
-     "en": "Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision.",
+     "en": "Medical City of Boston, the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc.",
      "es": "Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión."
     }
    },
@@ -5183,7 +5183,7 @@
      "es": "Medical City of Boston — Visión | Boston Pain Center"
     },
     {
-     "en": "Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision.",
+     "en": "Medical City of Boston, the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc.",
      "es": "Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión."
     },
     {
@@ -5319,11 +5319,11 @@
      "es": "MCB · Hecho a Medida · Libre de Elegir · Boston"
     },
     {
-     "en": "The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.",
+     "en": "The idea is a single place in Boston where prevention, treatment, recovery, and more complex care sit together, with physicians leading the work side by side.",
      "es": "El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano."
     },
     {
-     "en": "Concept rendering — Medical City of Boston as envisioned: a luminous campus of pavilions and healing gardens, at dawn.",
+     "en": "Concept rendering of Medical City of Boston at dawn: pavilions and gardens as we imagine them.",
      "es": "Representación conceptual — Medical City of Boston tal como se concibe: un campus luminoso de pabellones y jardines curativos, al amanecer."
     },
     {
@@ -5331,15 +5331,15 @@
      "es": "Por qué una ciudad médica"
     },
     {
-     "en": "Care today is fragmented. We are building it whole again.",
+     "en": "Care today is scattered. We want to bring it together.",
      "es": "Hoy el cuidado está fragmentado. Lo estamos construyendo completo."
     },
     {
-     "en": "Patients with complex conditions move from office to office, repeating their story at every door, while the people treating them rarely share one plan. Medical City of Boston is our answer: a single hub where the specialties, the advanced services, and the human support a patient needs are gathered in one place, under one coordinated plan.",
+     "en": "Anyone who has been seriously ill knows the routine. One office, then another. The same story told at every door, while the people treating you rarely work from the same plan. Medical City of Boston is our answer to that: the specialties, the services, and the human support a patient needs, gathered in one place and working from one plan.",
      "es": "Los pacientes con condiciones complejas pasan de consultorio en consultorio, repitiendo su historia en cada puerta, mientras quienes los tratan rara vez comparten un solo plan. Medical City of Boston es nuestra respuesta: un único centro donde las especialidades, los servicios avanzados y el apoyo humano que un paciente necesita se reúnen en un solo lugar, bajo un plan coordinado."
     },
     {
-     "en": "It is a vision in development — being designed, built, and earned step by step. The care we provide today at Boston Pain Clinic is where it begins.",
+     "en": "For now it is a vision in development. It will have to be designed, built, and earned step by step. The care we give today at Boston Pain Clinic is where it starts.",
      "es": "Es una visión en desarrollo — que se diseña, se construye y se gana paso a paso. El cuidado que hoy brindamos en Boston Pain Clinic es donde comienza."
     },
     {
@@ -5351,7 +5351,7 @@
      "es": "Medical City of Boston es la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc."
     },
     {
-     "en": "It is built on their combined 50+ years of national and international healthcare experience — national practice rooted in Boston, and international work across borders, brought together in one city of care.",
+     "en": "Between them they bring more than 50 years of healthcare experience, in the United States and internationally. One career is rooted in Boston practice; the other has worked across borders. The vision brings both together.",
      "es": "Se construye sobre sus más de 50 años combinados de experiencia en salud, nacional e internacional — práctica nacional con raíces en Boston y trabajo internacional a través de fronteras, reunidos en una sola ciudad del cuidado."
     },
     {
@@ -5363,7 +5363,7 @@
      "es": "pies²"
     },
     {
-     "en": "At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — large enough to hold the whole journey of care under one roof.",
+     "en": "At full build-out we picture 400,000 square feet. That is the scale it takes to hold a patient’s whole course of care under one roof.",
      "es": "En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo."
     },
     {
@@ -5375,35 +5375,35 @@
      "es": "Lo que vemos"
     },
     {
-     "en": "We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH — so that what is learned in Boston reaches patients everywhere.",
+     "en": "Picture a place where prevention, treatment, recovery, and complex care are not in separate buildings across town. The patient is known by name. The services talk to each other. Nobody faces a hard illness alone. Neighborhood clinics across the region would feed one central hub, so care can start near home and continue at a higher level without starting over. Inside the city, a dedicated Right to Try Infirmary would serve people with complex, refractory, or life-threatening conditions who have run out of ordinary options, and it would explore what remains with discipline, honesty, and dignity. Research and teaching would run alongside the care, including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH, so that what is learned in Boston can reach patients elsewhere.",
      "es": "Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de Dr.Adriana Feliz Foundation,Inc de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes."
     },
     {
-     "en": "Concept rendering — the healing hall: light and gardens at the heart of the city.",
+     "en": "Concept rendering of the central hall, with light and gardens at the heart of the campus.",
      "es": "Representación conceptual — el salón de sanación: luz y jardines en el corazón de la ciudad."
     },
     {
-     "en": "Concept rendering — healing gardens between the pavilions.",
+     "en": "Concept rendering of a garden courtyard between the pavilions.",
      "es": "Representación conceptual — jardines curativos entre los pabellones."
     },
     {
-     "en": "Concept rendering — the Right to Try Infirmary: advanced care, with room for family.",
+     "en": "Concept rendering of the Right to Try Infirmary, with room for family to stay close.",
      "es": "Representación conceptual — el Right to Try Infirmary: cuidado avanzado, con espacio para la familia."
     },
     {
-     "en": "Integrated, whole-person care",
+     "en": "Care for the whole person",
      "es": "Cuidado integral de la persona completa"
     },
     {
-     "en": "Prevention, diagnosis, treatment, rehabilitation, and recovery are not separate stops. In the medical city they are one continuous plan, built around the whole person — body, mind, and family.",
+     "en": "Prevention, diagnosis, treatment, rehabilitation, and recovery should not feel like separate stops on a bus route. Here they would be one continuous plan, built around the person and the family around them.",
      "es": "La prevención, el diagnóstico, el tratamiento, la rehabilitación y la recuperación no son paradas separadas. En la ciudad médica son un solo plan continuo, construido alrededor de la persona completa — cuerpo, mente y familia."
     },
     {
-     "en": "One hub, neighborhood doors",
+     "en": "Close to home first",
      "es": "Un centro, puertas en los barrios"
     },
     {
-     "en": "A network of neighborhood clinics brings care close to home and feeds one central hub — so a patient can start nearby and, when their condition demands it, continue at the highest level without starting over.",
+     "en": "Neighborhood clinics would bring care close to home and feed one central hub. A patient could start nearby and, if the condition demanded more, continue at the highest level without telling the whole story again.",
      "es": "Una red de clínicas de barrio acerca el cuidado al hogar y alimenta un centro principal — para que el paciente pueda comenzar cerca y, cuando su condición lo exige, continuar al más alto nivel sin empezar de nuevo."
     },
     {
@@ -5411,7 +5411,7 @@
      "es": "El Right to Try Infirmary"
     },
     {
-     "en": "A dedicated advanced-care division for patients with complex, refractory, or life-threatening conditions who have run out of ordinary options. Its name describes a mission — exploring remaining options — never a promise: every possibility is weighed with discipline, evidence, and informed consent.",
+     "en": "This would be a dedicated division for patients whose conditions are complex, refractory, or life-threatening, and who have run out of ordinary options. The name describes a mission, not a promise. Every remaining possibility would be weighed against the evidence, with informed consent.",
      "es": "Una división dedicada de cuidado avanzado para pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias. Su nombre describe una misión — explorar las opciones restantes — nunca una promesa: cada posibilidad se evalúa con disciplina, evidencia y consentimiento informado."
     },
     {
@@ -5419,7 +5419,7 @@
      "es": "Investigación y educación"
     },
     {
-     "en": "Care that learns as it goes. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.",
+     "en": "Good care learns. Research and teaching would advance alongside treatment, including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz. Each patient should benefit from what the last one taught us.",
      "es": "Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó."
     },
     {
@@ -5443,7 +5443,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -5543,7 +5543,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -5554,21 +5554,21 @@
    "enabled": true,
    "seo": {
     "title": {
-     "en": "Comprehensive pain management | Boston Pain Center",
+     "en": "Pain management | Boston Pain Center",
      "es": "Manejo integral del dolor | Boston Pain Center"
     },
     "description": {
-     "en": "Careful evaluation first — then a coordinated plan that may include interventional procedures, rehabilitation, and medication stewardship.",
+     "en": "Pain management in Hyde Park, Boston: careful evaluation first, then a plan that may include image-guided procedures, rehabilitation, or medication.",
      "es": "Primero una evaluación cuidadosa — luego un plan coordinado que puede incluir procedimientos intervencionistas, rehabilitación y manejo de medicamentos."
     }
    },
    "strings": [
     {
-     "en": "Comprehensive pain management | Boston Pain Center",
+     "en": "Pain management | Boston Pain Center",
      "es": "Manejo integral del dolor | Boston Pain Center"
     },
     {
-     "en": "Careful evaluation first — then a coordinated plan that may include interventional procedures, rehabilitation, and medication stewardship.",
+     "en": "Pain management in Hyde Park, Boston: careful evaluation first, then a plan that may include image-guided procedures, rehabilitation, or medication.",
      "es": "Primero una evaluación cuidadosa — luego un plan coordinado que puede incluir procedimientos intervencionistas, rehabilitación y manejo de medicamentos."
     },
     {
@@ -5696,11 +5696,11 @@
      "es": "Manejo del dolor"
     },
     {
-     "en": "Comprehensive pain management",
+     "en": "Pain management",
      "es": "Manejo integral del dolor"
     },
     {
-     "en": "Careful evaluation first — then a coordinated plan that may include interventional procedures, rehabilitation, and medication stewardship.",
+     "en": "It starts with a careful evaluation. Only then do we talk about a plan, which may involve a procedure, rehabilitation, medication, or a mix of the three.",
      "es": "Primero una evaluación cuidadosa — luego un plan coordinado que puede incluir procedimientos intervencionistas, rehabilitación y manejo de medicamentos."
     },
     {
@@ -5708,7 +5708,7 @@
      "es": "Evaluación"
     },
     {
-     "en": "Your visit starts with a thorough history and examination, plus review of prior imaging, procedures, and treatments — so the plan builds on what is already known.",
+     "en": "We take a full history and examine you, and we read your prior imaging, procedure reports, and treatment records. There is no point repeating what has already been tried.",
      "es": "Su visita comienza con un historial y examen exhaustivos, además de la revisión de imágenes, procedimientos y tratamientos previos — para que el plan se base en lo que ya se conoce."
     },
     {
@@ -5716,23 +5716,23 @@
      "es": "Cuidado intervencionista"
     },
     {
-     "en": "Where appropriate, image-guided procedures can target the source of pain as part of a broader plan — always discussed with benefits, risks, and alternatives.",
+     "en": "For some patients, an image-guided procedure can reach the source of the pain. It is never the whole plan by itself, and we go over the benefits, the risks, and the alternatives first.",
      "es": "Cuando es apropiado, los procedimientos guiados por imagen pueden tratar la fuente del dolor como parte de un plan más amplio — siempre discutiendo beneficios, riesgos y alternativas."
     },
     {
-     "en": "Coordinated follow-through",
+     "en": "Keeping everyone informed",
      "es": "Seguimiento coordinado"
     },
     {
-     "en": "We coordinate with your primary care physician, specialists, and therapists, and adjust the plan based on your response over time.",
+     "en": "Your primary care physician, your specialists, and your therapists should know what we are doing. We coordinate with them and change the plan as we see how you respond.",
      "es": "Coordinamos con su médico primario, especialistas y terapeutas, y ajustamos el plan según su respuesta en el tiempo."
     },
     {
-     "en": "Medication stewardship",
+     "en": "Medication, used carefully",
      "es": "Manejo responsable de medicamentos"
     },
     {
-     "en": "Thoughtful, monitored use of medications as one part of the plan — with attention to safety, interactions, and your goals.",
+     "en": "Medication can help, and it can also cause harm. We use it as one part of the plan, watch for interactions, and keep your goals in view.",
      "es": "Uso cuidadoso y monitoreado de medicamentos como una parte del plan — con atención a la seguridad, las interacciones y sus objetivos."
     },
     {
@@ -5744,7 +5744,7 @@
      "es": "¿Qué debo llevar a mi primera visita?"
     },
     {
-     "en": "Prior imaging (MRI, X-ray, CT), procedure reports, a medication list, and any records from previous pain treatments help us evaluate you efficiently.",
+     "en": "Bring what you have: MRI, X-ray, or CT images, procedure reports, a medication list, and records from earlier pain treatment. The more we can read before we examine you, the better the visit goes.",
      "es": "Imágenes previas (resonancia, rayos X, tomografía), informes de procedimientos, una lista de medicamentos y registros de tratamientos previos nos ayudan a evaluarle eficientemente."
     },
     {
@@ -5752,7 +5752,7 @@
      "es": "¿Necesitaré un procedimiento?"
     },
     {
-     "en": "Not necessarily. Procedures are one tool among several; your physician will recommend only what fits your evaluation, and explain alternatives.",
+     "en": "Not necessarily. A procedure is one tool among several. Your physician will recommend only what fits your evaluation, and will explain the alternatives either way.",
      "es": "No necesariamente. Los procedimientos son una herramienta entre varias; su médico recomendará solo lo que corresponda a su evaluación y le explicará las alternativas."
     },
     {
@@ -5760,7 +5760,7 @@
      "es": "¿Tratan mi condición?"
     },
     {
-     "en": "We evaluate a wide range of painful conditions. A consultation is the right way to determine whether our care fits your situation.",
+     "en": "We evaluate a wide range of painful conditions. The honest way to find out whether we can help is a consultation.",
      "es": "Evaluamos una amplia gama de condiciones dolorosas. Una consulta es la forma correcta de determinar si nuestro cuidado se adapta a su situación."
     },
     {
@@ -5768,7 +5768,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "Tell us where it hurts and how long it has been going on. We will talk through your options together, and second opinions for international patients are welcome too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -5784,7 +5784,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "Nothing here starts with a procedure. It starts with a physician sitting down, examining you, and evaluating your case. What you read on this site is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -5796,7 +5796,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -5896,7 +5896,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -6145,7 +6145,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -6245,7 +6245,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -6269,7 +6269,7 @@
      "es": "Recursos para pacientes | Boston Pain Center"
     },
     "description": {
-     "en": "Preparation checklists and downloadable guides.",
+     "en": "Printable checklists and preparation guides for Boston Pain Center patients.",
      "es": "Listas de verificación y guías descargables."
     }
    },
@@ -6279,7 +6279,7 @@
      "es": "Recursos para pacientes | Boston Pain Center"
     },
     {
-     "en": "Preparation checklists and downloadable guides.",
+     "en": "Printable checklists and preparation guides for Boston Pain Center patients.",
      "es": "Listas de verificación y guías descargables."
     },
     {
@@ -6407,11 +6407,11 @@
      "es": "Recursos para pacientes"
     },
     {
-     "en": "Prepare with confidence",
+     "en": "Come prepared",
      "es": "Prepárese con confianza"
     },
     {
-     "en": "Checklists and preparation guides, so every visit counts.",
+     "en": "Checklists and preparation guides, so you get the most out of each visit.",
      "es": "Listas de verificación, guías de preparación y educación para aprovechar cada visita."
     },
     {
@@ -6423,7 +6423,7 @@
      "es": "Lista de verificación de preparación para CRPS"
     },
     {
-     "en": "Records, imaging, medications, and symptom notes to bring.",
+     "en": "What to bring to a CRPS evaluation: records, imaging, medications, and notes on your symptoms.",
      "es": "Registros, imágenes, medicamentos y notas de síntomas para llevar."
     },
     {
@@ -6435,7 +6435,7 @@
      "es": "Guía de preparación para PRP"
     },
     {
-     "en": "Before and after your PRP visit.",
+     "en": "How to get ready for a PRP visit, and what to do after it.",
      "es": "Antes y después de su visita de PRP."
     },
     {
@@ -6447,7 +6447,7 @@
      "es": "Guía de preparación para la visita de ketamina"
     },
     {
-     "en": "Screening, what to expect, and aftercare.",
+     "en": "Screening, what infusion day is like, and how to look after yourself afterward.",
      "es": "Evaluación, qué esperar y cuidados posteriores."
     },
     {
@@ -6463,7 +6463,7 @@
      "es": "Su primera visita"
     },
     {
-     "en": "Bring prior imaging, procedure reports, a full medication list, and notes on what has — and has not — helped your pain.",
+     "en": "Bring your prior imaging and procedure reports, a full medication list, and notes on what has helped your pain and what has not.",
      "es": "Traiga imágenes previas, informes de procedimientos, una lista completa de medicamentos y notas sobre lo que ha ayudado — y lo que no — a su dolor."
     },
     {
@@ -6487,7 +6487,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -6587,7 +6587,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -6602,7 +6602,7 @@
      "es": "Terapia con péptidos | Boston Pain Center"
     },
     "description": {
-     "en": "Peptides are short chains of amino acids being studied for roles in recovery and function — approached here with individualized, compliant care.",
+     "en": "Peptide therapy at Boston Pain Center: what peptides are, off-label uses, safety questions, and why evaluation comes first.",
      "es": "Los péptidos son cadenas cortas de aminoácidos que se estudian por sus roles en la recuperación y la función — abordados aquí con cuidado individualizado y conforme a la normativa."
     }
    },
@@ -6612,7 +6612,7 @@
      "es": "Terapia con péptidos | Boston Pain Center"
     },
     {
-     "en": "Peptides are short chains of amino acids being studied for roles in recovery and function — approached here with individualized, compliant care.",
+     "en": "Peptide therapy at Boston Pain Center: what peptides are, off-label uses, safety questions, and why evaluation comes first.",
      "es": "Los péptidos son cadenas cortas de aminoácidos que se estudian por sus roles en la recuperación y la función — abordados aquí con cuidado individualizado y conforme a la normativa."
     },
     {
@@ -6744,7 +6744,7 @@
      "es": "Terapia con péptidos"
     },
     {
-     "en": "Peptides are short chains of amino acids being studied for roles in recovery and function — approached here with individualized, compliant care.",
+     "en": "Peptides are short chains of amino acids. They are being studied for roles in recovery and function, and here they are approached case by case, within the rules.",
      "es": "Los péptidos son cadenas cortas de aminoácidos que se estudian por sus roles en la recuperación y la función — abordados aquí con cuidado individualizado y conforme a la normativa."
     },
     {
@@ -6752,7 +6752,7 @@
      "es": "Aviso regulatorio"
     },
     {
-     "en": "Peptide therapy is never one-size-fits-all, and some uses are off-label. One of our physicians will review whether it could be right for you — risks, alternatives, and the rules included. This page is educational. It promises no outcome.",
+     "en": "Peptide therapy is never the same for two people, and some uses are off-label. One of our physicians will review whether it could be right for you, including the risks, the alternatives, and the rules. This page is educational. It promises no outcome.",
      "es": "Las terapias con péptidos son individualizadas y algunos usos se consideran fuera de indicación (off-label). Un médico de Boston Pain Center revisará si un plan relacionado con péptidos es apropiado para usted, incluyendo riesgos, alternativas y regulaciones aplicables. Esta página es educativa y no promete ningún resultado."
     },
     {
@@ -6760,23 +6760,23 @@
      "es": "Qué son los péptidos"
     },
     {
-     "en": "Peptides occur naturally in the body and act as signaling molecules. Research is exploring several peptides in musculoskeletal and recovery contexts.",
+     "en": "Your body makes peptides naturally; they act as signaling molecules. Research is exploring several of them in musculoskeletal and recovery settings.",
      "es": "Los péptidos se encuentran naturalmente en el cuerpo y actúan como moléculas de señalización. La investigación explora varios péptidos en contextos musculoesqueléticos y de recuperación."
     },
     {
-     "en": "An individualized approach",
+     "en": "Case by case",
      "es": "Un enfoque individualizado"
     },
     {
-     "en": "There is no one-size-fits-all peptide plan. Your physician reviews your history, goals, risks, and alternatives before discussing any option.",
+     "en": "There is no standard peptide plan that fits everyone. Your physician reviews your history, goals, risks, and alternatives before discussing any option.",
      "es": "No existe un plan de péptidos único para todos. Su médico revisa su historial, objetivos, riesgos y alternativas antes de discutir cualquier opción."
     },
     {
-     "en": "Compliance and candor",
+     "en": "The rules, said plainly",
      "es": "Cumplimiento y franqueza"
     },
     {
-     "en": "Some peptide uses are considered off-label. We explain the regulatory picture, the evidence, and the uncertainties plainly.",
+     "en": "Some peptide uses are considered off-label. We explain the regulatory picture, the evidence, and the uncertainties in plain terms.",
      "es": "Algunos usos de péptidos se consideran fuera de indicación. Explicamos claramente el panorama regulatorio, la evidencia y las incertidumbres."
     },
     {
@@ -6788,7 +6788,7 @@
      "es": "¿Necesito análisis primero?"
     },
     {
-     "en": "Often, yes. Your physician will determine what evaluation is needed before any discussion of a peptide-related plan.",
+     "en": "Often, yes. Your physician will decide what evaluation is needed before any discussion of a peptide plan.",
      "es": "A menudo, sí. Su médico determinará qué evaluación se necesita antes de cualquier discusión sobre un plan relacionado con péptidos."
     },
     {
@@ -6796,7 +6796,7 @@
      "es": "¿Son seguros los péptidos?"
     },
     {
-     "en": "Safety depends on the specific peptide, dose, source, and your health. That is exactly what the physician consultation is for.",
+     "en": "That depends on the specific peptide, the dose, the source, and your health. Sorting that out is exactly what the consultation is for.",
      "es": "La seguridad depende del péptido específico, la dosis, la fuente y su salud. Para eso es precisamente la consulta médica."
     },
     {
@@ -6804,7 +6804,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "Curious whether a peptide could fit your case? That conversation starts with your history and your labs, not with a product list. International second opinions are welcome too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -6820,7 +6820,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "A physician reviews your case before any peptide option is discussed. What you read here is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -6832,7 +6832,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -6932,7 +6932,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -6947,7 +6947,7 @@
      "es": "Podcast del Dr. Feliz | Boston Pain Center"
     },
     "description": {
-     "en": "Weekly podcast with Dr. Roberto Feliz on pain, recovery, and regenerative medicine.",
+     "en": "The Dr. Feliz Podcast: a weekly conversation with Dr. Roberto Feliz on pain and recovery.",
      "es": "Podcast semanal con el Dr. Roberto Feliz sobre dolor, recuperación y medicina regenerativa."
     }
    },
@@ -6957,7 +6957,7 @@
      "es": "Podcast del Dr. Feliz | Boston Pain Center"
     },
     {
-     "en": "Weekly podcast with Dr. Roberto Feliz on pain, recovery, and regenerative medicine.",
+     "en": "The Dr. Feliz Podcast: a weekly conversation with Dr. Roberto Feliz on pain and recovery.",
      "es": "Podcast semanal con el Dr. Roberto Feliz sobre dolor, recuperación y medicina regenerativa."
     },
     {
@@ -7085,11 +7085,11 @@
      "es": "Podcast del Dr. Feliz"
     },
     {
-     "en": "A weekly conversation on pain & recovery",
+     "en": "Pain and recovery, talked through weekly",
      "es": "Una conversación semanal sobre dolor y recuperación"
     },
     {
-     "en": "Dr. Roberto Feliz breaks down pain, regenerative medicine, and recovery in plain language — new episode every week.",
+     "en": "Each week Dr. Roberto Feliz talks through pain, regenerative medicine, and recovery in plain language. A new episode comes out every week.",
      "es": "El Dr. Roberto Feliz explica el dolor, la medicina regenerativa y la recuperación en lenguaje claro — nuevo episodio cada semana."
     },
     {
@@ -7101,15 +7101,15 @@
      "es": "Nuevos episodios cada semana — vuelva pronto."
     },
     {
-     "en": "Subscribe below, and we will let you know when the next episode is out.",
+     "en": "Leave your email below and we will let you know when the next episode is out.",
      "es": "Suscríbase abajo y le avisaremos cuando salga el próximo episodio."
     },
     {
-     "en": "Never miss an episode",
+     "en": "Get told when a new one lands",
      "es": "No se pierda ningún episodio"
     },
     {
-     "en": "Get a short email when a new weekly episode is published.",
+     "en": "A short email, once a week, when the new episode is published.",
      "es": "Reciba un correo breve cuando se publique un nuevo episodio semanal."
     },
     {
@@ -7149,7 +7149,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -7249,7 +7249,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -7411,7 +7411,7 @@
      "es": "Privacidad y descargo médico"
     },
     {
-     "en": "How we handle information — and what this site is",
+     "en": "What this site is, and how we handle information",
      "es": "Cómo manejamos la información — y qué es este sitio"
     },
     {
@@ -7459,7 +7459,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -7559,7 +7559,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -7574,7 +7574,7 @@
      "es": "Portal profesional | Boston Pain Center"
     },
     "description": {
-     "en": "Professional intake for physicians, attorneys, employers, insurers, and partners.",
+     "en": "Professional inquiries to Boston Pain Center, from physicians, attorneys, employers, insurers, and partners.",
      "es": "Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios."
     }
    },
@@ -7584,7 +7584,7 @@
      "es": "Portal profesional | Boston Pain Center"
     },
     {
-     "en": "Professional intake for physicians, attorneys, employers, insurers, and partners.",
+     "en": "Professional inquiries to Boston Pain Center, from physicians, attorneys, employers, insurers, and partners.",
      "es": "Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios."
     },
     {
@@ -7712,11 +7712,11 @@
      "es": "Portal profesional"
     },
     {
-     "en": "A direct line for professionals",
+     "en": "For referring professionals",
      "es": "Una línea directa para profesionales"
     },
     {
-     "en": "For physicians, attorneys, employers, insurers, case managers, facilities, and international partners.",
+     "en": "Physicians, attorneys, employers, insurers, case managers, facilities, and international partners can reach the clinic here.",
      "es": "Para médicos, abogados, empleadores, aseguradoras, gestores de casos, instituciones y socios internacionales."
     },
     {
@@ -7868,7 +7868,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -7968,7 +7968,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -7983,7 +7983,7 @@
      "es": "Terapia PRP | Boston Pain Center"
     },
     "description": {
-     "en": "Platelet-rich plasma uses a concentrated portion of your own blood to support the body’s natural repair processes in selected musculoskeletal conditions.",
+     "en": "PRP therapy at Boston Pain Center: platelet-rich plasma from your own blood for selected tendon, ligament, and joint conditions.",
      "es": "El plasma rico en plaquetas utiliza una porción concentrada de su propia sangre para apoyar los procesos naturales de reparación del cuerpo en condiciones musculoesqueléticas seleccionadas."
     }
    },
@@ -7993,7 +7993,7 @@
      "es": "Terapia PRP | Boston Pain Center"
     },
     {
-     "en": "Platelet-rich plasma uses a concentrated portion of your own blood to support the body’s natural repair processes in selected musculoskeletal conditions.",
+     "en": "PRP therapy at Boston Pain Center: platelet-rich plasma from your own blood for selected tendon, ligament, and joint conditions.",
      "es": "El plasma rico en plaquetas utiliza una porción concentrada de su propia sangre para apoyar los procesos naturales de reparación del cuerpo en condiciones musculoesqueléticas seleccionadas."
     },
     {
@@ -8125,7 +8125,7 @@
      "es": "Terapia PRP"
     },
     {
-     "en": "Platelet-rich plasma uses a concentrated portion of your own blood to support the body’s natural repair processes in selected musculoskeletal conditions.",
+     "en": "PRP takes a concentrated portion of your own blood and places it where tissue needs help repairing itself. It is used for selected tendon, ligament, and joint problems.",
      "es": "El plasma rico en plaquetas utiliza una porción concentrada de su propia sangre para apoyar los procesos naturales de reparación del cuerpo en condiciones musculoesqueléticas seleccionadas."
     },
     {
@@ -8133,7 +8133,7 @@
      "es": "Cómo funciona"
     },
     {
-     "en": "A small blood sample is processed to concentrate platelets, which are then precisely placed at the target area — often with image guidance.",
+     "en": "We draw a small sample of your blood and spin it down to concentrate the platelets. Those platelets are then placed at the target area, often with imaging to guide the needle.",
      "es": "Se procesa una pequeña muestra de sangre para concentrar las plaquetas, que luego se colocan con precisión en el área objetivo — a menudo con guía de imagen."
     },
     {
@@ -8141,15 +8141,15 @@
      "es": "Usos musculoesqueléticos comunes"
     },
     {
-     "en": "PRP is most often discussed for tendon, ligament, and joint conditions. Your physician will review whether your specific case fits the current evidence.",
+     "en": "Tendon, ligament, and joint conditions are where PRP comes up most often. Whether it fits your case depends on the current evidence, and your physician will review that with you.",
      "es": "El PRP se discute con mayor frecuencia para condiciones de tendones, ligamentos y articulaciones. Su médico revisará si su caso específico se ajusta a la evidencia actual."
     },
     {
-     "en": "Candidacy assessment",
+     "en": "Are you a candidate?",
      "es": "Evaluación de candidatura"
     },
     {
-     "en": "Not everyone is a candidate. History, examination, imaging, and prior treatments all factor into the decision — discussed openly with alternatives.",
+     "en": "Not everyone is. Your history, the examination, your imaging, and what you have already tried all count, and we discuss the alternatives openly before deciding.",
      "es": "No todos son candidatos. El historial, el examen, las imágenes y los tratamientos previos influyen en la decisión — discutida abiertamente con alternativas."
     },
     {
@@ -8157,7 +8157,7 @@
      "es": "Qué esperar"
     },
     {
-     "en": "The visit is typically brief and office-based. Your physician will explain preparation, aftercare, and realistic timelines at your consultation.",
+     "en": "The visit itself is usually brief and done in the office. At your consultation, your physician will explain how to prepare, what aftercare looks like, and how long results realistically take.",
      "es": "La visita suele ser breve y en el consultorio. Su médico le explicará la preparación, los cuidados posteriores y los plazos realistas en su consulta."
     },
     {
@@ -8177,7 +8177,7 @@
      "es": "¿Es doloroso el PRP?"
     },
     {
-     "en": "Most patients report brief, manageable discomfort. Your physician will discuss comfort measures for the procedure.",
+     "en": "Most patients describe brief, manageable discomfort. Your physician will go over comfort measures before the procedure.",
      "es": "La mayoría de los pacientes reportan una molestia breve y manejable. Su médico discutirá las medidas de confort para el procedimiento."
     },
     {
@@ -8185,7 +8185,7 @@
      "es": "¿Cuántas sesiones son típicas?"
     },
     {
-     "en": "Plans vary by condition and response. Your physician will outline a proposed course — and adjust based on how you respond.",
+     "en": "It depends on the condition and on how you respond. Your physician will outline a proposed course, then adjust it based on your response.",
      "es": "Los planes varían según la condición y la respuesta. Su médico le presentará un curso propuesto — y lo ajustará según su respuesta."
     },
     {
@@ -8193,7 +8193,7 @@
      "es": "¿Los resultados están garantizados?"
     },
     {
-     "en": "No. Responses vary between individuals, and we discuss realistic expectations rather than promises.",
+     "en": "No. People respond differently, and anyone who guarantees a result is selling something. We talk about realistic expectations instead.",
      "es": "No. Las respuestas varían entre personas, y discutimos expectativas realistas en lugar de promesas."
     },
     {
@@ -8201,7 +8201,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "Thinking about PRP? Bring your imaging and your questions, and we will tell you plainly whether it fits your case. International patients can ask for a second opinion too.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -8217,7 +8217,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "A physician evaluates you before any PRP discussion goes further. This page is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -8229,7 +8229,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -8329,7 +8329,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -8344,7 +8344,7 @@
      "es": "Medicina regenerativa | Boston Pain Center"
     },
     "description": {
-     "en": "PRP, stem cell, exosome, and peptide therapy education at Boston Pain Center.",
+     "en": "Honest education on PRP, stem cell, exosome, and peptide therapies at Boston Pain Center in Boston.",
      "es": "Educación sobre PRP, células madre, exosomas y péptidos en Boston Pain Center."
     }
    },
@@ -8354,7 +8354,7 @@
      "es": "Medicina regenerativa | Boston Pain Center"
     },
     {
-     "en": "PRP, stem cell, exosome, and peptide therapy education at Boston Pain Center.",
+     "en": "Honest education on PRP, stem cell, exosome, and peptide therapies at Boston Pain Center in Boston.",
      "es": "Educación sobre PRP, células madre, exosomas y péptidos en Boston Pain Center."
     },
     {
@@ -8482,11 +8482,11 @@
      "es": "Medicina regenerativa"
     },
     {
-     "en": "Regenerative medicine, explained honestly",
+     "en": "Regenerative medicine, without the sales pitch",
      "es": "Medicina regenerativa, explicada con honestidad"
     },
     {
-     "en": "Education on PRP, stem cell, exosome, and peptide therapies — what they are, who they may suit, and the regulations that govern them.",
+     "en": "What PRP, stem cell, exosome, and peptide therapies actually are, who they may suit, and what the regulations allow. No hype.",
      "es": "Educación sobre terapias de PRP, células madre, exosomas y péptidos — qué son, para quién pueden ser adecuadas y las regulaciones que las rigen."
     },
     {
@@ -8494,7 +8494,7 @@
      "es": "Nuestro enfoque del cuidado regenerativo"
     },
     {
-     "en": "Regenerative medicine holds real promise. It also carries real uncertainty, and real regulations. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes.",
+     "en": "Regenerative medicine is promising, and it is also uncertain, and it is regulated. All three things are true at once. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes.",
      "es": "La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados."
     },
     {
@@ -8502,7 +8502,7 @@
      "es": "Terapia PRP"
     },
     {
-     "en": "Platelet-rich plasma: who may be a candidate, uses, and FAQs.",
+     "en": "Platelet-rich plasma from your own blood. Who may be a candidate, and the questions patients ask most.",
      "es": "Plasma rico en plaquetas — candidatura, usos y preguntas frecuentes."
     },
     {
@@ -8514,7 +8514,7 @@
      "es": "Terapia con células madre"
     },
     {
-     "en": "Educational overview with regulatory guidance.",
+     "en": "What stem cell approaches can and cannot do today, and where the FDA draws the line.",
      "es": "Resumen educativo con orientación regulatoria."
     },
     {
@@ -8526,7 +8526,7 @@
      "es": "Terapia con exosomas"
     },
     {
-     "en": "An emerging, investigational area — explained carefully.",
+     "en": "A new and still investigational area. We explain it carefully, including what is not known.",
      "es": "Un área emergente y de investigación — explicada con cuidado."
     },
     {
@@ -8538,7 +8538,7 @@
      "es": "Terapia con péptidos"
     },
     {
-     "en": "An individual consultation, with the rules explained clearly.",
+     "en": "Peptides, considered case by case, with the rules explained before anything else.",
      "es": "Consulta individualizada con claridad regulatoria."
     },
     {
@@ -8546,11 +8546,11 @@
      "es": "Más información →"
     },
     {
-     "en": "Wondering if regenerative care fits you?",
+     "en": "Wondering whether any of this fits you?",
      "es": "¿Se pregunta si el cuidado regenerativo es para usted?"
     },
     {
-     "en": "Start with a physician evaluation. We will talk openly about candidacy, evidence, and alternatives.",
+     "en": "Start with an evaluation. We will talk openly about whether you are a candidate, what the evidence says, and what else could be done instead.",
      "es": "Comience con una evaluación médica — candidatura, evidencia y alternativas discutidas abiertamente."
     },
     {
@@ -8570,7 +8570,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -8670,7 +8670,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -8685,7 +8685,7 @@
      "es": "Segundas opiniones | Boston Pain Center"
     },
     "description": {
-     "en": "Independent second-opinion reviews for patients, physicians, and international cases.",
+     "en": "Independent second opinions at Boston Pain Center, for patients, physicians, and international cases.",
      "es": "Revisiones independientes de segunda opinión para pacientes, médicos y casos internacionales."
     }
    },
@@ -8695,7 +8695,7 @@
      "es": "Segundas opiniones | Boston Pain Center"
     },
     {
-     "en": "Independent second-opinion reviews for patients, physicians, and international cases.",
+     "en": "Independent second opinions at Boston Pain Center, for patients, physicians, and international cases.",
      "es": "Revisiones independientes de segunda opinión para pacientes, médicos y casos internacionales."
     },
     {
@@ -8823,11 +8823,11 @@
      "es": "Segundas opiniones"
     },
     {
-     "en": "An independent review you can trust",
+     "en": "A second set of eyes",
      "es": "Una revisión independiente en la que puede confiar"
     },
     {
-     "en": "For patients, physicians, and international cases — a structured, documented review of your diagnosis and options.",
+     "en": "A documented review of your diagnosis and options, for patients, for physicians, and for international cases.",
      "es": "Para pacientes, médicos y casos internacionales — una revisión estructurada y documentada de su diagnóstico y opciones."
     },
     {
@@ -8835,7 +8835,7 @@
      "es": "Para pacientes"
     },
     {
-     "en": "Unclear diagnosis? Conflicting recommendations? We review your records and imaging and give you a clear, written assessment with options.",
+     "en": "Maybe the diagnosis is unclear. Maybe two doctors have told you different things. We review your records and imaging and give you a clear written assessment, with options.",
      "es": "¿Diagnóstico poco claro? ¿Recomendaciones contradictorias? Revisamos sus registros e imágenes y le damos una evaluación clara y escrita con opciones."
     },
     {
@@ -8843,7 +8843,7 @@
      "es": "Para médicos"
     },
     {
-     "en": "Refer complex or refractory cases for an independent interventional or regenerative perspective — with timely, collegial communication back to you.",
+     "en": "Send us the complex or refractory case. You will get an independent interventional or regenerative perspective, and a timely, collegial reply.",
      "es": "Refiera casos complejos o refractarios para una perspectiva intervencionista o regenerativa independiente — con comunicación oportuna y colegiada de vuelta a usted."
     },
     {
@@ -8851,7 +8851,7 @@
      "es": "Internacional"
     },
     {
-     "en": "Remote record review and video consultation for patients abroad, with guidance on whether travel for care is warranted.",
+     "en": "If you live abroad, we can review your records remotely and meet by video, and advise you honestly on whether traveling for care is worth it.",
      "es": "Revisión remota de registros y consulta por video para pacientes en el extranjero, con orientación sobre si viajar para recibir cuidado está justificado."
     },
     {
@@ -8859,7 +8859,7 @@
      "es": "Cómo funciona una segunda opinión"
     },
     {
-     "en": "1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations, by video or in person.",
+     "en": "1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely. Please do not send them until we do. 3. You receive a written assessment with recommendations, by video or in person.",
      "es": "1. Solicite una revisión de segunda opinión. 2. Comparta sus registros e imágenes a través de nuestro proceso seguro. 3. Reciba una evaluación documentada con recomendaciones — por video o en persona."
     },
     {
@@ -8883,7 +8883,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -8983,7 +8983,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -8998,7 +8998,7 @@
      "es": "Terapia con células madre | Boston Pain Center"
     },
     "description": {
-     "en": "An educational overview of stem cell–based approaches: the science, the current evidence, and the regulations that govern their use.",
+     "en": "Stem cell therapy, explained honestly: the science, the current evidence, FDA regulation, and who may be a candidate.",
      "es": "Un resumen educativo de los enfoques basados en células madre: la ciencia, la evidencia actual y las regulaciones que rigen su uso."
     }
    },
@@ -9008,7 +9008,7 @@
      "es": "Terapia con células madre | Boston Pain Center"
     },
     {
-     "en": "An educational overview of stem cell–based approaches: the science, the current evidence, and the regulations that govern their use.",
+     "en": "Stem cell therapy, explained honestly: the science, the current evidence, FDA regulation, and who may be a candidate.",
      "es": "Un resumen educativo de los enfoques basados en células madre: la ciencia, la evidencia actual y las regulaciones que rigen su uso."
     },
     {
@@ -9140,7 +9140,7 @@
      "es": "Terapia con células madre"
     },
     {
-     "en": "An educational overview of stem cell–based approaches: the science, the current evidence, and the regulations that govern their use.",
+     "en": "Stem cell approaches, explained plainly: the science behind them, what the evidence shows today, and the regulations that govern their use.",
      "es": "Un resumen educativo de los enfoques basados en células madre: la ciencia, la evidencia actual y las regulaciones que rigen su uso."
     },
     {
@@ -9156,7 +9156,7 @@
      "es": "La ciencia en lenguaje claro"
     },
     {
-     "en": "Stem cells are the body’s raw-material cells with the ability to develop into more specialized cell types. Research is exploring how they may support tissue repair.",
+     "en": "Stem cells are the body’s raw-material cells. They can develop into more specialized cell types, and researchers are studying how they might support tissue repair.",
      "es": "Las células madre son las células primarias del cuerpo con la capacidad de convertirse en tipos de células más especializadas. La investigación explora cómo pueden apoyar la reparación de tejidos."
     },
     {
@@ -9164,7 +9164,7 @@
      "es": "Evidencia y estado de investigación"
     },
     {
-     "en": "Many applications remain investigational: studied, but not yet established as standard care. We explain where the evidence stands for your specific question.",
+     "en": "Many applications are still investigational. That means studied, but not yet established as standard care. We will explain where the evidence stands for your specific question.",
      "es": "Muchas aplicaciones siguen siendo de investigación: estudiadas, pero aún no establecidas como cuidado estándar. Explicamos el estado de la evidencia para su pregunta específica."
     },
     {
@@ -9172,7 +9172,7 @@
      "es": "Evaluación de candidatura"
     },
     {
-     "en": "A physician evaluation comes first — diagnosis, prior treatments, goals, and whether a stem cell–related approach is appropriate and lawful in your case.",
+     "en": "First comes a physician evaluation: your diagnosis, prior treatments, and goals, and whether a stem cell related approach is appropriate and lawful in your case.",
      "es": "Primero una evaluación médica — diagnóstico, tratamientos previos, objetivos y si un enfoque relacionado con células madre es apropiado y legal en su caso."
     },
     {
@@ -9184,7 +9184,7 @@
      "es": "¿La terapia con células madre está aprobada por la FDA?"
     },
     {
-     "en": "A small number of cell-based products are FDA-approved for specific uses; many other applications are investigational. Your physician will explain what applies to your situation.",
+     "en": "A small number of cell-based products are FDA-approved for specific uses. Many other applications are investigational. Your physician will explain which category your situation falls into.",
      "es": "Un pequeño número de productos basados en células están aprobados por la FDA para usos específicos; muchas otras aplicaciones son de investigación. Su médico le explicará qué aplica a su situación."
     },
     {
@@ -9192,7 +9192,7 @@
      "es": "¿Por qué importan las regulaciones aquí?"
     },
     {
-     "en": "Because they protect patients. We offer stem cell–related evaluation and care only where appropriate under applicable law.",
+     "en": "Because they protect patients. We offer stem cell related evaluation and care only where it is appropriate under applicable law.",
      "es": "Porque protegen a los pacientes. Ofrecemos evaluación y cuidado relacionados con células madre solo cuando es apropiado según la ley aplicable."
     },
     {
@@ -9200,7 +9200,7 @@
      "es": "Dé el siguiente paso"
     },
     {
-     "en": "Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.",
+     "en": "Questions about stem cell options are welcome here, including hard ones about evidence and legality. International patients can request a second opinion as well.",
      "es": "Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales."
     },
     {
@@ -9216,7 +9216,7 @@
      "es": "Conviene saber"
     },
     {
-     "en": "Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.",
+     "en": "Every case begins with an in-person physician evaluation. What you read here is education, not medical advice for your situation.",
      "es": "Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica."
     },
     {
@@ -9228,7 +9228,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -9328,7 +9328,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -9343,7 +9343,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     "description": {
-     "en": "Video visits — eligibility, how it works, and booking.",
+     "en": "Telehealth at Boston Pain Center: who is eligible, how a video visit works, and how to request one.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     }
    },
@@ -9353,7 +9353,7 @@
      "es": "Telesalud | Boston Pain Center"
     },
     {
-     "en": "Video visits — eligibility, how it works, and booking.",
+     "en": "Telehealth at Boston Pain Center: who is eligible, how a video visit works, and how to request one.",
      "es": "Visitas por video seguro — elegibilidad, proceso y reserva."
     },
     {
@@ -9481,11 +9481,11 @@
      "es": "Telesalud"
     },
     {
-     "en": "Care from where you are",
+     "en": "See the physician by video",
      "es": "Cuidado desde donde esté"
     },
     {
-     "en": "Video visits for consultations, follow-ups, and second opinions, where clinically appropriate.",
+     "en": "Video visits work well for consultations, follow-ups, and second opinions, when they are clinically appropriate.",
      "es": "Visitas por video seguro para consultas, seguimientos y segundas opiniones — cuando sea clínicamente apropiado."
     },
     {
@@ -9493,7 +9493,7 @@
      "es": "Licencia y ubicación"
     },
     {
-     "en": "Telehealth availability depends on where you are located, physician licensure, and applicable law. We confirm eligibility before scheduling your video visit.",
+     "en": "Whether telehealth is available to you depends on where you are, on physician licensure, and on applicable law. We confirm eligibility before scheduling your video visit.",
      "es": "La disponibilidad de telesalud depende de dónde se encuentre usted, la licencia del médico y la ley aplicable. Confirmamos la elegibilidad antes de agendar su visita por video."
     },
     {
@@ -9501,7 +9501,7 @@
      "es": "Cómo funciona"
     },
     {
-     "en": "1. Request a telehealth consultation using the link below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.",
+     "en": "1. Request a telehealth consultation using the link below. 2. We confirm you are eligible and send your video link. 3. Meet your physician from home.",
      "es": "1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar."
     },
     {
@@ -9509,7 +9509,7 @@
      "es": "Adecuado para"
     },
     {
-     "en": "New consultations, follow-up visits, medication reviews, and second opinions — whenever a physical examination is not required.",
+     "en": "New consultations, follow-ups, medication reviews, and second opinions, whenever a physical examination is not required.",
      "es": "Nuevas consultas, visitas de seguimiento, revisiones de medicamentos y segundas opiniones — cuando no se requiera un examen físico."
     },
     {
@@ -9517,7 +9517,7 @@
      "es": "Lo que necesita"
     },
     {
-     "en": "A smartphone, tablet, or computer with a camera, plus a quiet, private space. We will guide you through the connection.",
+     "en": "A phone, tablet, or computer with a camera, and a quiet, private place to talk. We will walk you through connecting.",
      "es": "Un teléfono inteligente, tableta o computadora con cámara, además de un espacio tranquilo y privado. Le guiaremos en la conexión."
     },
     {
@@ -9525,7 +9525,7 @@
      "es": "En persona cuando importa"
     },
     {
-     "en": "Some evaluations and all procedures require an in-person visit. Your physician will advise the right setting for your case.",
+     "en": "Some evaluations, and every procedure, require you to be here in person. Your physician will tell you which setting your case needs.",
      "es": "Algunas evaluaciones y todos los procedimientos requieren una visita en persona. Su médico le indicará el entorno adecuado para su caso."
     },
     {
@@ -9533,7 +9533,7 @@
      "es": "Reserve una visita por telesalud"
     },
     {
-     "en": "Request a telehealth consultation — available for international patients without insurance.",
+     "en": "Request a telehealth consultation. International patients without insurance are welcome to ask.",
      "es": "Solicite una consulta por telesalud — disponible para pacientes internacionales sin seguro."
     },
     {
@@ -9549,7 +9549,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -9649,7 +9649,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -9664,7 +9664,7 @@
      "es": "Consejos diarios | Boston Pain Center"
     },
     "description": {
-     "en": "Daily short video tips with Dr. Roberto Feliz.",
+     "en": "Short daily video tips from Dr. Roberto Feliz on movement, recovery, and living with pain.",
      "es": "Consejos breves diarios en video con el Dr. Roberto Feliz."
     }
    },
@@ -9674,7 +9674,7 @@
      "es": "Consejos diarios | Boston Pain Center"
     },
     {
-     "en": "Daily short video tips with Dr. Roberto Feliz.",
+     "en": "Short daily video tips from Dr. Roberto Feliz on movement, recovery, and living with pain.",
      "es": "Consejos breves diarios en video con el Dr. Roberto Feliz."
     },
     {
@@ -9802,11 +9802,11 @@
      "es": "Consejos diarios en video"
     },
     {
-     "en": "One short tip, every day",
+     "en": "One short tip a day",
      "es": "Un consejo breve, cada día"
     },
     {
-     "en": "Every day, Dr. Roberto Feliz shares a short, practical video tip: movement, recovery, and living better with pain.",
+     "en": "Every day, Dr. Roberto Feliz shares a short, practical video tip about movement, recovery, or living better with pain.",
      "es": "El Dr. Roberto Feliz comparte un consejo breve y práctico en video cada día — movimiento, recuperación y vivir mejor con dolor."
     },
     {
@@ -9826,7 +9826,7 @@
      "es": "Solo educativo"
     },
     {
-     "en": "These tips are general education. They are not medical advice for your situation — always talk to your own physician about your care.",
+     "en": "These tips are general education, not medical advice for your situation. Always talk to your own physician about your care.",
      "es": "Los consejos en video son educación general, no consejo médico para su situación. Siempre consulte a su médico sobre su propio cuidado."
     },
     {
@@ -9838,7 +9838,7 @@
      "es": " o acuda a la sala de emergencias más cercana."
     },
     {
-     "en": "Comprehensive pain management and regenerative medicine in Boston, Massachusetts.",
+     "en": "Pain management and regenerative medicine at our clinic in Hyde Park, Boston.",
      "es": "Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts."
     },
     {
@@ -9938,7 +9938,7 @@
      "es": "Oficina"
     },
     {
-     "en": "Educational content only — not medical advice.",
+     "en": "For education only. This is not medical advice.",
      "es": "Contenido solo educativo: no sustituye el consejo médico."
     }
    ],
@@ -9984,7 +9984,7 @@
      "es": "Lista de verificación de preparación para CRPS"
     },
     {
-     "en": "Bring these to your CRPS evaluation. The more complete your records, the more we can do in the visit.",
+     "en": "Bring these to your CRPS evaluation. The more complete your records are, the more we can do in one visit.",
      "es": "Traiga estos elementos a su evaluación de CRPS — mientras más completos sean sus registros, más productiva será su visita."
     },
     {
@@ -10012,7 +10012,7 @@
      "es": "Medicamentos e historial"
     },
     {
-     "en": "Complete medication list with doses — including over-the-counter and supplements",
+     "en": "A complete medication list with doses, including over-the-counter medicines and supplements",
      "es": "Lista completa de medicamentos con dosis — incluyendo los de venta libre y suplementos"
     },
     {
@@ -10048,7 +10048,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
+     "en": "Educational material only, not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {
@@ -10093,7 +10093,7 @@
      "es": "Guía de preparación para la visita de ketamina"
     },
     {
-     "en": "Screening, what to expect on infusion day, and aftercare.",
+     "en": "Screening, what to expect on infusion day, and aftercare at home.",
      "es": "Evaluación, qué esperar el día de la infusión y cuidados posteriores."
     },
     {
@@ -10101,7 +10101,7 @@
      "es": "Evaluación"
     },
     {
-     "en": "Answer the medical and psychiatric screening honestly — your safety depends on it.",
+     "en": "Answer the medical and psychiatric screening honestly. Your safety depends on it.",
      "es": "Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura"
     },
     {
@@ -10141,7 +10141,7 @@
      "es": "Descanse; evite el alcohol y conducir por 24 horas"
     },
     {
-     "en": "Note your response — it guides the ongoing plan",
+     "en": "Write down how you respond. It guides the ongoing plan",
      "es": "Anote su respuesta — guía el plan continuo"
     },
     {
@@ -10153,7 +10153,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
+     "en": "Educational material only, not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {
@@ -10198,7 +10198,7 @@
      "es": "Guía de preparación para PRP"
     },
     {
-     "en": "How to prepare for your platelet-rich plasma visit — and how to recover after it.",
+     "en": "How to prepare for your platelet-rich plasma visit, and how to recover after it.",
      "es": "Cómo prepararse para — y recuperarse de — su visita de plasma rico en plaquetas."
     },
     {
@@ -10206,7 +10206,7 @@
      "es": "Antes de su visita"
     },
     {
-     "en": "Tell your physician about all medications — especially blood thinners and anti-inflammatories",
+     "en": "Tell your physician about every medication you take, especially blood thinners and anti-inflammatories",
      "es": "Informe a su médico sobre todos los medicamentos — especialmente anticoagulantes y antiinflamatorios"
     },
     {
@@ -10250,7 +10250,7 @@
      "es": "¿Emergencia médica? Llame al 911."
     },
     {
-     "en": "Educational material only — not medical advice. Bring your questions to the visit.",
+     "en": "Educational material only, not medical advice. Bring your questions to the visit.",
      "es": "Material educativo — no es consejo médico. Lleve sus preguntas a su visita."
     },
     {

@@ -127,7 +127,7 @@ def footer_html():
   <div class="footer-grid">
     <div>
       <span style="display:inline-block;line-height:0"><img src="assets/images/boston-pain-center-logo-reversed.png" alt="Boston Pain Center Inc." style="height:52px;width:auto;max-width:100%;display:block"></span>
-      <p style="font-size:.92rem;margin-top:.9rem" data-en="Comprehensive pain management and regenerative medicine in Boston, Massachusetts." data-es="Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts.">Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts.</p>
+      <p style="font-size:.92rem;margin-top:.9rem" data-en="Pain management and regenerative medicine at our clinic in Hyde Park, Boston." data-es="Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts.">Manejo integral del dolor y medicina regenerativa en Boston, Massachusetts.</p>
       <p style="font-size:.92rem"><a href="tel:+16173612166">{PHONE_DISPLAY}</a><br>
       <span data-en="188 Providence St, Hyde Park, MA 02136" data-es="188 Providence St, Hyde Park, MA 02136">188 Providence St, Hyde Park, MA 02136</span></p>
     </div>
@@ -157,7 +157,7 @@ def footer_html():
 {social_html()}
   <div class="footer-bottom">
     <span>© <span data-year></span> <span data-en="Boston Pain Center. All rights reserved." data-es="Boston Pain Center. Todos los derechos reservados.">Boston Pain Center. Todos los derechos reservados.</span></span>
-    <span><a href="privacy-disclaimer.html" data-en="Privacy &amp; Disclaimer" data-es="Privacidad y aviso legal">Privacidad y aviso legal</a> · <a href="/admin/login.html" data-en="Back Office" data-es="Oficina">Oficina</a> · <span data-en="Educational content only — not medical advice." data-es="Contenido solo educativo: no sustituye el consejo médico.">Contenido solo educativo: no sustituye el consejo médico.</span></span>
+    <span><a href="privacy-disclaimer.html" data-en="Privacy &amp; Disclaimer" data-es="Privacidad y aviso legal">Privacidad y aviso legal</a> · <a href="/admin/login.html" data-en="Back Office" data-es="Oficina">Oficina</a> · <span data-en="For education only. This is not medical advice." data-es="Contenido solo educativo: no sustituye el consejo médico.">Contenido solo educativo: no sustituye el consejo médico.</span></span>
   </div>
 </div></footer>'''
 
@@ -239,7 +239,7 @@ def reg_notice(kind):
                'Muchas aplicaciones de células madre siguen siendo de investigación y están sujetas a la regulación de la FDA. Boston Pain Center ofrece evaluación y cuidado relacionados con células madre solo cuando es apropiado según la ley aplicable, y solo después de una evaluación médica individualizada. Esta página es educativa y no promete ningún resultado.'),
       'exosome': ('Exosome treatments are new, and still investigational. The evidence is evolving; so are the rules. Any exosome-related care here starts with a careful physician evaluation and follows the regulations that apply. This page is educational, and it promises no outcome.',
                'Las intervenciones basadas en exosomas son un área emergente y de investigación. La evidencia está en evolución y los marcos regulatorios continúan desarrollándose. Cualquier cuidado relacionado con exosomas en Boston Pain Center sigue una cuidadosa evaluación médica y las regulaciones aplicables. Esta página es educativa y no promete ningún resultado.'),
-      'peptide': ('Peptide therapy is never one-size-fits-all, and some uses are off-label. One of our physicians will review whether it could be right for you — risks, alternatives, and the rules included. This page is educational. It promises no outcome.',
+      'peptide': ('Peptide therapy is never the same for two people, and some uses are off-label. One of our physicians will review whether it could be right for you, including the risks, the alternatives, and the rules. This page is educational. It promises no outcome.',
                'Las terapias con péptidos son individualizadas y algunos usos se consideran fuera de indicación (off-label). Un médico de Boston Pain Center revisará si un plan relacionado con péptidos es apropiado para usted, incluyendo riesgos, alternativas y regulaciones aplicables. Esta página es educativa y no promete ningún resultado.'),
       'ketamine': ('Ketamine infusion for pain and mood disorders is an off-label use, given in a monitored clinical setting. First comes medical screening. Treatment then follows established safety protocols, with a physician supervising. This page is educational and promises no outcome.',
                'La infusión de ketamina para condiciones de dolor y del estado de ánimo es un uso fuera de indicación (off-label) administrado en un entorno clínico monitoreado. La candidatura requiere evaluación médica y el tratamiento sigue protocolos de seguridad establecidos bajo supervisión médica. Esta página es educativa y no promete ningún resultado.'),
@@ -270,16 +270,16 @@ def write(name, content):
 def build_index():
     centers = [
         ('pain-management.html', '🎯', 'Pain Management', 'Manejo del dolor',
-         'Comprehensive evaluation, image-guided interventional care, and coordinated treatment plans.',
+         'We start by finding out where the pain is coming from. If a procedure makes sense, imaging helps us place it accurately, and we keep your other doctors in the loop.',
          'Evaluación integral, procedimientos intervencionistas guiados por imagen y planes de tratamiento coordinados.'),
         ('regenerative-medicine.html', '🌱', 'Regenerative Medicine', 'Medicina regenerativa',
-         'PRP, stem cell, exosome, and peptide education — with clear, honest regulatory guidance.',
+         'Plain answers about PRP, stem cells, exosomes, and peptides, including what the rules allow and what is still unproven.',
          'Educación sobre PRP, células madre, exosomas y péptidos — con orientación regulatoria clara y honesta.'),
         ('crps-center.html', '🧠', 'CRPS Center', 'Centro de CRPS',
-         'Specialized evaluation and management for complex regional pain syndrome.',
+         'CRPS needs time and a careful exam. That is what this clinic within the clinic is for.',
          'Evaluación y manejo especializados para el síndrome de dolor regional complejo.'),
         ('ketamine-infusion.html', '💧', 'Ketamine Infusion Center', 'Centro de infusión de ketamina',
-         'Screened, monitored infusion care for selected pain and mood conditions.',
+         'Infusions for certain pain and mood conditions, after screening, with monitoring the whole time you are here.',
          'Infusiones con evaluación previa y monitoreo, para ciertas afecciones de dolor y del estado de ánimo.'),
     ]
     center_cards = '\n'.join(
@@ -292,12 +292,12 @@ def build_index():
     cond_chips = '\n'.join(
         f'<span data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=="es" else en)}</span>' for en, es in zip(conditions, conditions_es))
     why = [
-        ('Evidence-based care', 'Atención basada en la evidencia', 'Evaluation and treatment grounded in current clinical evidence.', 'Evaluación y tratamiento basados en la evidencia clínica actual.'),
-        ('Image-guided procedures', 'Procedimientos guiados por imagen', 'Precision techniques supported by imaging where appropriate.', 'Técnicas de precisión, con apoyo de imágenes cuando corresponde.'),
-        ('Individualized plans', 'Planes individualizados', 'Care plans shaped around your history, goals, and response.', 'Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento.'),
-        ('Monitored infusions', 'Infusiones monitoreadas', 'A monitored infusion setting for selected therapies.', 'Un espacio de infusión con monitoreo constante, para ciertas terapias.'),
-        ('Coordinated care', 'Atención coordinada', 'Communication with your existing physicians and care team.', 'Comunicación con sus médicos actuales y con su equipo de atención.'),
-        ('Patient-centered experience', 'Experiencia centrada en el paciente', 'Clear explanations, unhurried visits, and bilingual care.', 'Explicaciones claras, visitas sin prisa y atención bilingüe.'),
+        ('Care based on evidence', 'Atención basada en la evidencia', 'We use treatments the current evidence supports, and we will tell you when it does not.', 'Evaluación y tratamiento basados en la evidencia clínica actual.'),
+        ('Image-guided procedures', 'Procedimientos guiados por imagen', 'When a needle needs to go somewhere exact, we use imaging to guide it.', 'Técnicas de precisión, con apoyo de imágenes cuando corresponde.'),
+        ('A plan that fits you', 'Planes individualizados', 'Your history matters here, and so does what you want to get back to doing. If something is not working, the plan changes.', 'Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento.'),
+        ('Monitored infusions', 'Infusiones monitoreadas', 'Some therapies need watching. Our infusion area is set up for that.', 'Un espacio de infusión con monitoreo constante, para ciertas terapias.'),
+        ('We talk to your other doctors', 'Atención coordinada', 'With your permission, we share notes with the physicians and therapists already treating you, so nobody is working blind.', 'Comunicación con sus médicos actuales y con su equipo de atención.'),
+        ('Visits that are not rushed', 'Experiencia centrada en el paciente', 'We explain things in plain English or Spanish, and we leave time for your questions.', 'Explicaciones claras, visitas sin prisa y atención bilingüe.'),
     ]
     why_cards = '\n'.join(
         f'''<div class="card"><h3 data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=='es' else en)}</h3>
@@ -306,9 +306,9 @@ def build_index():
     body = f'''
 <section class="hero"><div class="wrap">
   {t('Boston Pain Center — Boston, Massachusetts', 'Boston Pain Center — Boston, Massachusetts', 'span', 'eyebrow')}
-  {t('Regenerate. Restore. Relieve.', 'Regenerar. Restaurar. Aliviar.', 'h1')}
+  {t('Pain care in Hyde Park, Boston', 'Regenerar. Restaurar. Aliviar.', 'h1')}
   <div class="gold-rule"></div>
-  {t('Comprehensive pain management, regenerative medicine, and interventional care — built around you and your goals.',
+  {t('If pain is running your days, come in and talk with a physician about what can actually be done. We offer interventional procedures and regenerative options, and we will be straight with you about both.',
      'Manejo integral del dolor, medicina regenerativa y procedimientos intervencionistas, todo centrado en usted y en sus objetivos.', 'p', 'lead')}
   <div class="hero-ctas">
     <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a>
@@ -323,15 +323,15 @@ def build_index():
 </div></section>
 
 <section><div class="wrap">
-  {t('Centers of Excellence', 'Centros de excelencia', 'span', 'eyebrow')}
-  {t('Specialized care, one roof', 'Atención especializada bajo un mismo techo', 'h2')}
+  {t('What we do here', 'Centros de excelencia', 'span', 'eyebrow')}
+  {t('Four areas of care, one clinic', 'Atención especializada bajo un mismo techo', 'h2')}
   <div class="gold-rule"></div>
   <div class="grid grid-4">{center_cards}</div>
 </div></section>
 
 <section class="section-alt"><div class="wrap">
   {t('Meet our physicians', 'Conozca a nuestros médicos', 'span', 'eyebrow')}
-  {t('Physician-led, patient-first', 'Atención dirigida por médicos, con el paciente primero', 'h2')}
+  {t('You will see a physician', 'Atención dirigida por médicos, con el paciente primero', 'h2')}
   <div class="gold-rule"></div>
   <div class="grid grid-2">
     <div class="card doc-card"><img class="doc-photo" src="assets/images/roberto-feliz-portrait.jpg" alt="Dr. Roberto Feliz — Boston Pain Center">
@@ -351,25 +351,25 @@ def build_index():
 
 <section><div class="wrap">
   {t('Conditions we evaluate', 'Afecciones que evaluamos', 'span', 'eyebrow')}
-  {t('Where we may be able to help', 'En qué podemos ayudarle', 'h2')}
+  {t('Problems people bring to us', 'En qué podemos ayudarle', 'h2')}
   <div class="gold-rule"></div>
   <div class="hero-badges" style="margin-top:0">{cond_chips}</div>
-  {t('Not sure if your condition fits? A consultation is the right first step.',
+  {t('Not on this list? It may still belong here. A consultation is how we find out.',
      '¿No sabe si su afección es de las que tratamos? Una consulta es el mejor primer paso.', 'p', 'kbd-hint')}
 </div></section>
 
 <section class="section-alt"><div class="wrap">
   {t('Why Boston Pain Center', 'Por qué Boston Pain Center', 'span', 'eyebrow')}
-  {t('A careful, coordinated approach', 'Un enfoque cuidadoso y coordinado', 'h2')}
+  {t('How we work', 'Un enfoque cuidadoso y coordinado', 'h2')}
   <div class="gold-rule"></div>
   <div class="grid grid-3">{why_cards}</div>
 </div></section>
 
 <section><div class="wrap"><div class="two-col">
   <div class="card">
-    {t('Care from anywhere', 'Atención desde donde esté', 'span', 'eyebrow')}
+    {t('If you cannot come in', 'Atención desde donde esté', 'span', 'eyebrow')}
     {t('Telehealth & second opinions', 'Telesalud y segundas opiniones', 'h3')}
-    {t('Meet your physician by video, or get an independent review of your diagnosis and options — wherever you are, subject to licensure and applicable law.',
+    {t('A video visit can work for a consultation or a second look at your records. Where you live and where the physician is licensed both matter, so we check that first.',
        'Reúnase con su médico por videollamada segura, u obtenga una revisión independiente de su diagnóstico y de sus opciones, dondequiera que se encuentre, según lo permitan la licencia médica y la ley aplicable.', 'p')}
     <div class="hero-ctas">
       <a class="btn btn-teal" href="telehealth.html" data-en="How Telehealth Works" data-es="Cómo funciona la telesalud">{'Cómo funciona la telesalud' if PAGE_LANG=='es' else 'How Telehealth Works'}</a>
@@ -377,9 +377,9 @@ def build_index():
     </div>
   </div>
   <div class="card">
-    {t('Learn every week', 'Aprenda cada semana', 'span', 'eyebrow')}
+    {t('Between visits', 'Aprenda cada semana', 'span', 'eyebrow')}
     {t('Dr. Feliz Podcast & daily tips', 'Podcast del Dr. Feliz y consejos diarios', 'h3')}
-    {t('A weekly podcast and short daily video tips with Dr. Roberto Feliz — plain-language education on pain, recovery, and regenerative medicine.',
+    {t('Dr. Roberto Feliz records a weekly podcast and short daily video tips. They are meant to be useful, not technical: pain, recovery, and regenerative medicine in ordinary words.',
        'Un podcast semanal y videos breves con consejos diarios del Dr. Roberto Feliz: explicaciones en lenguaje sencillo sobre el dolor, la recuperación y la medicina regenerativa.', 'p')}
     <div class="hero-ctas">
       <a class="btn btn-teal btn-sm" href="podcast.html" data-en="Listen" data-es="Escuchar">{'Escuchar' if PAGE_LANG=='es' else 'Listen'}</a>
@@ -387,53 +387,53 @@ def build_index():
     </div>
   </div>
 </div></div></section>
-{cta_band('Ready to take the first step?', 'Dé el primer paso',
+{cta_band('Not sure where to start?', 'Dé el primer paso',
           'Request a consultation or a second opinion — including if you are an international patient without insurance.',
           'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.')}
 '''
-    return page('Boston Pain Center | Regenerate. Restore. Relieve.',
+    return page('Boston Pain Center | Pain care in Hyde Park, Boston',
                 'Boston Pain Center | Regenerar. Restaurar. Aliviar.', 'home', body,
-                desc_en='Comprehensive pain management and regenerative medicine in Boston, MA. Request a consultation or second opinion online.',
+                desc_en='Boston Pain Center in Hyde Park, Boston: physician-led pain management, regenerative medicine, telehealth, and second opinions in English and Spanish.',
                 desc_es='Manejo integral del dolor y medicina regenerativa en Boston, MA. Solicite una consulta o segunda opinión en línea.')
 
 # ============================ ABOUT ============================
 def build_about():
     body = page_hero('About Boston Pain Center', 'Sobre Boston Pain Center',
-        'Care built around the person, not just the pain', 'Cuidado centrado en la persona, no solo en el dolor',
-        'Our mission is simple: evaluate carefully, guide honestly, and coordinate care for people living with pain.',
+        'We treat the person, not only the pain', 'Cuidado centrado en la persona, no solo en el dolor',
+        'People come to us because pain has narrowed their lives. Our job is to examine carefully, say honestly what may help, and keep the rest of your care team informed.',
         'Nuestra misión es clara: evaluación cuidadosa, orientación honesta y cuidado coordinado para personas que viven con dolor.')
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
   {t('Our philosophy', 'Nuestra filosofía', 'span', 'eyebrow')}
   {t('Listen first. Then plan.', 'Escuchar primero. Luego planificar.', 'h2')}
   <div class="gold-rule"></div>
-  {t('Pain is personal. Two people can share a diagnosis and live it very differently — so we start by listening. Your history, your goals, what has helped before and what has not: all of that shapes what follows.',
+  {t('Two people can carry the same diagnosis and live with it very differently. One cannot sleep. The other cannot work. So the first visit is mostly listening: your history, what you have already tried, and what you need your body to do again.',
      'El dolor es personal. Dos personas con el mismo diagnóstico pueden tener experiencias muy diferentes — por eso comenzamos escuchando. Su historial, sus objetivos y su respuesta a tratamientos previos dan forma a todo lo que sigue.', 'p')}
-  {t('From there, your physician builds a plan with you. It may combine interventional procedures, regenerative options, infusion therapy, rehabilitation, and careful medication use — always explained in plain language, in English or Spanish.',
+  {t('Then your physician builds a plan with you. Depending on the case, that might mean a procedure, a regenerative option, infusion therapy, rehabilitation, medication, or some combination. Whatever we propose, we explain it in plain language, in English or Spanish, before you decide.',
      'A partir de ahí, su médico elabora un plan que puede combinar procedimientos intervencionistas, opciones regenerativas, terapia de infusión, coordinación de rehabilitación y manejo de medicamentos — siempre explicado en lenguaje claro, en inglés o español.', 'p')}
 </div><div>
   <div class="card">{t('Our care model', 'Nuestro modelo de cuidado', 'h3')}
-  {t('1. Comprehensive evaluation — history, examination, and review of prior imaging and records.', '1. Evaluación integral — historial, examen y revisión de imágenes y registros previos.', 'p')}
-  {t('2. Plain-language diagnosis — what we found and what it means for you.', '2. Diagnóstico en lenguaje claro — lo que encontramos y lo que significa para usted.', 'p')}
-  {t('3. Individualized plan — options, benefits, risks, and alternatives discussed openly.', '3. Plan individualizado — opciones, beneficios, riesgos y alternativas discutidos abiertamente.', 'p')}
-  {t('4. Coordinated follow-through — we stay in communication with your care team.', '4. Seguimiento coordinado — nos mantenemos en comunicación con su equipo de cuidado.', 'p')}
+  {t('1. A full evaluation. We take your history, examine you, and read your prior imaging and records.', '1. Evaluación integral — historial, examen y revisión de imágenes y registros previos.', 'p')}
+  {t('2. A diagnosis in plain words: what we found, and what it means for your daily life.', '2. Diagnóstico en lenguaje claro — lo que encontramos y lo que significa para usted.', 'p')}
+  {t('3. Your options, laid out openly, with benefits, risks, and the alternatives, including doing nothing for now.', '3. Plan individualizado — opciones, beneficios, riesgos y alternativas discutidos abiertamente.', 'p')}
+  {t('4. Follow-through. We stay in touch with your other doctors and adjust the plan as you respond.', '4. Seguimiento coordinado — nos mantenemos en comunicación con su equipo de cuidado.', 'p')}
   </div>
 </div></div></div></section>
 <section class="section-alt"><div class="wrap">
   {t('What guides us', 'Lo que nos guía', 'span', 'eyebrow')}
   {t('Our commitments', 'Nuestros compromisos', 'h2')}<div class="gold-rule"></div>
   <div class="grid grid-3">
-    <div class="card">{t('Honest guidance', 'Orientación honesta', 'h3')}{t('If a treatment is unlikely to help you, we will say so — and explain what might.', 'Si es poco probable que un tratamiento le ayude, se lo diremos — y le explicaremos qué podría ayudar.', 'p')}</div>
-    <div class="card">{t('No outcome promises', 'Sin promesas de resultados', 'h3')}{t('Medicine has uncertainties. We talk about realistic expectations — never guarantees.', 'La medicina tiene incertidumbres. Discutimos expectativas realistas, nunca garantías.', 'p')}</div>
-    <div class="card">{t('Bilingual care', 'Atención bilingüe', 'h3')}{t('Full care in English and Spanish. Understanding your plan matters.', 'Atención completa en inglés y español — porque entender su plan es importante.', 'p')}</div>
+    <div class="card">{t('Honest guidance', 'Orientación honesta', 'h3')}{t('If we think a treatment is unlikely to help you, we will say so, and we will talk about what might.', 'Si es poco probable que un tratamiento le ayude, se lo diremos — y le explicaremos qué podría ayudar.', 'p')}</div>
+    <div class="card">{t('No outcome promises', 'Sin promesas de resultados', 'h3')}{t('No honest physician can guarantee a result. We would rather set expectations you can plan around.', 'La medicina tiene incertidumbres. Discutimos expectativas realistas, nunca garantías.', 'p')}</div>
+    <div class="card">{t('Bilingual care', 'Atención bilingüe', 'h3')}{t('Everything here happens in English or Spanish, from the front desk to the procedure room. You should never leave unsure of what was said.', 'Atención completa en inglés y español — porque entender su plan es importante.', 'p')}</div>
   </div>
 </div></section>
-{cta_band('Meet the physicians behind the mission', 'Conozca a los médicos detrás de la misión',
-          'Care led by physicians.',
+{cta_band('Meet the physicians', 'Conozca a los médicos detrás de la misión',
+          'Your care here is led by physicians, not handed off.',
           'Atención dirigida por médicos, con perfiles publicados después de la verificación.')}
 '''
     return page('About | Boston Pain Center', 'Nosotros | Boston Pain Center', 'about', body,
-                desc_en='Mission, philosophy, and care model of Boston Pain Center.',
+                desc_en='How Boston Pain Center works: careful evaluation, honest guidance, and care in English and Spanish.',
                 desc_es='Misión, filosofía y modelo de cuidado de Boston Pain Center.')
 
 # ============================ MEMORIAL ============================
@@ -659,7 +659,7 @@ def vision_figure(src, alt_en, alt_es, cap_en, cap_es, wide=False):
 def build_medical_city(part='vision'):
     body = page_hero('Our Vision', 'Nuestra visión',
         'Medical City of Boston', 'Medical City of Boston',
-        'The hub we are building toward: one destination where prevention, treatment, recovery, and advanced care live together — with physicians leading, side by side.',
+        'The idea is a single place in Boston where prevention, treatment, recovery, and more complex care sit together, with physicians leading the work side by side.',
         'El centro que estamos construyendo: un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — dirigido por médicos, mano a mano.',
         tagline_en='MCB · Made to Measure · Free to Choose · Boston',
         tagline_es='MCB · Hecho a Medida · Libre de Elegir · Boston')
@@ -668,77 +668,77 @@ def build_medical_city(part='vision'):
   <div style="margin-bottom:36px">{vision_figure('assets/images/medcity/campus-dawn.jpg',
     'Concept rendering of the future Medical City of Boston campus at dawn — pavilions and terraced gardens above the river, with the Boston skyline behind',
     'Representación conceptual del futuro campus de Medical City of Boston al amanecer — pabellones y jardines en terrazas sobre el río, con el horizonte de Boston detrás',
-    'Concept rendering — Medical City of Boston as envisioned: a luminous campus of pavilions and healing gardens, at dawn.',
+    'Concept rendering of Medical City of Boston at dawn: pavilions and gardens as we imagine them.',
     'Representación conceptual — Medical City of Boston tal como se concibe: un campus luminoso de pabellones y jardines curativos, al amanecer.', wide=True)}</div>
 <div class="two-col"><div>
   {t('Why a medical city', 'Por qué una ciudad médica', 'span', 'eyebrow')}
-  {t('Care today is fragmented. We are building it whole again.', 'Hoy el cuidado está fragmentado. Lo estamos construyendo completo.', 'h2')}
+  {t('Care today is scattered. We want to bring it together.', 'Hoy el cuidado está fragmentado. Lo estamos construyendo completo.', 'h2')}
   <div class="gold-rule"></div>
-  {t('Patients with complex conditions move from office to office, repeating their story at every door, while the people treating them rarely share one plan. Medical City of Boston is our answer: a single hub where the specialties, the advanced services, and the human support a patient needs are gathered in one place, under one coordinated plan.',
+  {t('Anyone who has been seriously ill knows the routine. One office, then another. The same story told at every door, while the people treating you rarely work from the same plan. Medical City of Boston is our answer to that: the specialties, the services, and the human support a patient needs, gathered in one place and working from one plan.',
      'Los pacientes con condiciones complejas pasan de consultorio en consultorio, repitiendo su historia en cada puerta, mientras quienes los tratan rara vez comparten un solo plan. Medical City of Boston es nuestra respuesta: un único centro donde las especialidades, los servicios avanzados y el apoyo humano que un paciente necesita se reúnen en un solo lugar, bajo un plan coordinado.', 'p')}
-  {t('It is a vision in development — being designed, built, and earned step by step. The care we provide today at Boston Pain Clinic is where it begins.',
+  {t('For now it is a vision in development. It will have to be designed, built, and earned step by step. The care we give today at Boston Pain Clinic is where it starts.',
      'Es una visión en desarrollo — que se diseña, se construye y se gana paso a paso. El cuidado que hoy brindamos en Boston Pain Clinic es donde comienza.', 'p')}
 </div><div>
   <div class="card">{t('Presented by', 'Presentado por', 'h3')}
   {t('Medical City of Boston is the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc.', 'Medical City of Boston es la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc.', 'p')}
-  {t('It is built on their combined 50+ years of national and international healthcare experience — national practice rooted in Boston, and international work across borders, brought together in one city of care.', 'Se construye sobre sus más de 50 años combinados de experiencia en salud, nacional e internacional — práctica nacional con raíces en Boston y trabajo internacional a través de fronteras, reunidos en una sola ciudad del cuidado.', 'p')}
+  {t('Between them they bring more than 50 years of healthcare experience, in the United States and internationally. One career is rooted in Boston practice; the other has worked across borders. The vision brings both together.', 'Se construye sobre sus más de 50 años combinados de experiencia en salud, nacional e internacional — práctica nacional con raíces en Boston y trabajo internacional a través de fronteras, reunidos en una sola ciudad del cuidado.', 'p')}
   </div>
   <div class="card" style="margin-top:18px;text-align:center">{t('The scale of the vision', 'La escala de la visión', 'h3')}
   <p style="font-size:2rem;font-weight:800;margin:.2rem 0">400,000 <span data-en="sq ft" data-es="pies²">{'pies²' if PAGE_LANG=='es' else 'sq ft'}</span></p>
-  {t('At full build-out, Medical City of Boston is envisioned as a 400,000-square-foot medical city — large enough to hold the whole journey of care under one roof.', 'En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo.', 'p')}
+  {t('At full build-out we picture 400,000 square feet. That is the scale it takes to hold a patient’s whole course of care under one roof.', 'En su desarrollo completo, Medical City of Boston se concibe como una ciudad médica de 400,000 pies cuadrados — un centro con el tamaño para albergar todo el recorrido del cuidado bajo un mismo techo.', 'p')}
   </div>
 </div></div></div></section>
 <section class="section-alt"><div class="wrap">
   {t('Vision', 'Visión', 'span', 'eyebrow')}
   {t('What we see', 'Lo que vemos', 'h2')}<div class="gold-rule"></div>
-  {t('We envision one destination where prevention, treatment, recovery, and advanced care live together — a medical city where every patient is known, every service is connected, and no one faces a complex illness without a team beside them. Neighborhood clinics across the region will feed one central hub, so care begins close to home and continues, without interruption, at the highest level. Within the city, a dedicated Right to Try Infirmary will serve patients with complex, refractory, or life-threatening conditions who have run out of ordinary options — exploring the possibilities that remain with discipline, honesty, and dignity. And alongside the care, research and education will advance — including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH — so that what is learned in Boston reaches patients everywhere.',
+  {t('Picture a place where prevention, treatment, recovery, and complex care are not in separate buildings across town. The patient is known by name. The services talk to each other. Nobody faces a hard illness alone. Neighborhood clinics across the region would feed one central hub, so care can start near home and continue at a higher level without starting over. Inside the city, a dedicated Right to Try Infirmary would serve people with complex, refractory, or life-threatening conditions who have run out of ordinary options, and it would explore what remains with discipline, honesty, and dignity. Research and teaching would run alongside the care, including the mission of Dr.Adriana Feliz Foundation,Inc to find answers for HLH, so that what is learned in Boston can reach patients elsewhere.',
      'Visualizamos un solo destino donde la prevención, el tratamiento, la recuperación y el cuidado avanzado conviven — una ciudad médica donde cada paciente es conocido, cada servicio está conectado y nadie enfrenta una enfermedad compleja sin un equipo a su lado. Las clínicas de barrio de toda la región alimentarán un centro principal, para que el cuidado comience cerca de casa y continúe, sin interrupción, al más alto nivel. Dentro de la ciudad, un Right to Try Infirmary dedicado atenderá a pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias — explorando las posibilidades que quedan con disciplina, honestidad y dignidad. Y junto al cuidado, avanzarán la investigación y la educación — incluyendo la misión de Dr.Adriana Feliz Foundation,Inc de encontrar respuestas para la HLH — para que lo que se aprenda en Boston llegue a pacientes en todas partes.', 'p', 'lead')}
   <div class="grid grid-3" style="margin:0 0 22px">
     {vision_figure('assets/images/medcity/atrium.jpg',
     'Concept rendering of the central healing hall — a light-filled atrium with trees, gardens, and a reflecting pool',
     'Representación conceptual del salón central de sanación — un atrio lleno de luz con árboles, jardines y un estanque de reflejo',
-    'Concept rendering — the healing hall: light and gardens at the heart of the city.',
+    'Concept rendering of the central hall, with light and gardens at the heart of the campus.',
     'Representación conceptual — el salón de sanación: luz y jardines en el corazón de la ciudad.')}
     {vision_figure('assets/images/medcity/garden.jpg',
     'Concept rendering of a healing garden courtyard with a reflecting pool, between brick-and-glass pavilions',
     'Representación conceptual de un jardín curativo con un estanque de reflejo, entre pabellones de ladrillo y cristal',
-    'Concept rendering — healing gardens between the pavilions.',
+    'Concept rendering of a garden courtyard between the pavilions.',
     'Representación conceptual — jardines curativos entre los pabellones.')}
     {vision_figure('assets/images/medcity/infirmary.jpg',
     'Concept rendering of a Right to Try Infirmary suite — calm advanced care with warm wood, family seating, and a garden view',
     'Representación conceptual de una suite del Right to Try Infirmary — cuidado avanzado y sereno, con madera cálida, espacio para la familia y vista al jardín',
-    'Concept rendering — the Right to Try Infirmary: advanced care, with room for family.',
+    'Concept rendering of the Right to Try Infirmary, with room for family to stay close.',
     'Representación conceptual — el Right to Try Infirmary: cuidado avanzado, con espacio para la familia.')}
   </div>
   <div class="grid grid-2">
-    <div class="card">{t('Integrated, whole-person care', 'Cuidado integral de la persona completa', 'h3')}{t('Prevention, diagnosis, treatment, rehabilitation, and recovery are not separate stops. In the medical city they are one continuous plan, built around the whole person — body, mind, and family.', 'La prevención, el diagnóstico, el tratamiento, la rehabilitación y la recuperación no son paradas separadas. En la ciudad médica son un solo plan continuo, construido alrededor de la persona completa — cuerpo, mente y familia.', 'p')}</div>
-    <div class="card">{t('One hub, neighborhood doors', 'Un centro, puertas en los barrios', 'h3')}{t('A network of neighborhood clinics brings care close to home and feeds one central hub — so a patient can start nearby and, when their condition demands it, continue at the highest level without starting over.', 'Una red de clínicas de barrio acerca el cuidado al hogar y alimenta un centro principal — para que el paciente pueda comenzar cerca y, cuando su condición lo exige, continuar al más alto nivel sin empezar de nuevo.', 'p')}</div>
-    <div class="card">{t('The Right to Try Infirmary', 'El Right to Try Infirmary', 'h3')}{t('A dedicated advanced-care division for patients with complex, refractory, or life-threatening conditions who have run out of ordinary options. Its name describes a mission — exploring remaining options — never a promise: every possibility is weighed with discipline, evidence, and informed consent.', 'Una división dedicada de cuidado avanzado para pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias. Su nombre describe una misión — explorar las opciones restantes — nunca una promesa: cada posibilidad se evalúa con disciplina, evidencia y consentimiento informado.', 'p')}</div>
-    <div class="card">{t('Research and education', 'Investigación y educación', 'h3')}{t('Care that learns as it goes. Research and teaching advance alongside treatment — including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz — so each patient benefits from what the last one taught us.', 'Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó.', 'p')}</div>
+    <div class="card">{t('Care for the whole person', 'Cuidado integral de la persona completa', 'h3')}{t('Prevention, diagnosis, treatment, rehabilitation, and recovery should not feel like separate stops on a bus route. Here they would be one continuous plan, built around the person and the family around them.', 'La prevención, el diagnóstico, el tratamiento, la rehabilitación y la recuperación no son paradas separadas. En la ciudad médica son un solo plan continuo, construido alrededor de la persona completa — cuerpo, mente y familia.', 'p')}</div>
+    <div class="card">{t('Close to home first', 'Un centro, puertas en los barrios', 'h3')}{t('Neighborhood clinics would bring care close to home and feed one central hub. A patient could start nearby and, if the condition demanded more, continue at the highest level without telling the whole story again.', 'Una red de clínicas de barrio acerca el cuidado al hogar y alimenta un centro principal — para que el paciente pueda comenzar cerca y, cuando su condición lo exige, continuar al más alto nivel sin empezar de nuevo.', 'p')}</div>
+    <div class="card">{t('The Right to Try Infirmary', 'El Right to Try Infirmary', 'h3')}{t('This would be a dedicated division for patients whose conditions are complex, refractory, or life-threatening, and who have run out of ordinary options. The name describes a mission, not a promise. Every remaining possibility would be weighed against the evidence, with informed consent.', 'Una división dedicada de cuidado avanzado para pacientes con condiciones complejas, refractarias o potencialmente mortales que han agotado las opciones ordinarias. Su nombre describe una misión — explorar las opciones restantes — nunca una promesa: cada posibilidad se evalúa con disciplina, evidencia y consentimiento informado.', 'p')}</div>
+    <div class="card">{t('Research and education', 'Investigación y educación', 'h3')}{t('Good care learns. Research and teaching would advance alongside treatment, including the HLH research mission of Dr.Adriana Feliz Foundation,Inc, carried in memory of Dr. Adriana Feliz. Each patient should benefit from what the last one taught us.', 'Un cuidado que aprende. La investigación y la enseñanza avanzan junto al tratamiento — incluyendo la misión de investigación sobre HLH de Dr.Adriana Feliz Foundation,Inc, llevada en memoria de la Dra. Adriana Feliz — para que cada paciente se beneficie de lo que el anterior nos enseñó.', 'p')}</div>
   </div>
 </div></section>
 ''' if part == 'vision' else '') + ('' if part == 'vision' else f'''
 <section><div class="wrap">
   {t('Mission', 'Misión', 'span', 'eyebrow')}
   {t('What we are here to do', 'Lo que estamos aquí para hacer', 'h2')}<div class="gold-rule"></div>
-  {t('Our mission is to build that city of care in Boston: coordinated, physician-led medicine, practiced side by side. We will open the doors of advanced care to the communities we serve — including the Latino and working families who have always been at the heart of our practice. Every patient will follow one personal plan — before, during, and after treatment — carried by a single team that knows their name, their history, and their goals. And when illness is most advanced, we will keep dignity and family at the center of care, always.',
+  {t('Our mission is to build that city of care in Boston. Physicians would lead it, working side by side, and its doors would be open to the communities we serve, including the Latino and working families who have always been at the heart of our practice. Each patient would follow one personal plan before, during, and after treatment, carried by a single team that knows their name and their history. And when illness is at its most advanced, dignity and family stay at the center. Always.',
      'Nuestra misión es construir esa ciudad del cuidado en Boston: medicina coordinada, dirigida por médicos, practicada mano a mano. Abriremos las puertas del cuidado avanzado a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras que siempre han estado en el corazón de nuestra práctica. Cada paciente seguirá un solo plan personal — antes, durante y después del tratamiento — llevado por un único equipo que conoce su nombre, su historia y sus metas. Y cuando la enfermedad esté más avanzada, mantendremos la dignidad y a la familia en el centro del cuidado, siempre.', 'p', 'lead')}
   <div class="grid grid-2">
-    <div class="card">{t('Led by physicians, side by side', 'Dirigido por médicos, mano a mano', 'h3')}{t('Physicians lead the care, and they stay accountable for it: Dr. Roberto Feliz and Dr. Mohammed Morgan, side by side, with one team around each patient.', 'Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente.', 'p')}</div>
-    <div class="card">{t('Access for our communities', 'Acceso para nuestras comunidades', 'h3')}{t('Advanced care belongs to the communities we serve, including Latino and working families. Care in English and Spanish, explained plainly, close to home.', 'El cuidado avanzado pertenece a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras. Atención en inglés y español, explicada en lenguaje claro, cerca de casa.', 'p')}</div>
-    <div class="card">{t('One personal plan', 'Un solo plan personal', 'h3')}{t('Before, during, and after treatment, every patient follows one personal plan — no repeated stories, no lost threads, no one navigating the system alone.', 'Antes, durante y después del tratamiento, cada paciente sigue un solo plan personal — sin historias repetidas, sin hilos perdidos, sin nadie navegando el sistema solo.', 'p')}</div>
-    <div class="card">{t('Dignity and family at the center', 'La dignidad y la familia en el centro', 'h3')}{t('Especially in advanced care, dignity is not an extra. Family nearby, honest conversation, real comfort — that is the center of how we will practice.', 'Especialmente en el cuidado avanzado, la dignidad no es un extra. La presencia de la familia, la conversación honesta y el consuelo están en el centro de cómo practicaremos.', 'p')}</div>
+    <div class="card">{t('Led by physicians, side by side', 'Dirigido por médicos, mano a mano', 'h3')}{t('Dr. Roberto Feliz and Dr. Mohammed Morgan would lead the care themselves and answer for it, with one team around each patient.', 'Los médicos dirigen el cuidado y responden por él — el Dr. Roberto Feliz y el Dr. Mohammed Morgan, mano a mano, con un solo equipo alrededor de cada paciente.', 'p')}</div>
+    <div class="card">{t('Access for our communities', 'Acceso para nuestras comunidades', 'h3')}{t('Complex care should not belong only to people who can travel for it. It belongs in the communities we serve, including Latino and working families, in English and Spanish, explained plainly and close to home.', 'El cuidado avanzado pertenece a las comunidades a las que servimos — incluyendo a las familias latinas y trabajadoras. Atención en inglés y español, explicada en lenguaje claro, cerca de casa.', 'p')}</div>
+    <div class="card">{t('One personal plan', 'Un solo plan personal', 'h3')}{t('One plan, from the first visit through recovery. No repeating your story at every door. No lost threads. Nobody left to navigate the system alone.', 'Antes, durante y después del tratamiento, cada paciente sigue un solo plan personal — sin historias repetidas, sin hilos perdidos, sin nadie navegando el sistema solo.', 'p')}</div>
+    <div class="card">{t('Dignity and family at the center', 'La dignidad y la familia en el centro', 'h3')}{t('When care gets complicated, dignity is not a decoration. Family nearby, honest conversation, real comfort: that is how we intend to practice.', 'Especialmente en el cuidado avanzado, la dignidad no es un extra. La presencia de la familia, la conversación honesta y el consuelo están en el centro de cómo practicaremos.', 'p')}</div>
   </div>
   <div class="notice notice-info" style="margin-top:26px"><h4 data-en="Where the vision stands" data-es="Dónde está la visión">Dónde está la visión</h4>
-  <p data-en="{esc('Medical City of Boston is still a vision in development. It is not open yet, and no services are offered under its name today. Care is available now at Boston Pain Clinic — and every patient we serve today helps build toward it.')}" data-es="{esc('Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella.')}">{'Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella.' if PAGE_LANG=='es' else 'Medical City of Boston is still a vision in development. It is not open yet, and no services are offered under its name today. Care is available now at Boston Pain Clinic — and every patient we serve today helps build toward it.'}</p></div>
+  <p data-en="{esc('To be clear about where things stand: Medical City of Boston is still a vision in development. It is not open, and no services are offered under its name today. Care is available now at Boston Pain Clinic, and every patient we serve today is part of building toward it.')}" data-es="{esc('Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella.')}">{'Medical City of Boston es una visión en desarrollo. Aún no está abierto y hoy no se ofrece ningún servicio bajo su nombre. La atención está disponible ahora en Boston Pain Clinic — y cada paciente que atendemos hoy es parte de construir hacia ella.' if PAGE_LANG=='es' else 'To be clear about where things stand: Medical City of Boston is still a vision in development. It is not open, and no services are offered under its name today. Care is available now at Boston Pain Clinic, and every patient we serve today is part of building toward it.'}</p></div>
   <div style="margin-top:26px">{vision_figure('assets/images/medcity/boston-skyline.jpg',
     'Photograph of Boston at dusk — the John Hancock Tower and Back Bay above the Charles River',
     'Fotografía de Boston al atardecer — la torre John Hancock y Back Bay sobre el río Charles',
-    'Boston, Massachusetts — the city this vision calls home. (Photograph: Andrés García, via Pexels.)',
+    'Boston, Massachusetts, the city this vision calls home. Photograph: Andrés García, via Pexels.',
     'Boston, Massachusetts — la ciudad que esta visión llama hogar. (Fotografía: Andrés García, vía Pexels.)')}</div>
 </div></section>
 {cta_band('Care today, at Boston Pain Clinic', 'Atención hoy, en Boston Pain Clinic',
-          'The vision is being built. The care is already here — request a consultation with our physicians.',
+          'The vision is still being built. The care is already here. Request a consultation with our physicians.',
           'La visión se está construyendo. La atención ya está aquí — solicite una consulta con nuestros médicos.')}
 ''')
     if part == 'vision':
@@ -750,11 +750,11 @@ def build_medical_city(part='vision'):
 </div></section>
 '''
         return page('Medical City of Boston — Vision | Boston Pain Center', 'Medical City of Boston — Visión | Boston Pain Center', 'medcity', body,
-                desc_en='Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision.',
+                desc_en='Medical City of Boston, the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc.',
                 desc_es='Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión.')
     # mission part: hero already rendered; retitle via page() below
     return page('Medical City of Boston — Mission | Boston Pain Center', 'Medical City of Boston — Misión | Boston Pain Center', 'medcity', body,
-                desc_en='Medical City of Boston — the hub vision of Dr. Roberto Feliz and Dr. Mohammed Morgan, presented by Boston Pain Clinic and IEC, Inc. Vision and mission.',
+                desc_en='The mission behind Medical City of Boston, presented by Boston Pain Clinic and IEC, Inc.',
                 desc_es='Medical City of Boston — la visión central del Dr. Roberto Feliz y el Dr. Mohammed Morgan, presentada por Boston Pain Clinic e IEC, Inc. Visión y misión.')
 
 # ============================ PHYSICIANS ============================
@@ -785,7 +785,7 @@ def physician_page(slug, name, initials, extra_sections_en_es, photo=None):
 </div>
 <div>
   <div class="card">{t('Schedule with '+name, 'Agendar con '+name, 'h3')}
-  {t('Consultations are available in person and by telehealth, where appropriate.',
+  {t('You can be seen in person, or by telehealth when that fits your case.',
      'Consultas disponibles en persona y por telesalud, cuando sea apropiado.', 'p')}
   <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a></div>
   <div class="card" style="margin-top:18px">{t('A note on credentials', 'Una nota sobre las credenciales', 'h3')}
@@ -803,13 +803,13 @@ def build_roberto():
          '',
          'Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Roberto Feliz después de la revisión.'),
         ('Clinical interests', 'Intereses clínicos',
-         'Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.',
+         'Outside the clinic, Dr. Feliz hosts the weekly Dr. Feliz Podcast and records the daily video tips.',
          'Se publican después de la verificación. El Dr. Feliz presenta el podcast semanal Dr. Feliz y la serie diaria de consejos en video.'),
         ('Procedures & services', 'Procedimientos y servicios',
          '',
          'Aquí aparecerá una lista verificada de procedimientos y servicios.'),
         ('Media & education', 'Medios y educación',
-         'Weekly podcast host and daily video tips educator — new content every week.',
+         'He hosts the weekly podcast and the daily video tips, with new content every week.',
          'Presentador del podcast semanal y educador de los consejos diarios en video — contenido nuevo cada semana.'),
     ], photo='assets/images/roberto-feliz-portrait.jpg')
 
@@ -830,8 +830,38 @@ def build_eddie():
     ])
 
 # ============================ SERVICE PAGES ============================
+SERVICE_COPY_EN = {
+    # English side copy varies by page so service pages do not read as one
+    # template. The Spanish strings in service_page stay exactly as they were.
+    'pain': ('Tell us where it hurts and how long it has been going on. We will talk through your options together, and second opinions for international patients are welcome too.',
+             'Nothing here starts with a procedure. It starts with a physician sitting down, examining you, and evaluating your case. What you read on this site is education, not medical advice for your situation.',
+             'Pain management in Hyde Park, Boston: careful evaluation first, then a plan that may include image-guided procedures, rehabilitation, or medication.'),
+    'prp': ('Thinking about PRP? Bring your imaging and your questions, and we will tell you plainly whether it fits your case. International patients can ask for a second opinion too.',
+            'A physician evaluates you before any PRP discussion goes further. This page is education, not medical advice for your situation.',
+            'PRP therapy at Boston Pain Center: platelet-rich plasma from your own blood for selected tendon, ligament, and joint conditions.'),
+    'stem': ('Questions about stem cell options are welcome here, including hard ones about evidence and legality. International patients can request a second opinion as well.',
+             'Every case begins with an in-person physician evaluation. What you read here is education, not medical advice for your situation.',
+             'Stem cell therapy, explained honestly: the science, the current evidence, FDA regulation, and who may be a candidate.'),
+    'exosome': ('If you have read claims about exosomes elsewhere, bring them in. We will go through what is known and what is not, and international second opinions are welcome.',
+                'Exosome discussions here start with a physician evaluation, never with a sale. This page is education, not medical advice for your situation.',
+                'Exosomes explained: what these cell messengers are, why treatment use is still investigational, and how regulation applies.'),
+    'peptide': ('Curious whether a peptide could fit your case? That conversation starts with your history and your labs, not with a product list. International second opinions are welcome too.',
+                'A physician reviews your case before any peptide option is discussed. What you read here is education, not medical advice for your situation.',
+                'Peptide therapy at Boston Pain Center: what peptides are, off-label uses, safety questions, and why evaluation comes first.'),
+    'ketamine': ('If other approaches have not been enough, ask us whether ketamine infusion belongs in the conversation. Screening comes first, and international second opinions are welcome.',
+                 'No infusion happens without screening and a physician’s judgment that it is appropriate. This page is education, not medical advice for your situation.',
+                 'Ketamine infusion center in Boston: screening, monitored sessions, off-label use for selected pain and mood conditions, and aftercare.'),
+    'crps': ('Living with CRPS, or told you might have it? Come in with your records and let us look at the whole picture. Second opinions for international patients are welcome too.',
+             'CRPS care here starts with a careful in-person evaluation. What you read on this site is education, not medical advice for your situation.',
+             'CRPS care in Boston: clinical diagnosis, coordinated treatment, second opinions, and a printable preparation checklist.'),
+}
+
 def service_page(active, eyebrow_en, eyebrow_es, h1_en, h1_es, lead_en, lead_es,
                  sections, faqs, notice_kind=None, guides=None, cta_service='consult_new'):
+    cta_en, note_en, desc_en = SERVICE_COPY_EN.get(active, (
+        'Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.',
+        'Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.',
+        lead_en))
     body = page_hero(eyebrow_en, eyebrow_es, h1_en, h1_es, lead_en, lead_es)
     secs = ''
     for h_en, h_es, b_en, b_es in sections:
@@ -847,106 +877,106 @@ def service_page(active, eyebrow_en, eyebrow_es, h1_en, h1_es, lead_en, lead_es,
   <div style="margin-top:28px">{t('Frequently asked questions', 'Preguntas frecuentes', 'h2')}{faq(faqs)}</div>
 </div><div>
   <div class="card">{t('Take the next step', 'Dé el siguiente paso', 'h3')}
-  {t('Tell us what is going on, and we will talk through your options together. Second opinions for international patients are welcome, too.',
+  {t(cta_en,
      'Solicite una consulta para discutir sus opciones — incluyendo segundas opiniones para pacientes internacionales.', 'p')}
   <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a>
   <div style="margin-top:.8rem"><a href="second-opinions.html" data-en="Or request a second opinion →" data-es="O solicite una segunda opinión →">{'O solicite una segunda opinión →' if PAGE_LANG=='es' else 'Or request a second opinion →'}</a></div></div>
   <div class="card" style="margin-top:18px">{t('Good to know', 'Conviene saber', 'h3')}
-  {t('Every plan here starts the same way: a physician sits down with you and evaluates your case. What you read on this site is education, not medical advice for your situation.',
+  {t(note_en,
      'Todo plan comienza con una evaluación médica individualizada. El contenido educativo de este sitio no es consejo médico para su situación específica.', 'p')}</div>
 </div></div></div></section>
 '''
     return page(h1_en + ' | Boston Pain Center', h1_es + ' | Boston Pain Center', active, body,
-                desc_en=lead_en, desc_es=lead_es)
+                desc_en=desc_en, desc_es=lead_es)
 
 def build_pain():
     return service_page('pain', 'Pain Management', 'Manejo del dolor',
-        'Comprehensive pain management', 'Manejo integral del dolor',
-        'Careful evaluation first — then a coordinated plan that may include interventional procedures, rehabilitation, and medication stewardship.',
+        'Pain management', 'Manejo integral del dolor',
+        'It starts with a careful evaluation. Only then do we talk about a plan, which may involve a procedure, rehabilitation, medication, or a mix of the three.',
         'Primero una evaluación cuidadosa — luego un plan coordinado que puede incluir procedimientos intervencionistas, rehabilitación y manejo de medicamentos.',
         [
             ('Evaluation', 'Evaluación',
-             'Your visit starts with a thorough history and examination, plus review of prior imaging, procedures, and treatments — so the plan builds on what is already known.',
+             'We take a full history and examine you, and we read your prior imaging, procedure reports, and treatment records. There is no point repeating what has already been tried.',
              'Su visita comienza con un historial y examen exhaustivos, además de la revisión de imágenes, procedimientos y tratamientos previos — para que el plan se base en lo que ya se conoce.'),
             ('Interventional care', 'Cuidado intervencionista',
-             'Where appropriate, image-guided procedures can target the source of pain as part of a broader plan — always discussed with benefits, risks, and alternatives.',
+             'For some patients, an image-guided procedure can reach the source of the pain. It is never the whole plan by itself, and we go over the benefits, the risks, and the alternatives first.',
              'Cuando es apropiado, los procedimientos guiados por imagen pueden tratar la fuente del dolor como parte de un plan más amplio — siempre discutiendo beneficios, riesgos y alternativas.'),
-            ('Coordinated follow-through', 'Seguimiento coordinado',
-             'We coordinate with your primary care physician, specialists, and therapists, and adjust the plan based on your response over time.',
+            ('Keeping everyone informed', 'Seguimiento coordinado',
+             'Your primary care physician, your specialists, and your therapists should know what we are doing. We coordinate with them and change the plan as we see how you respond.',
              'Coordinamos con su médico primario, especialistas y terapeutas, y ajustamos el plan según su respuesta en el tiempo.'),
-            ('Medication stewardship', 'Manejo responsable de medicamentos',
-             'Thoughtful, monitored use of medications as one part of the plan — with attention to safety, interactions, and your goals.',
+            ('Medication, used carefully', 'Manejo responsable de medicamentos',
+             'Medication can help, and it can also cause harm. We use it as one part of the plan, watch for interactions, and keep your goals in view.',
              'Uso cuidadoso y monitoreado de medicamentos como una parte del plan — con atención a la seguridad, las interacciones y sus objetivos.'),
         ],
         [
             ('What should I bring to my first visit?', '¿Qué debo llevar a mi primera visita?',
-             'Prior imaging (MRI, X-ray, CT), procedure reports, a medication list, and any records from previous pain treatments help us evaluate you efficiently.',
+             'Bring what you have: MRI, X-ray, or CT images, procedure reports, a medication list, and records from earlier pain treatment. The more we can read before we examine you, the better the visit goes.',
              'Imágenes previas (resonancia, rayos X, tomografía), informes de procedimientos, una lista de medicamentos y registros de tratamientos previos nos ayudan a evaluarle eficientemente.'),
             ('Will I need a procedure?', '¿Necesitaré un procedimiento?',
-             'Not necessarily. Procedures are one tool among several; your physician will recommend only what fits your evaluation, and explain alternatives.',
+             'Not necessarily. A procedure is one tool among several. Your physician will recommend only what fits your evaluation, and will explain the alternatives either way.',
              'No necesariamente. Los procedimientos son una herramienta entre varias; su médico recomendará solo lo que corresponda a su evaluación y le explicará las alternativas.'),
             ('Do you treat my condition?', '¿Tratan mi condición?',
-             'We evaluate a wide range of painful conditions. A consultation is the right way to determine whether our care fits your situation.',
+             'We evaluate a wide range of painful conditions. The honest way to find out whether we can help is a consultation.',
              'Evaluamos una amplia gama de condiciones dolorosas. Una consulta es la forma correcta de determinar si nuestro cuidado se adapta a su situación.'),
         ])
 
 def build_regen_hub():
     cards = [
-        ('prp-therapy.html', 'PRP Therapy', 'Terapia PRP', 'Platelet-rich plasma: who may be a candidate, uses, and FAQs.', 'Plasma rico en plaquetas — candidatura, usos y preguntas frecuentes.'),
-        ('stem-cell-therapy.html', 'Stem Cell Therapy', 'Terapia con células madre', 'Educational overview with regulatory guidance.', 'Resumen educativo con orientación regulatoria.'),
-        ('exosome-therapy.html', 'Exosome Therapy', 'Terapia con exosomas', 'An emerging, investigational area — explained carefully.', 'Un área emergente y de investigación — explicada con cuidado.'),
-        ('peptide-therapy.html', 'Peptide Therapy', 'Terapia con péptidos', 'An individual consultation, with the rules explained clearly.', 'Consulta individualizada con claridad regulatoria.'),
+        ('prp-therapy.html', 'PRP Therapy', 'Terapia PRP', 'Platelet-rich plasma from your own blood. Who may be a candidate, and the questions patients ask most.', 'Plasma rico en plaquetas — candidatura, usos y preguntas frecuentes.'),
+        ('stem-cell-therapy.html', 'Stem Cell Therapy', 'Terapia con células madre', 'What stem cell approaches can and cannot do today, and where the FDA draws the line.', 'Resumen educativo con orientación regulatoria.'),
+        ('exosome-therapy.html', 'Exosome Therapy', 'Terapia con exosomas', 'A new and still investigational area. We explain it carefully, including what is not known.', 'Un área emergente y de investigación — explicada con cuidado.'),
+        ('peptide-therapy.html', 'Peptide Therapy', 'Terapia con péptidos', 'Peptides, considered case by case, with the rules explained before anything else.', 'Consulta individualizada con claridad regulatoria.'),
     ]
     ch = '\n'.join(f'''<div class="card"><h3 data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=='es' else en)}</h3>
       <p data-en="{esc(den)}" data-es="{esc(des)}">{esc(des if PAGE_LANG=='es' else den)}</p>
       <a class="card-link" href="{h}" data-en="Learn more →" data-es="Más información →">{'Más información →' if PAGE_LANG=='es' else 'Learn more →'}</a></div>'''
       for h, en, es, den, des in cards)
     body = page_hero('Regenerative Medicine', 'Medicina regenerativa',
-        'Regenerative medicine, explained honestly', 'Medicina regenerativa, explicada con honestidad',
-        'Education on PRP, stem cell, exosome, and peptide therapies — what they are, who they may suit, and the regulations that govern them.',
+        'Regenerative medicine, without the sales pitch', 'Medicina regenerativa, explicada con honestidad',
+        'What PRP, stem cell, exosome, and peptide therapies actually are, who they may suit, and what the regulations allow. No hype.',
         'Educación sobre terapias de PRP, células madre, exosomas y péptidos — qué son, para quién pueden ser adecuadas y las regulaciones que las rigen.')
     body += f'''
 <section><div class="wrap">
   <div class="notice notice-regulatory"><h4 data-en="Our approach to regenerative care" data-es="Nuestro enfoque del cuidado regenerativo">Nuestro enfoque del cuidado regenerativo</h4>
-  <p data-en="Regenerative medicine holds real promise. It also carries real uncertainty, and real regulations. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes." data-es="La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados.">{'La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados.' if PAGE_LANG=='es' else 'Regenerative medicine holds real promise. It also carries real uncertainty, and real regulations. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes.'}</p></div>
+  <p data-en="Regenerative medicine is promising, and it is also uncertain, and it is regulated. All three things are true at once. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes." data-es="La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados.">{'La medicina regenerativa es prometedora — y también conlleva incertidumbres y regulaciones reales. Explicamos claramente la candidatura, la evidencia y los límites antes de cualquier decisión, y nunca prometemos resultados.' if PAGE_LANG=='es' else 'Regenerative medicine is promising, and it is also uncertain, and it is regulated. All three things are true at once. Before any decision, we explain who may be a candidate, what the evidence shows, and where the limits are. We never promise outcomes.'}</p></div>
   <div class="grid grid-2" style="margin-top:8px">{ch}</div>
 </div></section>
-{cta_band('Wondering if regenerative care fits you?', '¿Se pregunta si el cuidado regenerativo es para usted?',
-          'Start with a physician evaluation. We will talk openly about candidacy, evidence, and alternatives.',
+{cta_band('Wondering whether any of this fits you?', '¿Se pregunta si el cuidado regenerativo es para usted?',
+          'Start with an evaluation. We will talk openly about whether you are a candidate, what the evidence says, and what else could be done instead.',
           'Comience con una evaluación médica — candidatura, evidencia y alternativas discutidas abiertamente.')}
 '''
     return page('Regenerative Medicine | Boston Pain Center', 'Medicina regenerativa | Boston Pain Center', 'regen-overview', body,
-                desc_en='PRP, stem cell, exosome, and peptide therapy education at Boston Pain Center.',
+                desc_en='Honest education on PRP, stem cell, exosome, and peptide therapies at Boston Pain Center in Boston.',
                 desc_es='Educación sobre PRP, células madre, exosomas y péptidos en Boston Pain Center.')
 
 def build_prp():
     return service_page('prp', 'Regenerative Medicine', 'Medicina regenerativa',
         'PRP therapy', 'Terapia PRP',
-        'Platelet-rich plasma uses a concentrated portion of your own blood to support the body’s natural repair processes in selected musculoskeletal conditions.',
+        'PRP takes a concentrated portion of your own blood and places it where tissue needs help repairing itself. It is used for selected tendon, ligament, and joint problems.',
         'El plasma rico en plaquetas utiliza una porción concentrada de su propia sangre para apoyar los procesos naturales de reparación del cuerpo en condiciones musculoesqueléticas seleccionadas.',
         [
             ('How it works', 'Cómo funciona',
-             'A small blood sample is processed to concentrate platelets, which are then precisely placed at the target area — often with image guidance.',
+             'We draw a small sample of your blood and spin it down to concentrate the platelets. Those platelets are then placed at the target area, often with imaging to guide the needle.',
              'Se procesa una pequeña muestra de sangre para concentrar las plaquetas, que luego se colocan con precisión en el área objetivo — a menudo con guía de imagen.'),
             ('Common musculoskeletal uses', 'Usos musculoesqueléticos comunes',
-             'PRP is most often discussed for tendon, ligament, and joint conditions. Your physician will review whether your specific case fits the current evidence.',
+             'Tendon, ligament, and joint conditions are where PRP comes up most often. Whether it fits your case depends on the current evidence, and your physician will review that with you.',
              'El PRP se discute con mayor frecuencia para condiciones de tendones, ligamentos y articulaciones. Su médico revisará si su caso específico se ajusta a la evidencia actual.'),
-            ('Candidacy assessment', 'Evaluación de candidatura',
-             'Not everyone is a candidate. History, examination, imaging, and prior treatments all factor into the decision — discussed openly with alternatives.',
+            ('Are you a candidate?', 'Evaluación de candidatura',
+             'Not everyone is. Your history, the examination, your imaging, and what you have already tried all count, and we discuss the alternatives openly before deciding.',
              'No todos son candidatos. El historial, el examen, las imágenes y los tratamientos previos influyen en la decisión — discutida abiertamente con alternativas.'),
             ('What to expect', 'Qué esperar',
-             'The visit is typically brief and office-based. Your physician will explain preparation, aftercare, and realistic timelines at your consultation.',
+             'The visit itself is usually brief and done in the office. At your consultation, your physician will explain how to prepare, what aftercare looks like, and how long results realistically take.',
              'La visita suele ser breve y en el consultorio. Su médico le explicará la preparación, los cuidados posteriores y los plazos realistas en su consulta.'),
         ],
         [
             ('Is PRP painful?', '¿Es doloroso el PRP?',
-             'Most patients report brief, manageable discomfort. Your physician will discuss comfort measures for the procedure.',
+             'Most patients describe brief, manageable discomfort. Your physician will go over comfort measures before the procedure.',
              'La mayoría de los pacientes reportan una molestia breve y manejable. Su médico discutirá las medidas de confort para el procedimiento.'),
             ('How many sessions are typical?', '¿Cuántas sesiones son típicas?',
-             'Plans vary by condition and response. Your physician will outline a proposed course — and adjust based on how you respond.',
+             'It depends on the condition and on how you respond. Your physician will outline a proposed course, then adjust it based on your response.',
              'Los planes varían según la condición y la respuesta. Su médico le presentará un curso propuesto — y lo ajustará según su respuesta.'),
             ('Are results guaranteed?', '¿Los resultados están garantizados?',
-             'No. Responses vary between individuals, and we discuss realistic expectations rather than promises.',
+             'No. People respond differently, and anyone who guarantees a result is selling something. We talk about realistic expectations instead.',
              'No. Las respuestas varían entre personas, y discutimos expectativas realistas en lugar de promesas.'),
         ],
         guides=[('guides/prp-preparation-guide.html', 'PRP preparation guide (printable)', 'Guía de preparación para PRP (imprimible)')])
@@ -954,25 +984,25 @@ def build_prp():
 def build_stem():
     return service_page('stem', 'Regenerative Medicine', 'Medicina regenerativa',
         'Stem cell therapy', 'Terapia con células madre',
-        'An educational overview of stem cell–based approaches: the science, the current evidence, and the regulations that govern their use.',
+        'Stem cell approaches, explained plainly: the science behind them, what the evidence shows today, and the regulations that govern their use.',
         'Un resumen educativo de los enfoques basados en células madre: la ciencia, la evidencia actual y las regulaciones que rigen su uso.',
         [
             ('The science in plain language', 'La ciencia en lenguaje claro',
-             'Stem cells are the body’s raw-material cells with the ability to develop into more specialized cell types. Research is exploring how they may support tissue repair.',
+             'Stem cells are the body’s raw-material cells. They can develop into more specialized cell types, and researchers are studying how they might support tissue repair.',
              'Las células madre son las células primarias del cuerpo con la capacidad de convertirse en tipos de células más especializadas. La investigación explora cómo pueden apoyar la reparación de tejidos.'),
             ('Evidence and investigational status', 'Evidencia y estado de investigación',
-             'Many applications remain investigational: studied, but not yet established as standard care. We explain where the evidence stands for your specific question.',
+             'Many applications are still investigational. That means studied, but not yet established as standard care. We will explain where the evidence stands for your specific question.',
              'Muchas aplicaciones siguen siendo de investigación: estudiadas, pero aún no establecidas como cuidado estándar. Explicamos el estado de la evidencia para su pregunta específica.'),
             ('Candidate evaluation', 'Evaluación de candidatura',
-             'A physician evaluation comes first — diagnosis, prior treatments, goals, and whether a stem cell–related approach is appropriate and lawful in your case.',
+             'First comes a physician evaluation: your diagnosis, prior treatments, and goals, and whether a stem cell related approach is appropriate and lawful in your case.',
              'Primero una evaluación médica — diagnóstico, tratamientos previos, objetivos y si un enfoque relacionado con células madre es apropiado y legal en su caso.'),
         ],
         [
             ('Is stem cell therapy FDA approved?', '¿La terapia con células madre está aprobada por la FDA?',
-             'A small number of cell-based products are FDA-approved for specific uses; many other applications are investigational. Your physician will explain what applies to your situation.',
+             'A small number of cell-based products are FDA-approved for specific uses. Many other applications are investigational. Your physician will explain which category your situation falls into.',
              'Un pequeño número de productos basados en células están aprobados por la FDA para usos específicos; muchas otras aplicaciones son de investigación. Su médico le explicará qué aplica a su situación.'),
             ('Why do regulations matter here?', '¿Por qué importan las regulaciones aquí?',
-             'Because they protect patients. We offer stem cell–related evaluation and care only where appropriate under applicable law.',
+             'Because they protect patients. We offer stem cell related evaluation and care only where it is appropriate under applicable law.',
              'Porque protegen a los pacientes. Ofrecemos evaluación y cuidado relacionados con células madre solo cuando es apropiado según la ley aplicable.'),
         ],
         notice_kind='stem')
@@ -980,25 +1010,25 @@ def build_stem():
 def build_exosome():
     return service_page('exosome', 'Regenerative Medicine', 'Medicina regenerativa',
         'Exosome therapy', 'Terapia con exosomas',
-        'Exosomes are tiny messengers between cells — an emerging, investigational area of regenerative science we explain with care.',
+        'Exosomes are tiny messengers that cells use to signal each other. As a treatment area, this is new and investigational, and we explain it that way.',
         'Los exosomas son pequeños mensajeros entre células — un área emergente y de investigación de la ciencia regenerativa que explicamos con cuidado.',
         [
             ('What exosomes are', 'Qué son los exosomas',
-             'Exosomes are nano-sized vesicles released by cells that carry signals involved in communication and repair processes. Research interest is growing rapidly.',
+             'Exosomes are nano-sized vesicles released by cells. They carry signals involved in communication and repair, and research interest in them is growing fast.',
              'Los exosomas son vesículas de tamaño nanométrico liberadas por las células que transportan señales involucradas en procesos de comunicación y reparación. El interés de la investigación crece rápidamente.'),
-            ('An investigational landscape', 'Un panorama de investigación',
-             'Evidence is early and evolving, and regulatory frameworks are still developing. We give you a candid picture of what is known — and what is not.',
+            ('Still investigational', 'Un panorama de investigación',
+             'The evidence is early and still evolving, and the regulatory frameworks are developing too. We give you a candid picture of what is known and what is not.',
              'La evidencia es temprana y está en evolución, y los marcos regulatorios aún se están desarrollando. Le ofrecemos una imagen sincera de lo que se sabe — y lo que no.'),
             ('Physician evaluation first', 'Primero la evaluación médica',
-             'Any exosome-related discussion at Boston Pain Center begins with careful physician evaluation and follows applicable regulations.',
+             'Any conversation about exosomes here begins with a careful physician evaluation, and it follows the regulations that apply.',
              'Cualquier discusión relacionada con exosomas en Boston Pain Center comienza con una cuidadosa evaluación médica y sigue las regulaciones aplicables.'),
         ],
         [
             ('Are exosome treatments proven?', '¿Los tratamientos con exosomas están probados?',
-             'No — this remains an investigational area. We discuss the current state of evidence openly so you can make an informed decision.',
+             'No. This remains an investigational area. We discuss the current evidence openly so you can make an informed decision.',
              'No — sigue siendo un área de investigación. Discutimos abiertamente el estado actual de la evidencia para que pueda tomar una decisión informada.'),
             ('Is it legal?', '¿Es legal?',
-             'Regulations are evolving. We proceed only within applicable law and after individualized physician assessment.',
+             'The regulations are evolving. We proceed only within applicable law, and only after an individual physician assessment.',
              'Las regulaciones están en evolución. Procedemos solo dentro de la ley aplicable y después de una evaluación médica individualizada.'),
         ],
         notice_kind='exosome')
@@ -1006,25 +1036,25 @@ def build_exosome():
 def build_peptide():
     return service_page('peptide', 'Regenerative Medicine', 'Medicina regenerativa',
         'Peptide therapy', 'Terapia con péptidos',
-        'Peptides are short chains of amino acids being studied for roles in recovery and function — approached here with individualized, compliant care.',
+        'Peptides are short chains of amino acids. They are being studied for roles in recovery and function, and here they are approached case by case, within the rules.',
         'Los péptidos son cadenas cortas de aminoácidos que se estudian por sus roles en la recuperación y la función — abordados aquí con cuidado individualizado y conforme a la normativa.',
         [
             ('What peptides are', 'Qué son los péptidos',
-             'Peptides occur naturally in the body and act as signaling molecules. Research is exploring several peptides in musculoskeletal and recovery contexts.',
+             'Your body makes peptides naturally; they act as signaling molecules. Research is exploring several of them in musculoskeletal and recovery settings.',
              'Los péptidos se encuentran naturalmente en el cuerpo y actúan como moléculas de señalización. La investigación explora varios péptidos en contextos musculoesqueléticos y de recuperación.'),
-            ('An individualized approach', 'Un enfoque individualizado',
-             'There is no one-size-fits-all peptide plan. Your physician reviews your history, goals, risks, and alternatives before discussing any option.',
+            ('Case by case', 'Un enfoque individualizado',
+             'There is no standard peptide plan that fits everyone. Your physician reviews your history, goals, risks, and alternatives before discussing any option.',
              'No existe un plan de péptidos único para todos. Su médico revisa su historial, objetivos, riesgos y alternativas antes de discutir cualquier opción.'),
-            ('Compliance and candor', 'Cumplimiento y franqueza',
-             'Some peptide uses are considered off-label. We explain the regulatory picture, the evidence, and the uncertainties plainly.',
+            ('The rules, said plainly', 'Cumplimiento y franqueza',
+             'Some peptide uses are considered off-label. We explain the regulatory picture, the evidence, and the uncertainties in plain terms.',
              'Algunos usos de péptidos se consideran fuera de indicación. Explicamos claramente el panorama regulatorio, la evidencia y las incertidumbres.'),
         ],
         [
             ('Do I need labs first?', '¿Necesito análisis primero?',
-             'Often, yes. Your physician will determine what evaluation is needed before any discussion of a peptide-related plan.',
+             'Often, yes. Your physician will decide what evaluation is needed before any discussion of a peptide plan.',
              'A menudo, sí. Su médico determinará qué evaluación se necesita antes de cualquier discusión sobre un plan relacionado con péptidos.'),
             ('Are peptides safe?', '¿Son seguros los péptidos?',
-             'Safety depends on the specific peptide, dose, source, and your health. That is exactly what the physician consultation is for.',
+             'That depends on the specific peptide, the dose, the source, and your health. Sorting that out is exactly what the consultation is for.',
              'La seguridad depende del péptido específico, la dosis, la fuente y su salud. Para eso es precisamente la consulta médica.'),
         ],
         notice_kind='peptide')
@@ -1032,31 +1062,31 @@ def build_peptide():
 def build_ketamine():
     return service_page('ketamine', 'Ketamine Infusion Center', 'Centro de infusión de ketamina',
         'Ketamine infusion center', 'Centro de infusión de ketamina',
-        'Screened, monitored ketamine infusion care for selected pain and mood conditions — with safety protocols at every step.',
+        'Ketamine infusions for selected pain and mood conditions, with screening before and monitoring throughout.',
         'Cuidado de infusión de ketamina evaluado y monitoreado para condiciones seleccionadas de dolor y del estado de ánimo — con protocolos de seguridad en cada paso.',
         [
             ('Screening first', 'Primero la evaluación',
-             'It starts with a thorough medical and psychiatric screening, to determine whether infusion therapy is appropriate — and safe — for you.',
+             'It starts with screening, medical and psychiatric, to decide whether infusion therapy is appropriate for you and safe for you. Both questions matter.',
              'La candidatura comienza con una evaluación médica y psiquiátrica exhaustiva para determinar si la terapia de infusión es apropiada y segura para usted.'),
             ('A monitored setting', 'Un entorno monitoreado',
-             'Infusions take place in a clinical setting with vital-sign monitoring and physician oversight throughout the session.',
+             'Infusions happen in a clinical setting. Your vital signs are monitored and a physician oversees the session from start to finish.',
              'Las infusiones se realizan en un entorno clínico con monitoreo de signos vitales y supervisión médica durante toda la sesión.'),
-            ('Selected indications', 'Indicaciones seleccionadas',
-             'Ketamine infusion is discussed for certain chronic pain and mood conditions, as an off-label use, when prior approaches have been inadequate — a decision made carefully with your physician.',
+            ('Who it is discussed for', 'Indicaciones seleccionadas',
+             'Ketamine infusion is discussed for certain chronic pain and mood conditions, as an off-label use, usually when earlier approaches have not been enough. It is a decision made carefully, with your physician.',
              'La infusión de ketamina se discute para ciertas condiciones crónicas de dolor y del estado de ánimo, como uso fuera de indicación, cuando los enfoques previos han sido inadecuados — una decisión tomada con cuidado junto a su médico.'),
-            ('Ongoing assessment', 'Evaluación continua',
-             'Response is reassessed over time, and the plan is adjusted — or stopped — based on benefit, side effects, and your goals.',
+            ('We keep checking', 'Evaluación continua',
+             'We reassess your response over time. The plan gets adjusted, or stopped, based on benefit, side effects, and your goals.',
              'La respuesta se reevalúa en el tiempo, y el plan se ajusta — o se detiene — según el beneficio, los efectos secundarios y sus objetivos.'),
         ],
         [
             ('Is ketamine treatment safe?', '¿Es seguro el tratamiento con ketamina?',
-             'When screened and monitored appropriately, ketamine infusion has an established safety record in clinical settings — but it is not without risks, which your physician will review with you.',
+             'With proper screening and monitoring, ketamine infusion has an established safety record in clinical settings. It is not without risks, though, and your physician will review those with you.',
              'Cuando se evalúa y monitorea adecuadamente, la infusión de ketamina tiene un historial de seguridad establecido en entornos clínicos — pero no está exenta de riesgos, que su médico revisará con usted.'),
             ('Will I need multiple sessions?', '¿Necesitaré múltiples sesiones?',
-             'Treatment courses vary. Your physician will propose a plan and reassess based on your response.',
+             'Treatment courses vary from person to person. Your physician will propose a plan and reassess it based on your response.',
              'Los cursos de tratamiento varían. Su médico le propondrá un plan y lo reevaluará según su respuesta.'),
             ('Can I drive after?', '¿Puedo conducir después?',
-             'No — you will need a responsible adult to take you home after each session.',
+             'No. A responsible adult has to take you home after each session.',
              'No — necesitará que un adulto responsable le lleve a casa después de cada sesión.'),
         ],
         notice_kind='ketamine',
@@ -1065,28 +1095,28 @@ def build_ketamine():
 def build_crps():
     return service_page('crps', 'CRPS Center', 'Centro de CRPS',
         'CRPS Center', 'Centro de CRPS',
-        'Specialized evaluation and coordinated care for complex regional pain syndrome. CRPS deserves focused expertise.',
+        'Evaluation and care for complex regional pain syndrome, a condition that is often misunderstood and deserves focused attention.',
         'Evaluación especializada y manejo coordinado para el síndrome de dolor regional complejo — una condición que merece experiencia enfocada.',
         [
             ('Recognizing CRPS', 'Reconociendo el CRPS',
-             'CRPS often follows an injury or surgery, with pain disproportionate to the event — plus changes in skin color or temperature, swelling, sweating, or movement difficulty in the affected limb.',
+             'CRPS often starts after an injury or surgery, but the pain is far out of proportion to what happened. The limb may change color or temperature, swell, sweat differently, or become hard to move.',
              'El CRPS a menudo sigue a una lesión o cirugía, con un dolor desproporcionado al evento — además de cambios en el color o la temperatura de la piel, hinchazón, sudoración o dificultad de movimiento en la extremidad afectada.'),
             ('How we evaluate', 'Cómo evaluamos',
-             'Diagnosis is clinical. We take a careful history, examine you, and rule out other causes — and we review your prior records and imaging to see the full picture.',
+             'There is no single test for CRPS. Diagnosis is clinical, so we take a careful history, examine you, rule out other causes, and read your prior records and imaging to see the full picture.',
              'El diagnóstico es clínico, apoyado por un historial cuidadoso, examen y exclusión de otras causas. Revisamos registros e imágenes previas para construir el panorama completo.'),
-            ('Coordinated management', 'Manejo coordinado',
-             'Care may combine interventional options, rehabilitation coordination, medication stewardship, and — where fitting — infusion or regenerative evaluation. Plans are individualized and reassessed over time.',
+            ('How treatment is organized', 'Manejo coordinado',
+             'Treatment may combine interventional options, rehabilitation, careful medication use, and, where it fits, infusion or regenerative evaluation. Plans are built for the individual and reassessed over time.',
              'El cuidado puede combinar opciones intervencionistas, coordinación de rehabilitación, manejo de medicamentos y — cuando corresponda — evaluación de infusión o regenerativa. Los planes son individualizados y se reevalúan en el tiempo.'),
             ('Second opinions welcome', 'Segundas opiniones bienvenidas',
-             'CRPS is complex. A fresh review can help. We offer structured second opinions for patients, physicians, and international cases.',
+             'CRPS is complex, and a fresh review can help. We offer second opinions for patients, for physicians, and for international cases.',
              'El CRPS es complejo y una revisión nueva puede ayudar. Ofrecemos revisiones estructuradas de segunda opinión para pacientes, médicos y casos internacionales.'),
         ],
         [
             ('Is CRPS curable?', '¿El CRPS tiene cura?',
-             'There is no single cure. But early, coordinated care can improve function and ease pain for many people. We set goals that are realistic — and measurable.',
+             'There is no single cure. Early, coordinated care can still improve function and ease pain for many people, and we set goals that are realistic and measurable.',
              'No existe una cura única, pero el cuidado temprano y coordinado puede mejorar la función y reducir el dolor en muchos pacientes. Nos enfocamos en objetivos realistas y medibles.'),
             ('What should I bring?', '¿Qué debo llevar?',
-             'Our preparation checklist below covers records, imaging, medication lists, and symptom notes that make your evaluation more productive.',
+             'Our checklist below covers the records, imaging, medication lists, and symptom notes that make your evaluation more productive.',
              'Nuestra lista de verificación a continuación cubre registros, imágenes, listas de medicamentos y notas de síntomas que hacen su evaluación más productiva.'),
         ],
         guides=[('guides/crps-preparation-checklist.html', 'CRPS preparation checklist (printable)', 'Lista de verificación de preparación para CRPS (imprimible)')])
@@ -1094,55 +1124,55 @@ def build_crps():
 # ============================ TELEHEALTH / SECOND OPINIONS ============================
 def build_telehealth():
     body = page_hero('Telehealth', 'Telesalud',
-        'Care from where you are', 'Cuidado desde donde esté',
-        'Video visits for consultations, follow-ups, and second opinions, where clinically appropriate.',
+        'See the physician by video', 'Cuidado desde donde esté',
+        'Video visits work well for consultations, follow-ups, and second opinions, when they are clinically appropriate.',
         'Visitas por video seguro para consultas, seguimientos y segundas opiniones — cuando sea clínicamente apropiado.')
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
   <div class="notice notice-info"><h4 data-en="Licensure &amp; location" data-es="Licencia y ubicación">{'Licencia y ubicación' if PAGE_LANG=='es' else 'Licensure &amp; location'}</h4>
-  {t('Telehealth availability depends on where you are located, physician licensure, and applicable law. We confirm eligibility before scheduling your video visit.',
+  {t('Whether telehealth is available to you depends on where you are, on physician licensure, and on applicable law. We confirm eligibility before scheduling your video visit.',
      'La disponibilidad de telesalud depende de dónde se encuentre usted, la licencia del médico y la ley aplicable. Confirmamos la elegibilidad antes de agendar su visita por video.', 'p')}</div>
   <div class="grid grid-2">
     <div class="card">{t('How it works', 'Cómo funciona', 'h3')}
-    {t('1. Request a telehealth consultation using the link below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
+    {t('1. Request a telehealth consultation using the link below. 2. We confirm you are eligible and send your video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
     <div class="card">{t('Good fit for', 'Adecuado para', 'h3')}
-    {t('New consultations, follow-up visits, medication reviews, and second opinions — whenever a physical examination is not required.', 'Nuevas consultas, visitas de seguimiento, revisiones de medicamentos y segundas opiniones — cuando no se requiera un examen físico.', 'p')}</div>
+    {t('New consultations, follow-ups, medication reviews, and second opinions, whenever a physical examination is not required.', 'Nuevas consultas, visitas de seguimiento, revisiones de medicamentos y segundas opiniones — cuando no se requiera un examen físico.', 'p')}</div>
     <div class="card">{t('What you need', 'Lo que necesita', 'h3')}
-    {t('A smartphone, tablet, or computer with a camera, plus a quiet, private space. We will guide you through the connection.', 'Un teléfono inteligente, tableta o computadora con cámara, además de un espacio tranquilo y privado. Le guiaremos en la conexión.', 'p')}</div>
+    {t('A phone, tablet, or computer with a camera, and a quiet, private place to talk. We will walk you through connecting.', 'Un teléfono inteligente, tableta o computadora con cámara, además de un espacio tranquilo y privado. Le guiaremos en la conexión.', 'p')}</div>
     <div class="card">{t('In-person when it matters', 'En persona cuando importa', 'h3')}
-    {t('Some evaluations and all procedures require an in-person visit. Your physician will advise the right setting for your case.', 'Algunas evaluaciones y todos los procedimientos requieren una visita en persona. Su médico le indicará el entorno adecuado para su caso.', 'p')}</div>
+    {t('Some evaluations, and every procedure, require you to be here in person. Your physician will tell you which setting your case needs.', 'Algunas evaluaciones y todos los procedimientos requieren una visita en persona. Su médico le indicará el entorno adecuado para su caso.', 'p')}</div>
   </div>
 </div><div>
   <div class="card">{t('Book a telehealth visit', 'Reserve una visita por telesalud', 'h3')}
-  {t('Request a telehealth consultation — available for international patients without insurance.',
+  {t('Request a telehealth consultation. International patients without insurance are welcome to ask.',
      'Solicite una consulta por telesalud — disponible para pacientes internacionales sin seguro.', 'p')}
   <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a></div>
 </div></div></div></section>
 '''
     return page('Telehealth | Boston Pain Center', 'Telesalud | Boston Pain Center', 'telehealth', body,
-                desc_en='Video visits — eligibility, how it works, and booking.',
+                desc_en='Telehealth at Boston Pain Center: who is eligible, how a video visit works, and how to request one.',
                 desc_es='Visitas por video seguro — elegibilidad, proceso y reserva.')
 
 def build_second():
     body = page_hero('Second Opinions', 'Segundas opiniones',
-        'An independent review you can trust', 'Una revisión independiente en la que puede confiar',
-        'For patients, physicians, and international cases — a structured, documented review of your diagnosis and options.',
+        'A second set of eyes', 'Una revisión independiente en la que puede confiar',
+        'A documented review of your diagnosis and options, for patients, for physicians, and for international cases.',
         'Para pacientes, médicos y casos internacionales — una revisión estructurada y documentada de su diagnóstico y opciones.')
     body += f'''
 <section><div class="wrap"><div class="grid grid-3">
   <div class="card">{t('For patients', 'Para pacientes', 'h3')}
-  {t('Unclear diagnosis? Conflicting recommendations? We review your records and imaging and give you a clear, written assessment with options.',
+  {t('Maybe the diagnosis is unclear. Maybe two doctors have told you different things. We review your records and imaging and give you a clear written assessment, with options.',
      '¿Diagnóstico poco claro? ¿Recomendaciones contradictorias? Revisamos sus registros e imágenes y le damos una evaluación clara y escrita con opciones.', 'p')}</div>
   <div class="card">{t('For physicians', 'Para médicos', 'h3')}
-  {t('Refer complex or refractory cases for an independent interventional or regenerative perspective — with timely, collegial communication back to you.',
+  {t('Send us the complex or refractory case. You will get an independent interventional or regenerative perspective, and a timely, collegial reply.',
      'Refiera casos complejos o refractarios para una perspectiva intervencionista o regenerativa independiente — con comunicación oportuna y colegiada de vuelta a usted.', 'p')}</div>
   <div class="card">{t('International', 'Internacional', 'h3')}
-  {t('Remote record review and video consultation for patients abroad, with guidance on whether travel for care is warranted.',
+  {t('If you live abroad, we can review your records remotely and meet by video, and advise you honestly on whether traveling for care is worth it.',
      'Revisión remota de registros y consulta por video para pacientes en el extranjero, con orientación sobre si viajar para recibir cuidado está justificado.', 'p')}</div>
 </div>
 <div class="card" style="margin-top:26px"><div class="two-col"><div>
   {t('How a second opinion works', 'Cómo funciona una segunda opinión', 'h3')}
-  {t('1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely — please do not send them until we do. 3. Receive a written assessment with recommendations, by video or in person.',
+  {t('1. Request a second-opinion review. 2. We will tell you how to share your records and imaging securely. Please do not send them until we do. 3. You receive a written assessment with recommendations, by video or in person.',
      '1. Solicite una revisión de segunda opinión. 2. Comparta sus registros e imágenes a través de nuestro proceso seguro. 3. Reciba una evaluación documentada con recomendaciones — por video o en persona.', 'p')}
   {t('If you are an international patient without insurance, consultations and second opinions are self-pay. We confirm the fee with you before your review begins.',
      'Para pacientes internacionales sin seguro, las consultas y segundas opiniones se ofrecen con pago directo. Los honorarios se confirman con usted antes de comenzar su revisión.', 'p')}
@@ -1153,15 +1183,15 @@ def build_second():
 </div></section>
 '''
     return page('Second Opinions | Boston Pain Center', 'Segundas opiniones | Boston Pain Center', 'second', body,
-                desc_en='Independent second-opinion reviews for patients, physicians, and international cases.',
+                desc_en='Independent second opinions at Boston Pain Center, for patients, physicians, and international cases.',
                 desc_es='Revisiones independientes de segunda opinión para pacientes, médicos y casos internacionales.')
 
 # ============================ PORTALS ============================
 def build_professional():
     global PAGE_LANG
     body = page_hero('Professional Portal', 'Portal profesional',
-        'A direct line for professionals', 'Una línea directa para profesionales',
-        'For physicians, attorneys, employers, insurers, case managers, facilities, and international partners.',
+        'For referring professionals', 'Una línea directa para profesionales',
+        'Physicians, attorneys, employers, insurers, case managers, facilities, and international partners can reach the clinic here.',
         'Para médicos, abogados, empleadores, aseguradoras, gestores de casos, instituciones y socios internacionales.')
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
@@ -1200,7 +1230,7 @@ def build_professional():
 '''
     return page('Professional Portal | Boston Pain Center', 'Portal profesional | Boston Pain Center', 'pro', body,
                 default_lang='es',
-                desc_en='Professional intake for physicians, attorneys, employers, insurers, and partners.',
+                desc_en='Professional inquiries to Boston Pain Center, from physicians, attorneys, employers, insurers, and partners.',
                 desc_es='Recepción profesional para médicos, abogados, empleadores, aseguradoras y socios.')
 
 def build_patient_portal():
@@ -1246,8 +1276,8 @@ def build_patient_portal():
 # ============================ PODCAST / VIDEO TIPS ============================
 def build_podcast():
     body = page_hero('Dr. Feliz Podcast', 'Podcast del Dr. Feliz',
-        'A weekly conversation on pain & recovery', 'Una conversación semanal sobre dolor y recuperación',
-        'Dr. Roberto Feliz breaks down pain, regenerative medicine, and recovery in plain language — new episode every week.',
+        'Pain and recovery, talked through weekly', 'Una conversación semanal sobre dolor y recuperación',
+        'Each week Dr. Roberto Feliz talks through pain, regenerative medicine, and recovery in plain language. A new episode comes out every week.',
         'El Dr. Roberto Feliz explica el dolor, la medicina regenerativa y la recuperación en lenguaje claro — nuevo episodio cada semana.')
     body += f'''
 <section><div class="wrap">
@@ -1259,10 +1289,10 @@ def build_podcast():
     <div id="podcastList" class="grid" style="grid-template-columns:1fr"></div>
     <div id="podcastEmpty" class="empty-state" style="display:none"><div class="big">🎙️</div>
       {t('New episodes every week.', 'Nuevos episodios cada semana — vuelva pronto.', 'h3')}
-      {t('Subscribe below, and we will let you know when the next episode is out.', 'Suscríbase abajo y le avisaremos cuando salga el próximo episodio.', 'p')}</div>
+      {t('Leave your email below and we will let you know when the next episode is out.', 'Suscríbase abajo y le avisaremos cuando salga el próximo episodio.', 'p')}</div>
   </div><div>
-    <div class="card">{t('Never miss an episode', 'No se pierda ningún episodio', 'h3')}
-    {t('Get a short email when a new weekly episode is published.', 'Reciba un correo breve cuando se publique un nuevo episodio semanal.', 'p')}
+    <div class="card">{t('Get told when a new one lands', 'No se pierda ningún episodio', 'h3')}
+    {t('A short email, once a week, when the new episode is published.', 'Reciba un correo breve cuando se publique un nuevo episodio semanal.', 'p')}
     <form class="bpc-form" data-ref-prefix="BPC-NEWS" novalidate>
       <div class="field"><label data-en="Email *" data-es="Correo electrónico *">{'Correo electrónico *' if PAGE_LANG=='es' else 'Email *'}</label>
       <input type="email" data-required {tph('you@example.com', 'usted@ejemplo.com')}><span class="err" data-en="Enter a valid email." data-es="Ingrese un correo válido.">{'Ingrese un correo válido.' if PAGE_LANG=='es' else 'Enter a valid email.'}</span></div>
@@ -1277,13 +1307,13 @@ def build_podcast():
 </div></section>
 '''
     return page('Dr. Feliz Podcast | Boston Pain Center', 'Podcast del Dr. Feliz | Boston Pain Center', 'podcast', body,
-                desc_en='Weekly podcast with Dr. Roberto Feliz on pain, recovery, and regenerative medicine.',
+                desc_en='The Dr. Feliz Podcast: a weekly conversation with Dr. Roberto Feliz on pain and recovery.',
                 desc_es='Podcast semanal con el Dr. Roberto Feliz sobre dolor, recuperación y medicina regenerativa.')
 
 def build_tips():
     body = page_hero('Daily Video Tips', 'Consejos diarios en video',
-        'One short tip, every day', 'Un consejo breve, cada día',
-        'Every day, Dr. Roberto Feliz shares a short, practical video tip: movement, recovery, and living better with pain.',
+        'One short tip a day', 'Un consejo breve, cada día',
+        'Every day, Dr. Roberto Feliz shares a short, practical video tip about movement, recovery, or living better with pain.',
         'El Dr. Roberto Feliz comparte un consejo breve y práctico en video cada día — movimiento, recuperación y vivir mejor con dolor.')
     body += f'''
 <section><div class="wrap">
@@ -1296,23 +1326,23 @@ def build_tips():
     {t('', 'Nuevos consejos cada día — vuelva pronto.', 'h3')}
     {t('Dr. Roberto Feliz posts a short video tip every day.', 'El Dr. Roberto Feliz publica un consejo breve en video cada día.', 'p')}</div>
   <div class="notice notice-info" style="margin-top:26px"><h4 data-en="Educational only" data-es="Solo educativo">{'Solo educativo' if PAGE_LANG=='es' else 'Educational only'}</h4>
-  {t('These tips are general education. They are not medical advice for your situation — always talk to your own physician about your care.',
+  {t('These tips are general education, not medical advice for your situation. Always talk to your own physician about your care.',
      'Los consejos en video son educación general, no consejo médico para su situación. Siempre consulte a su médico sobre su propio cuidado.', 'p')}</div>
 </div></section>
 '''
     return page('Daily Video Tips | Boston Pain Center', 'Consejos diarios | Boston Pain Center', 'tips', body,
-                desc_en='Daily short video tips with Dr. Roberto Feliz.',
+                desc_en='Short daily video tips from Dr. Roberto Feliz on movement, recovery, and living with pain.',
                 desc_es='Consejos breves diarios en video con el Dr. Roberto Feliz.')
 
 # ============================ RESOURCES / BOOKING / CONTACT / PRIVACY ============================
 def build_resources():
     guides = [
         ('guides/crps-preparation-checklist.html', '📋', 'CRPS preparation checklist', 'Lista de verificación de preparación para CRPS',
-         'Records, imaging, medications, and symptom notes to bring.', 'Registros, imágenes, medicamentos y notas de síntomas para llevar.'),
+         'What to bring to a CRPS evaluation: records, imaging, medications, and notes on your symptoms.', 'Registros, imágenes, medicamentos y notas de síntomas para llevar.'),
         ('guides/prp-preparation-guide.html', '💉', 'PRP preparation guide', 'Guía de preparación para PRP',
-         'Before and after your PRP visit.', 'Antes y después de su visita de PRP.'),
+         'How to get ready for a PRP visit, and what to do after it.', 'Antes y después de su visita de PRP.'),
         ('guides/ketamine-preparation-guide.html', '💧', 'Ketamine visit preparation guide', 'Guía de preparación para la visita de ketamina',
-         'Screening, what to expect, and aftercare.', 'Evaluación, qué esperar y cuidados posteriores.'),
+         'Screening, what infusion day is like, and how to look after yourself afterward.', 'Evaluación, qué esperar y cuidados posteriores.'),
     ]
     gc = '\n'.join(f'''<div class="card"><div class="icon-badge">{icon}</div>
       <h3 data-en="{esc(en)}" data-es="{esc(es)}">{esc(es if PAGE_LANG=='es' else en)}</h3>
@@ -1320,8 +1350,8 @@ def build_resources():
       <a class="btn btn-outline btn-sm" href="{h}" data-en="View &amp; Print" data-es="Ver e imprimir">{'Ver e imprimir' if PAGE_LANG=='es' else 'View &amp; Print'}</a></div>'''
       for h, icon, en, es, den, des in guides)
     body = page_hero('Patient Resources', 'Recursos para pacientes',
-        'Prepare with confidence', 'Prepárese con confianza',
-        'Checklists and preparation guides, so every visit counts.',
+        'Come prepared', 'Prepárese con confianza',
+        'Checklists and preparation guides, so you get the most out of each visit.',
         'Listas de verificación, guías de preparación y educación para aprovechar cada visita.')
     body += f'''
 <section><div class="wrap">
@@ -1333,7 +1363,7 @@ def build_resources():
   </div>
   <div class="grid grid-2" style="margin-top:26px">
     <div class="card">{t('Your first visit', 'Su primera visita', 'h3')}
-    {t('Bring prior imaging, procedure reports, a full medication list, and notes on what has — and has not — helped your pain.',
+    {t('Bring your prior imaging and procedure reports, a full medication list, and notes on what has helped your pain and what has not.',
        'Traiga imágenes previas, informes de procedimientos, una lista completa de medicamentos y notas sobre lo que ha ayudado — y lo que no — a su dolor.', 'p')}</div>
     <div class="card">{t('Questions to ask', 'Preguntas para hacer', 'h3')}
     {t('What is the diagnosis? What are my options with benefits and risks? What happens if I do nothing? What is the realistic timeline?',
@@ -1390,7 +1420,7 @@ def build_resources():
 </script>
 '''
     return page('Patient Resources | Boston Pain Center', 'Recursos para pacientes | Boston Pain Center', 'resources', body,
-                desc_en='Preparation checklists and downloadable guides.',
+                desc_en='Printable checklists and preparation guides for Boston Pain Center patients.',
                 desc_es='Listas de verificación y guías descargables.')
 
 def build_booking():
@@ -1438,18 +1468,18 @@ def build_booking():
 </div></section>
 '''
     return page('Request a Consultation | Boston Pain Center', 'Solicitar una consulta | Boston Pain Center', 'booking', body,
-                desc_en='Request a consultation or second opinion — for local and international patients, including those without insurance.',
+                desc_en='Request a consultation or a second opinion. Local and international patients, including people without insurance.',
                 desc_es='Solicite una consulta o segunda opinión — para pacientes locales e internacionales, incluyendo quienes no tienen seguro.')
 
 def build_contact():
     body = page_hero('Contact', 'Contacto',
-        'We are here to help', 'Estamos aquí para ayudarle',
-        'Call, write, or send an inquiry — in English or Spanish.',
+        'Talk to us', 'Estamos aquí para ayudarle',
+        'Call, write, or send an inquiry. English or Spanish, whichever you prefer.',
         'Llámenos, escríbanos o envíe una consulta — en inglés o español.')
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
   <div class="grid grid-2">
-    <div class="card">{t('Call us', 'Llámenos', 'h3')}<p><a href="tel:+16173612166" style="font-size:1.2rem;font-weight:700">{PHONE_DISPLAY}</a></p>{t('Call us — we are here to help.', 'Llámenos — estamos para ayudarle.', 'p', 'kbd-hint')}</div>
+    <div class="card">{t('Call us', 'Llámenos', 'h3')}<p><a href="tel:+16173612166" style="font-size:1.2rem;font-weight:700">{PHONE_DISPLAY}</a></p>{t('We answer in English and Spanish.', 'Llámenos — estamos para ayudarle.', 'p', 'kbd-hint')}</div>
     <div class="card">{t('Visit us', 'Visítenos', 'h3')}{t('188 Providence St, Hyde Park, MA 02136', '188 Providence St, Hyde Park, MA 02136', 'p')}</div>
   </div>
   <div class="notice notice-emergency" style="margin-top:22px"><h4 data-en="In an emergency" data-es="En una emergencia">{'En una emergencia' if PAGE_LANG=='es' else 'In an emergency'}</h4>
@@ -1485,12 +1515,12 @@ def build_contact():
 </div></div></div></section>
 '''
     return page('Contact | Boston Pain Center', 'Contacto | Boston Pain Center', 'contact', body,
-                desc_en='Contact Boston Pain Center — call, visit, or send an inquiry.',
+                desc_en='Contact Boston Pain Center in Hyde Park, Boston. Phone, address, hours, and directions.',
                 desc_es='Contacte a Boston Pain Center — llame, visítenos o envíe una consulta.')
 
 def build_privacy():
     body = page_hero('Privacy & Medical Disclaimer', 'Privacidad y descargo médico',
-        'How we handle information — and what this site is', 'Cómo manejamos la información — y qué es este sitio',
+        'What this site is, and how we handle information', 'Cómo manejamos la información — y qué es este sitio',
         'Our privacy notice and medical disclaimer, in plain language, for bostonpaincenter.org.',
         'Aviso de privacidad y descargo médico en lenguaje claro para este sitio.')
     body += f'''
@@ -1538,7 +1568,7 @@ def guide_shell(title_en, title_es, inner):
   <p><strong>Boston Pain Center</strong> · <span data-en="188 Providence St, Hyde Park, MA 02136" data-es="188 Providence St, Hyde Park, MA 02136">188 Providence St, Hyde Park, MA 02136</span></p>
   {inner}
   <div class="notice notice-emergency no-print" style="margin-top:24px"><p style="margin:0" data-en="Medical emergency? Call 911." data-es="¿Emergencia médica? Llame al 911.">{'¿Emergencia médica? Llame al 911.' if PAGE_LANG=='es' else 'Medical emergency? Call 911.'}</p></div>
-  <p class="kbd-hint" data-en="Educational material only — not medical advice. Bring your questions to the visit." data-es="Material educativo — no es consejo médico. Lleve sus preguntas a su visita.">{'Material educativo — no es consejo médico. Lleve sus preguntas a su visita.' if PAGE_LANG=='es' else 'Educational material only — not medical advice. Bring your questions to the visit.'}</p>
+  <p class="kbd-hint" data-en="Educational material only, not medical advice. Bring your questions to the visit." data-es="Material educativo — no es consejo médico. Lleve sus preguntas a su visita.">{'Material educativo — no es consejo médico. Lleve sus preguntas a su visita.' if PAGE_LANG=='es' else 'Educational material only, not medical advice. Bring your questions to the visit.'}</p>
 </div>
 <div class="emergency-strip no-print" role="alert"><span data-en="Medical emergency? Call " data-es="¿Emergencia médica? Llame al ">¿Emergencia médica? Llame al </span><a href="tel:911">911</a></div>
 </main>
@@ -1561,7 +1591,7 @@ def guide_shell(title_en, title_es, inner):
 def build_guide_crps():
     inner = f'''
 {t('CRPS Preparation Checklist', 'Lista de verificación de preparación para CRPS', 'h2')}
-{t('Bring these to your CRPS evaluation. The more complete your records, the more we can do in the visit.',
+{t('Bring these to your CRPS evaluation. The more complete your records are, the more we can do in one visit.',
    'Traiga estos elementos a su evaluación de CRPS — mientras más completos sean sus registros, más productiva será su visita.', 'p', 'lead')}
 <h3 data-en="Records &amp; imaging" data-es="Registros e imágenes">{'Registros e imágenes' if PAGE_LANG=='es' else 'Records &amp; imaging'}</h3>
 <ul class="checklist">
@@ -1572,7 +1602,7 @@ def build_guide_crps():
 </ul>
 <h3 data-en="Medications &amp; history" data-es="Medicamentos e historial">{'Medicamentos e historial' if PAGE_LANG=='es' else 'Medications &amp; history'}</h3>
 <ul class="checklist">
-  <li data-en="Complete medication list with doses — including over-the-counter and supplements" data-es="Lista completa de medicamentos con dosis — incluyendo los de venta libre y suplementos">{'Lista completa de medicamentos con dosis — incluyendo los de venta libre y suplementos' if PAGE_LANG=='es' else 'Complete medication list with doses — including over-the-counter and supplements'}</li>
+  <li data-en="A complete medication list with doses, including over-the-counter medicines and supplements" data-es="Lista completa de medicamentos con dosis — incluyendo los de venta libre y suplementos">{'Lista completa de medicamentos con dosis — incluyendo los de venta libre y suplementos' if PAGE_LANG=='es' else 'A complete medication list with doses, including over-the-counter medicines and supplements'}</li>
   <li data-en="Allergies (medications, latex, contrast dye)" data-es="Alergias (medicamentos, látex, medio de contraste)">{'Alergias (medicamentos, látex, medio de contraste)' if PAGE_LANG=='es' else 'Allergies (medications, latex, contrast dye)'}</li>
   <li data-en="What treatments you have tried and how each worked" data-es="Qué tratamientos ha probado y cómo funcionó cada uno">{'Qué tratamientos ha probado y cómo funcionó cada uno' if PAGE_LANG=='es' else 'What treatments you have tried and how each worked'}</li>
 </ul>
@@ -1588,11 +1618,11 @@ def build_guide_crps():
 def build_guide_prp():
     inner = f'''
 {t('PRP Preparation Guide', 'Guía de preparación para PRP', 'h2')}
-{t('How to prepare for your platelet-rich plasma visit — and how to recover after it.',
+{t('How to prepare for your platelet-rich plasma visit, and how to recover after it.',
    'Cómo prepararse para — y recuperarse de — su visita de plasma rico en plaquetas.', 'p', 'lead')}
 <h3 data-en="Before your visit" data-es="Antes de su visita">{'Antes de su visita' if PAGE_LANG=='es' else 'Before your visit'}</h3>
 <ul class="checklist">
-  <li data-en="Tell your physician about all medications — especially blood thinners and anti-inflammatories" data-es="Informe a su médico sobre todos los medicamentos — especialmente anticoagulantes y antiinflamatorios">{'Informe a su médico sobre todos los medicamentos — especialmente anticoagulantes y antiinflamatorios' if PAGE_LANG=='es' else 'Tell your physician about all medications — especially blood thinners and anti-inflammatories'}</li>
+  <li data-en="Tell your physician about every medication you take, especially blood thinners and anti-inflammatories" data-es="Informe a su médico sobre todos los medicamentos — especialmente anticoagulantes y antiinflamatorios">{'Informe a su médico sobre todos los medicamentos — especialmente anticoagulantes y antiinflamatorios' if PAGE_LANG=='es' else 'Tell your physician about every medication you take, especially blood thinners and anti-inflammatories'}</li>
   <li data-en="Stay hydrated the day before and the day of" data-es="Manténgase hidratado el día anterior y el día de la visita">{'Manténgase hidratado el día anterior y el día de la visita' if PAGE_LANG=='es' else 'Stay hydrated the day before and the day of'}</li>
   <li data-en="Eat normally unless instructed otherwise" data-es="Coma normalmente a menos que se le indique lo contrario">{'Coma normalmente a menos que se le indique lo contrario' if PAGE_LANG=='es' else 'Eat normally unless instructed otherwise'}</li>
   <li data-en="Bring prior imaging of the treatment area" data-es="Traiga imágenes previas del área de tratamiento">{'Traiga imágenes previas del área de tratamiento' if PAGE_LANG=='es' else 'Bring prior imaging of the treatment area'}</li>
@@ -1610,11 +1640,11 @@ def build_guide_prp():
 def build_guide_ketamine():
     inner = f'''
 {t('Ketamine Visit Preparation Guide', 'Guía de preparación para la visita de ketamina', 'h2')}
-{t('Screening, what to expect on infusion day, and aftercare.',
+{t('Screening, what to expect on infusion day, and aftercare at home.',
    'Evaluación, qué esperar el día de la infusión y cuidados posteriores.', 'p', 'lead')}
 <h3 data-en="Screening" data-es="Evaluación">{'Evaluación' if PAGE_LANG=='es' else 'Screening'}</h3>
 <ul class="checklist">
-  <li data-en="Answer the medical and psychiatric screening honestly — your safety depends on it." data-es="Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura">{'Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura' if PAGE_LANG=='es' else 'Answer the medical and psychiatric screening honestly — your safety depends on it.'}</li>
+  <li data-en="Answer the medical and psychiatric screening honestly. Your safety depends on it." data-es="Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura">{'Complete la evaluación médica y psiquiátrica con honestidad — determina la seguridad y la candidatura' if PAGE_LANG=='es' else 'Answer the medical and psychiatric screening honestly. Your safety depends on it.'}</li>
   <li data-en="List all medications, substances, and supplements" data-es="Liste todos los medicamentos, sustancias y suplementos">{'Liste todos los medicamentos, sustancias y suplementos' if PAGE_LANG=='es' else 'List all medications, substances, and supplements'}</li>
   <li data-en="Disclose heart, liver, bladder, or psychiatric history in detail" data-es="Informe en detalle antecedentes cardíacos, hepáticos, vesicales o psiquiátricos">{'Informe en detalle antecedentes cardíacos, hepáticos, vesicales o psiquiátricos' if PAGE_LANG=='es' else 'Disclose heart, liver, bladder, or psychiatric history in detail'}</li>
 </ul>
@@ -1628,7 +1658,7 @@ def build_guide_ketamine():
 <h3 data-en="Aftercare" data-es="Cuidados posteriores">{'Cuidados posteriores' if PAGE_LANG=='es' else 'Aftercare'}</h3>
 <ul class="checklist">
   <li data-en="Rest; avoid alcohol and driving for 24 hours" data-es="Descanse; evite el alcohol y conducir por 24 horas">{'Descanse; evite el alcohol y conducir por 24 horas' if PAGE_LANG=='es' else 'Rest; avoid alcohol and driving for 24 hours'}</li>
-  <li data-en="Note your response — it guides the ongoing plan" data-es="Anote su respuesta — guía el plan continuo">{'Anote su respuesta — guía el plan continuo' if PAGE_LANG=='es' else 'Note your response — it guides the ongoing plan'}</li>
+  <li data-en="Write down how you respond. It guides the ongoing plan" data-es="Anote su respuesta — guía el plan continuo">{'Anote su respuesta — guía el plan continuo' if PAGE_LANG=='es' else 'Write down how you respond. It guides the ongoing plan'}</li>
   <li data-en="Attend scheduled follow-ups; report side effects promptly" data-es="Asista a los seguimientos programados; reporte efectos secundarios de inmediato">{'Asista a los seguimientos programados; reporte efectos secundarios de inmediato' if PAGE_LANG=='es' else 'Attend scheduled follow-ups; report side effects promptly'}</li>
 </ul>'''
     return guide_shell('Ketamine Visit Preparation Guide', 'Guía de preparación para ketamina', inner)
