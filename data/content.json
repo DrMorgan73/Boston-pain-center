@@ -168,7 +168,7 @@
     "es": "Médico — Boston Pain Center"
    },
    "note": {
-    "en": "Details are still being verified, so we are not publishing them yet.",
+    "en": "",
     "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
    },
    "photo": "assets/images/roberto-feliz-portrait.jpg",
@@ -184,7 +184,7 @@
     "es": "Médico — Boston Pain Center"
    },
    "note": {
-    "en": "Details are still being verified, so we are not publishing them yet.",
+    "en": "",
     "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
    },
    "photo": "",
@@ -1114,7 +1114,7 @@
      "es": "Conozca a los médicos detrás de la misión"
     },
     {
-     "en": "Care led by physicians. Their profiles will be published once verified.",
+     "en": "Care led by physicians.",
      "es": "Atención dirigida por médicos, con perfiles publicados después de la verificación."
     },
     {
@@ -2374,7 +2374,7 @@
      "es": "¿Prefiere solicitar directamente?"
     },
     {
-     "en": "Request a consultation or second opinion — including for international patients without insurance.",
+     "en": "Request a consultation or a second opinion — including if you are an international patient without insurance.",
      "es": "Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro."
     },
     {
@@ -2871,7 +2871,7 @@
      "es": "Dr. Eddie Feliz | Boston Pain Center"
     },
     "description": {
-     "en": "Dr. Eddie Feliz — physician profile at Boston Pain Center (verified biography pending).",
+     "en": "Dr. Eddie Feliz — physician profile at Boston Pain Center.",
      "es": "Dr. Eddie Feliz — perfil médico en Boston Pain Center (biografía verificada pendiente)."
     }
    },
@@ -2881,7 +2881,7 @@
      "es": "Dr. Eddie Feliz | Boston Pain Center"
     },
     {
-     "en": "Dr. Eddie Feliz — physician profile at Boston Pain Center (verified biography pending).",
+     "en": "Dr. Eddie Feliz — physician profile at Boston Pain Center.",
      "es": "Dr. Eddie Feliz — perfil médico en Boston Pain Center (biografía verificada pendiente)."
     },
     {
@@ -3013,7 +3013,7 @@
      "es": "Dr. Eddie Feliz"
     },
     {
-     "en": "Physician at Boston Pain Center. We will publish the full biography and credentials once they are verified.",
+     "en": "Physician at Boston Pain Center.",
      "es": "Médico — Boston Pain Center. La biografía completa y las credenciales se publican después de la verificación."
     },
     {
@@ -3025,11 +3025,11 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
-     "en": "Portrait placeholder. A verified professional portrait will appear here.",
+     "en": "",
      "es": "Imagen provisional. Aquí aparecerá un retrato profesional verificado."
     },
     {
@@ -3037,11 +3037,11 @@
      "es": "Biografía"
     },
     {
-     "en": "We are still verifying this biography. Once reviewed, this section will describe Dr. Eddie Feliz’s background, training, and clinical focus.",
+     "en": "",
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Eddie Feliz después de la revisión."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3049,11 +3049,11 @@
      "es": "Intereses clínicos"
     },
     {
-     "en": "Published after verification.",
+     "en": "",
      "es": "Se publican después de la verificación."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3061,11 +3061,11 @@
      "es": "Telesalud y segundas opiniones"
     },
     {
-     "en": "Availability for telehealth visits and second-opinion reviews will be listed here after verification.",
+     "en": "",
      "es": "La disponibilidad para visitas por telesalud y revisiones de segunda opinión se indicará aquí después de la verificación."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3073,11 +3073,11 @@
      "es": "Procedimientos y servicios"
     },
     {
-     "en": "A verified list of procedures and services will appear here.",
+     "en": "",
      "es": "Aquí aparecerá una lista verificada de procedimientos y servicios."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3224,7 +3224,7 @@
      "es": "Dr. Roberto Feliz | Boston Pain Center"
     },
     "description": {
-     "en": "Dr. Roberto Feliz — physician profile at Boston Pain Center (verified biography pending).",
+     "en": "Dr. Roberto Feliz — physician profile at Boston Pain Center.",
      "es": "Dr. Roberto Feliz — perfil médico en Boston Pain Center (biografía verificada pendiente)."
     }
    },
@@ -3234,7 +3234,7 @@
      "es": "Dr. Roberto Feliz | Boston Pain Center"
     },
     {
-     "en": "Dr. Roberto Feliz — physician profile at Boston Pain Center (verified biography pending).",
+     "en": "Dr. Roberto Feliz — physician profile at Boston Pain Center.",
      "es": "Dr. Roberto Feliz — perfil médico en Boston Pain Center (biografía verificada pendiente)."
     },
     {
@@ -3366,7 +3366,7 @@
      "es": "Dr. Roberto Feliz"
     },
     {
-     "en": "Physician at Boston Pain Center. We will publish the full biography and credentials once they are verified.",
+     "en": "Physician at Boston Pain Center.",
      "es": "Médico — Boston Pain Center. La biografía completa y las credenciales se publican después de la verificación."
     },
     {
@@ -3378,7 +3378,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3386,11 +3386,11 @@
      "es": "Biografía"
     },
     {
-     "en": "We are still verifying this biography. Once reviewed, this section will describe Dr. Roberto Feliz’s background, training, and clinical focus.",
+     "en": "",
      "es": "Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Roberto Feliz después de la revisión."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3398,11 +3398,11 @@
      "es": "Intereses clínicos"
     },
     {
-     "en": "Published after verification. Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.",
+     "en": "Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.",
      "es": "Se publican después de la verificación. El Dr. Feliz presenta el podcast semanal Dr. Feliz y la serie diaria de consejos en video."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3410,11 +3410,11 @@
      "es": "Procedimientos y servicios"
     },
     {
-     "en": "A verified list of procedures and services will appear here.",
+     "en": "",
      "es": "Aquí aparecerá una lista verificada de procedimientos y servicios."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -3426,7 +3426,7 @@
      "es": "Presentador del podcast semanal y educador de los consejos diarios en video — contenido nuevo cada semana."
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -4156,7 +4156,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -4172,7 +4172,7 @@
      "es": "Médico — Boston Pain Center"
     },
     {
-     "en": "Details are still being verified, so we are not publishing them yet.",
+     "en": "",
      "es": "Datos del médico pendientes de verificación — se publican solo después de la revisión."
     },
     {
@@ -4256,7 +4256,7 @@
      "es": "Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento."
     },
     {
-     "en": "Infusion capability",
+     "en": "Monitored infusions",
      "es": "Infusiones monitoreadas"
     },
     {
@@ -4324,7 +4324,7 @@
      "es": "Dé el primer paso"
     },
     {
-     "en": "Request a consultation or second opinion — including for international patients without insurance.",
+     "en": "Request a consultation or a second opinion — including if you are an international patient without insurance.",
      "es": "Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro."
     },
     {
@@ -7097,7 +7097,7 @@
      "es": "Archivo de episodios"
     },
     {
-     "en": "New episodes every week. Check back soon.",
+     "en": "New episodes every week.",
      "es": "Nuevos episodios cada semana — vuelva pronto."
     },
     {
@@ -7133,11 +7133,11 @@
      "es": "Este formulario no lo suscribió a nada. Su referencia de demostración:"
     },
     {
-     "en": "Coming soon",
+     "en": "",
      "es": "Próximamente"
     },
     {
-     "en": "Spotify, Apple Podcasts, and YouTube integrations are on the roadmap.",
+     "en": "",
      "es": "Las integraciones con Spotify, Apple Podcasts y YouTube están en camino."
     },
     {
@@ -9501,7 +9501,7 @@
      "es": "Cómo funciona"
     },
     {
-     "en": "1. Book a telehealth consultation below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.",
+     "en": "1. Request a telehealth consultation using the link below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.",
      "es": "1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar."
     },
     {
@@ -9814,7 +9814,7 @@
      "es": "Archivo de consejos"
     },
     {
-     "en": "New tips daily — check back soon.",
+     "en": "",
      "es": "Nuevos consejos cada día — vuelva pronto."
     },
     {
@@ -10129,7 +10129,7 @@
      "es": "Use ropa cómoda; traiga una lista de sus medicamentos actuales"
     },
     {
-     "en": "Keep the rest of the day calm and restful.",
+     "en": "Keep the rest of the day calm and restful",
      "es": "Planifique un resto del día tranquilo y de descanso"
     },
     {

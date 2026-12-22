@@ -306,3 +306,12 @@ html[lang="es"] .mv2-banner-en{display:none}
 .pw-wrap input{width:100%;padding-right:4.5rem}
 .pw-eye{position:absolute;right:.35rem;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;font:inherit;font-size:.85rem;color:var(--gold-deep,#8a6d2f);padding:.35rem .5rem;min-height:44px}
 .link-button{background:none;border:none;cursor:pointer;font:inherit;color:inherit;text-decoration:underline;padding:.35rem 0;min-height:44px}
+
+/* English placeholder removal (Dec 22, 2026): elements whose English text was
+   removed render empty in EN mode and are hidden; Spanish text is untouched
+   and displays normally in ES mode. */
+.verify-note:empty{display:none!important}
+.card:has(>h3:empty){display:none}
+.card:has(>p:empty):has(>.verify-note:empty){display:none}
+.notice:has(>p:empty){display:none}
+.empty-state h3:empty{display:none}

@@ -256,7 +256,7 @@ def faq(items):
     return '\n'.join(out)
 
 def verify_badge():
-    return t('Details are still being verified, so we are not publishing them yet.',
+    return t('',
              'Datos del médico pendientes de verificación — se publican solo después de la revisión.',
              'span', 'verify-note')
 
@@ -295,7 +295,7 @@ def build_index():
         ('Evidence-based care', 'Atención basada en la evidencia', 'Evaluation and treatment grounded in current clinical evidence.', 'Evaluación y tratamiento basados en la evidencia clínica actual.'),
         ('Image-guided procedures', 'Procedimientos guiados por imagen', 'Precision techniques supported by imaging where appropriate.', 'Técnicas de precisión, con apoyo de imágenes cuando corresponde.'),
         ('Individualized plans', 'Planes individualizados', 'Care plans shaped around your history, goals, and response.', 'Planes de tratamiento adaptados a su historial, sus metas y su respuesta al tratamiento.'),
-        ('Infusion capability', 'Infusiones monitoreadas', 'A monitored infusion setting for selected therapies.', 'Un espacio de infusión con monitoreo constante, para ciertas terapias.'),
+        ('Monitored infusions', 'Infusiones monitoreadas', 'A monitored infusion setting for selected therapies.', 'Un espacio de infusión con monitoreo constante, para ciertas terapias.'),
         ('Coordinated care', 'Atención coordinada', 'Communication with your existing physicians and care team.', 'Comunicación con sus médicos actuales y con su equipo de atención.'),
         ('Patient-centered experience', 'Experiencia centrada en el paciente', 'Clear explanations, unhurried visits, and bilingual care.', 'Explicaciones claras, visitas sin prisa y atención bilingüe.'),
     ]
@@ -388,7 +388,7 @@ def build_index():
   </div>
 </div></div></section>
 {cta_band('Ready to take the first step?', 'Dé el primer paso',
-          'Request a consultation or second opinion — including for international patients without insurance.',
+          'Request a consultation or a second opinion — including if you are an international patient without insurance.',
           'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.')}
 '''
     return page('Boston Pain Center | Regenerate. Restore. Relieve.',
@@ -429,7 +429,7 @@ def build_about():
   </div>
 </div></section>
 {cta_band('Meet the physicians behind the mission', 'Conozca a los médicos detrás de la misión',
-          'Care led by physicians. Their profiles will be published once verified.',
+          'Care led by physicians.',
           'Atención dirigida por médicos, con perfiles publicados después de la verificación.')}
 '''
     return page('About | Boston Pain Center', 'Nosotros | Boston Pain Center', 'about', body,
@@ -763,14 +763,14 @@ def physician_page(slug, name, initials, extra_sections_en_es, photo=None):
     for h_en, h_es, b_en, b_es in extra_sections_en_es:
         secs += f'''<div class="card">{t(h_en, h_es, 'h3')}{t(b_en, b_es, 'p')}{verify_badge()}</div>'''
     body = page_hero('Our Physicians', 'Nuestros médicos', name, name,
-        'Physician at Boston Pain Center. We will publish the full biography and credentials once they are verified.',
+        'Physician at Boston Pain Center.',
         'Médico — Boston Pain Center. La biografía completa y las credenciales se publican después de la verificación.')
     if photo:
         portrait_html = f'<img class="phys-photo" src="{photo}" alt="{name} — Boston Pain Center">'
         notice_html = ''
     else:
         portrait_html = f'<div class="monogram lg">{initials}</div>'
-        notice_html = '''<div class="notice notice-demo" style="margin-top:1rem"><p style="margin:0" data-en="Portrait placeholder. A verified professional portrait will appear here." data-es="Imagen provisional. Aquí aparecerá un retrato profesional verificado.">''' + ('Imagen provisional. Aquí aparecerá un retrato profesional verificado.' if PAGE_LANG=='es' else 'Portrait placeholder. A verified professional portrait will appear here.') + '''</p></div>'''
+        notice_html = '''<div class="notice notice-demo" style="margin-top:1rem"><p style="margin:0" data-en="" data-es="Imagen provisional. Aquí aparecerá un retrato profesional verificado.">''' + ('Imagen provisional. Aquí aparecerá un retrato profesional verificado.' if PAGE_LANG=='es' else '') + '''</p></div>'''
     body += f'''
 <section><div class="wrap"><div class="two-col"><div>
   <div class="card doc-card" style="text-align:left;display:flex;gap:24px;align-items:center;flex-wrap:wrap">
@@ -794,19 +794,19 @@ def physician_page(slug, name, initials, extra_sections_en_es, photo=None):
 </div></div></div></section>
 '''
     return page(name + ' | Boston Pain Center', name + ' | Boston Pain Center', slug, body,
-                desc_en=name + ' — physician profile at Boston Pain Center (verified biography pending).',
+                desc_en=name + ' — physician profile at Boston Pain Center.',
                 desc_es=name + ' — perfil médico en Boston Pain Center (biografía verificada pendiente).')
 
 def build_roberto():
     return physician_page('roberto', 'Dr. Roberto Feliz', 'RF', [
         ('Biography', 'Biografía',
-         'We are still verifying this biography. Once reviewed, this section will describe Dr. Roberto Feliz’s background, training, and clinical focus.',
+         '',
          'Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Roberto Feliz después de la revisión.'),
         ('Clinical interests', 'Intereses clínicos',
-         'Published after verification. Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.',
+         'Dr. Feliz hosts the weekly Dr. Feliz Podcast and the daily video tips series.',
          'Se publican después de la verificación. El Dr. Feliz presenta el podcast semanal Dr. Feliz y la serie diaria de consejos en video.'),
         ('Procedures & services', 'Procedimientos y servicios',
-         'A verified list of procedures and services will appear here.',
+         '',
          'Aquí aparecerá una lista verificada de procedimientos y servicios.'),
         ('Media & education', 'Medios y educación',
          'Weekly podcast host and daily video tips educator — new content every week.',
@@ -816,16 +816,16 @@ def build_roberto():
 def build_eddie():
     return physician_page('eddie', 'Dr. Eddie Feliz', 'EF', [
         ('Biography', 'Biografía',
-         'We are still verifying this biography. Once reviewed, this section will describe Dr. Eddie Feliz’s background, training, and clinical focus.',
+         '',
          'Biografía verificada pendiente — esta sección describirá los antecedentes, la formación y el enfoque clínico del Dr. Eddie Feliz después de la revisión.'),
         ('Clinical interests', 'Intereses clínicos',
-         'Published after verification.',
+         '',
          'Se publican después de la verificación.'),
         ('Telehealth & second opinions', 'Telesalud y segundas opiniones',
-         'Availability for telehealth visits and second-opinion reviews will be listed here after verification.',
+         '',
          'La disponibilidad para visitas por telesalud y revisiones de segunda opinión se indicará aquí después de la verificación.'),
         ('Procedures & services', 'Procedimientos y servicios',
-         'A verified list of procedures and services will appear here.',
+         '',
          'Aquí aparecerá una lista verificada de procedimientos y servicios.'),
     ])
 
@@ -1104,7 +1104,7 @@ def build_telehealth():
      'La disponibilidad de telesalud depende de dónde se encuentre usted, la licencia del médico y la ley aplicable. Confirmamos la elegibilidad antes de agendar su visita por video.', 'p')}</div>
   <div class="grid grid-2">
     <div class="card">{t('How it works', 'Cómo funciona', 'h3')}
-    {t('1. Book a telehealth consultation below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
+    {t('1. Request a telehealth consultation using the link below. 2. We confirm eligibility and send your video link. 3. Meet your physician from home.', '1. Reserve una consulta por telesalud abajo. 2. Confirmamos la elegibilidad y le enviamos su enlace de video seguro. 3. Reúnase con su médico desde su hogar.', 'p')}</div>
     <div class="card">{t('Good fit for', 'Adecuado para', 'h3')}
     {t('New consultations, follow-up visits, medication reviews, and second opinions — whenever a physical examination is not required.', 'Nuevas consultas, visitas de seguimiento, revisiones de medicamentos y segundas opiniones — cuando no se requiera un examen físico.', 'p')}</div>
     <div class="card">{t('What you need', 'Lo que necesita', 'h3')}
@@ -1258,7 +1258,7 @@ def build_podcast():
     <div id="podcastFilters" class="filter-bar"></div>
     <div id="podcastList" class="grid" style="grid-template-columns:1fr"></div>
     <div id="podcastEmpty" class="empty-state" style="display:none"><div class="big">🎙️</div>
-      {t('New episodes every week. Check back soon.', 'Nuevos episodios cada semana — vuelva pronto.', 'h3')}
+      {t('New episodes every week.', 'Nuevos episodios cada semana — vuelva pronto.', 'h3')}
       {t('Subscribe below, and we will let you know when the next episode is out.', 'Suscríbase abajo y le avisaremos cuando salga el próximo episodio.', 'p')}</div>
   </div><div>
     <div class="card">{t('Never miss an episode', 'No se pierda ningún episodio', 'h3')}
@@ -1270,8 +1270,8 @@ def build_podcast():
     </form>
     <div class="form-confirm">{t('Demonstration only — NOT subscribed', 'Solo demostración — NO suscrito', 'h3')}
       {t('This form did not subscribe you to anything. Your demonstration reference:', 'Este formulario no lo suscribió a nada. Su referencia de demostración:', 'p')}<div class="ref-number">BPC-NEWS-…</div></div></div>
-    <div class="card" style="margin-top:18px">{t('Coming soon', 'Próximamente', 'h3')}
-    {t('Spotify, Apple Podcasts, and YouTube integrations are on the roadmap.',
+    <div class="card" style="margin-top:18px">{t('', 'Próximamente', 'h3')}
+    {t('',
        'Las integraciones con Spotify, Apple Podcasts y YouTube están en camino.', 'p')}</div>
   </div></div>
 </div></section>
@@ -1293,7 +1293,7 @@ def build_tips():
   <div id="tipsFilters" class="filter-bar"></div>
   <div id="tipsList" class="grid grid-2"></div>
   <div id="tipsEmpty" class="empty-state" style="display:none"><div class="big">▶</div>
-    {t('New tips daily — check back soon.', 'Nuevos consejos cada día — vuelva pronto.', 'h3')}
+    {t('', 'Nuevos consejos cada día — vuelva pronto.', 'h3')}
     {t('Dr. Roberto Feliz posts a short video tip every day.', 'El Dr. Roberto Feliz publica un consejo breve en video cada día.', 'p')}</div>
   <div class="notice notice-info" style="margin-top:26px"><h4 data-en="Educational only" data-es="Solo educativo">{'Solo educativo' if PAGE_LANG=='es' else 'Educational only'}</h4>
   {t('These tips are general education. They are not medical advice for your situation — always talk to your own physician about your care.',
@@ -1478,7 +1478,7 @@ def build_contact():
     <div class="ref-number">BPC-…</div></div></div>
 </div><div>
   <div class="card">{t('Prefer to request directly?', '¿Prefiere solicitar directamente?', 'h3')}
-  {t('Request a consultation or second opinion — including for international patients without insurance.', 'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.', 'p')}
+  {t('Request a consultation or a second opinion — including if you are an international patient without insurance.', 'Solicite una consulta o una segunda opinión, también si es un paciente internacional sin seguro.', 'p')}
   <a class="btn btn-gold" href="booking.html" data-en="Request a Consultation" data-es="Solicitar una consulta">{'Solicitar una consulta' if PAGE_LANG=='es' else 'Request a Consultation'}</a></div>
   <div class="card" style="margin-top:18px">{t('Hours', 'Horario', 'h3')}
   {t('Monday–Friday 9:00 AM – 5:00 PM · Saturday 9:00 AM – 1:00 PM · Sunday closed', 'Lunes a viernes 9:00 AM – 5:00 PM · Sábado 9:00 AM – 1:00 PM · Domingo cerrado', 'p')}</div>
@@ -1623,7 +1623,7 @@ def build_guide_ketamine():
   <li data-en="A responsible adult must drive you home. No driving after the session." data-es="DEBE tener un adulto responsable que le lleve a casa — no conduzca después de la sesión">{'DEBE tener un adulto responsable que le lleve a casa — no conduzca después de la sesión' if PAGE_LANG=='es' else 'A responsible adult must drive you home. No driving after the session.'}</li>
   <li data-en="Follow fasting instructions given at screening" data-es="Siga las instrucciones de ayuno dadas en la evaluación">{'Siga las instrucciones de ayuno dadas en la evaluación' if PAGE_LANG=='es' else 'Follow fasting instructions given at screening'}</li>
   <li data-en="Wear comfortable clothing; bring a list of current medications" data-es="Use ropa cómoda; traiga una lista de sus medicamentos actuales">{'Use ropa cómoda; traiga una lista de sus medicamentos actuales' if PAGE_LANG=='es' else 'Wear comfortable clothing; bring a list of current medications'}</li>
-  <li data-en="Keep the rest of the day calm and restful." data-es="Planifique un resto del día tranquilo y de descanso">{'Planifique un resto del día tranquilo y de descanso' if PAGE_LANG=='es' else 'Keep the rest of the day calm and restful.'}</li>
+  <li data-en="Keep the rest of the day calm and restful" data-es="Planifique un resto del día tranquilo y de descanso">{'Planifique un resto del día tranquilo y de descanso' if PAGE_LANG=='es' else 'Keep the rest of the day calm and restful'}</li>
 </ul>
 <h3 data-en="Aftercare" data-es="Cuidados posteriores">{'Cuidados posteriores' if PAGE_LANG=='es' else 'Aftercare'}</h3>
 <ul class="checklist">
