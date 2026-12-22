@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Logo &amp; Pictures — BPC Back Office</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="admin.css">
+<style>
+.pic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.pic-card{background:linear-gradient(160deg,var(--card-2),var(--card));border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:18px}
+.pic-card h3{color:#fff;font-size:15px;margin-bottom:10px}
+.pic-preview{height:150px;border:1px solid var(--line-soft);border-radius:12px;display:flex;
+  align-items:center;justify-content:center;overflow:hidden;
+  background:repeating-conic-gradient(rgba(255,255,255,.07) 0 25%,transparent 0 50%) 0 0/22px 22px,#0a1c33}
+.pic-preview img{max-width:100%;max-height:100%;object-fit:contain}
+.pic-preview .none{color:var(--muted);font-size:13px;padding:12px;text-align:center}
+.pic-state{font-size:12.5px;color:var(--muted);margin:10px 0}
+.pic-card label{display:block;font-size:12.5px;font-weight:600;color:#dbe4f0;margin:10px 0 4px}
+.pic-card input[type=text]{width:100%;padding:9px 11px;border:1px solid var(--line-soft);
+  border-radius:10px;background:#081627;color:#fff;font-family:inherit;font-size:14px}
+.pic-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pic-msg{font-size:13px;margin-top:10px;min-height:18px}
+.pic-msg.ok{color:#6ee7a8}.pic-msg.err{color:#fca5a5}
+</style>
+</head>
+<body>
+<header class="admin-top">
+  <div class="mark">B</div>
+  <div><small>Boston Pain Center</small><strong>Back Office</strong></div>
+  <div class="spacer"></div>
+  <a class="pub" href="/admin/cms.html">Theme Editor</a>
+  <a class="pub" href="/admin/pictures.html">Logo &amp; Pictures</a>
+  <a class="pub" href="/admin/">Requests</a>
+  <a class="pub" href="/admin/media.html">Media</a>
+  <a class="pub" href="/admin/podcast.html">Podcast</a>
+  <a class="pub" href="/">View public site</a>
+  <button class="btn btn-ghost btn-sm" id="logoutBtn">Sign out</button>
+</header>
+
+<main class="admin-wrap">
+  <h1 style="color:#fff;font-size:24px;margin-bottom:6px">Logo &amp; Pictures</h1>
+  <p style="color:var(--muted);max-width:760px">Choose a picture, preview it, then save. Saving publishes
+  to the public site right away. Restore returns a slot to its original picture.
+  Accepted files: PNG, JPG, or WebP up to 3 MB. The logo also accepts SVG; the favicon accepts PNG, SVG, or WebP.</p>
+  <div class="notice err" id="loadError" hidden style="margin:16px 0"></div>
+  <p id="who" style="color:var(--muted);font-size:13px;margin:12px 0"></p>
+  <div class="pic-grid" id="grid"></div>
+</main>
+
+<script src="admin.js"></script>
+<script>
+(function () {
+  var A = window.BPCAdmin;
+  var grid = document.getElementById('grid');
+  var errEl = document.getElementById('loadError');
+  var canEdit = false, maxBytes = 3 * 1024 * 1024;
+  document.getElementById('logoutBtn').addEventListener('click', A.logout);
+
+  var ERRORS = {
+    bad_type: 'That file type is not accepted for this slot.',
+    bad_image: 'That file is not a valid image of the stated type.',
+    too_large: 'That file is larger than 3 MB. Choose a smaller file.',
+    empty_file: 'That file is empty.',
+    forbidden_viewer: 'Your role can view pictures but cannot change them.',
+    storage_not_configured: 'Picture storage is not connected yet. Add BLOB_READ_WRITE_TOKEN in Vercel, then redeploy.'
+  };
+
+  function load() {
+    errEl.hidden = true;
+    return A.api('/api/bpc-pictures').then(function (d) {
+      canEdit = d.me.role === 'owner' || d.me.role === 'editor';
+      maxBytes = d.maxBytes || maxBytes;
+      document.getElementById('who').textContent =
+        'Signed in as ' + d.me.user + ' (' + d.me.role + ')' +
+        (canEdit ? '' : ' — view only') +
+        (d.storage === 'not_configured' ? ' · Picture storage is not connected yet.' : '');
+      render(d.slots);
+    }).catch(function (e) {
+      if (e.message === 'auth') return;
+      errEl.textContent = 'Could not load Logo & Pictures. Please refresh and try again.';
+      errEl.hidden = false;
+    });
+  }
+
+  function render(slots) {
+    grid.innerHTML = '';
+    slots.forEach(function (s) { grid.appendChild(card(s)); });
+  }
+
+  function card(s) {
+    var el = document.createElement('section');
+    el.className = 'pic-card';
+    var accept = s.kinds.join(',');
+    var preview = s.current
+      ? '<img alt="" src="' + A.esc(/^(https?:|\/)/.test(s.current) ? s.current : '/' + s.current) + '">'
+      : '<span class="none">No picture set</span>';
+    el.innerHTML =
+      '<h3>' + A.esc(s.label) + '</h3>' +
+      '<div class="pic-preview">' + preview + '</div>' +
+      '<p class="pic-state">' + (s.isOriginal
+        ? (s.original ? 'Showing the original picture.' : 'No picture set.')
+        : 'Showing the picture saved from Back Office.') + '</p>' +
+      (canEdit
+        ? '<label>Choose a new picture<input type="file" accept="' + accept + '" style="display:block;margin-top:6px;color:var(--ink)"></label>'
+        : '') +
+      (s.alt
+        ? '<label>Alt text (English)<input type="text" class="alt-en" maxlength="200" value="' + A.esc(s.alt.en || '') + '"' + (canEdit ? '' : ' disabled') + '></label>' +
+          '<label>Alt text (Spanish)<input type="text" class="alt-es" maxlength="200" value="' + A.esc(s.alt.es || '') + '"' + (canEdit ? '' : ' disabled') + '></label>'
+        : '') +
+      (canEdit
+        ? '<div class="pic-actions">' +
+          '<button class="btn btn-primary btn-sm save" style="width:auto" disabled>Save picture</button>' +
+          (s.alt ? '<button class="btn btn-ghost btn-sm save-alt">Save alt text</button>' : '') +
+          '<button class="btn btn-ghost btn-sm restore"' + (s.isOriginal ? ' disabled' : '') + '>Restore original</button>' +
+          '</div>'
+        : '') +
+      '<p class="pic-msg" role="status"></p>';
+
+    if (!canEdit) return el;
+    var fileInput = el.querySelector('input[type=file]');
+    var saveBtn = el.querySelector('.save');
+    var msg = el.querySelector('.pic-msg');
+    var imgBox = el.querySelector('.pic-preview');
+    var chosen = null;
+
+    function say(text, ok) { msg.textContent = text; msg.className = 'pic-msg ' + (ok ? 'ok' : 'err'); }
+    function altValues() {
+      var en = el.querySelector('.alt-en'), es = el.querySelector('.alt-es');
+      return en ? { en: en.value, es: es.value } : undefined;
+    }
+    function busy(on) {
+      el.querySelectorAll('button').forEach(function (b) { b.disabled = on; });
+      if (!on) saveBtn.disabled = !chosen;
+    }
+
+    fileInput.addEventListener('change', function () {
+      chosen = fileInput.files[0] || null;
+      saveBtn.disabled = !chosen;
+      if (!chosen) return;
+      if (s.kinds.indexOf(chosen.type) < 0) {
+        say(ERRORS.bad_type, false); chosen = null; saveBtn.disabled = true; return;
+      }
+      if (chosen.size > maxBytes) {
+        say(ERRORS.too_large, false); chosen = null; saveBtn.disabled = true; return;
+      }
+      var url = URL.createObjectURL(chosen);
+      imgBox.innerHTML = '<img alt="" src="' + url + '">';
+      say('Preview shown. Save to publish this picture.', true);
+    });
+
+    saveBtn.addEventListener('click', function () {
+      if (!chosen) return;
+      busy(true); say('Saving…', true);
+      var reader = new FileReader();
+      reader.onload = function () {
+        var dataBase64 = String(reader.result).split(',')[1] || '';
+        A.api('/api/bpc-pictures', { method: 'POST', body: JSON.stringify({
+          action: 'upload', slot: s.id, contentType: chosen.type,
+          dataBase64: dataBase64, alt: altValues()
+        })}).then(function (d) {
+          var idx = [].indexOf.call(grid.children, el);
+          render(d.slots);
+          var fresh = grid.children[idx];
+          if (fresh) { var m = fresh.querySelector('.pic-msg');
+            m.textContent = 'Saved. The public site now shows this picture.'; m.className = 'pic-msg ok'; }
+        }).catch(function (e) {
+          busy(false);
+          say(ERRORS[e.code] || 'Save failed. Please try again.', false);
+        });
+      };
+      reader.onerror = function () { busy(false); say('Could not read that file.', false); };
+      reader.readAsDataURL(chosen);
+    });
+
+    var altBtn = el.querySelector('.save-alt');
+    if (altBtn) altBtn.addEventListener('click', function () {
+      busy(true);
+      A.api('/api/bpc-pictures', { method: 'POST', body: JSON.stringify({
+        action: 'alt', slot: s.id, alt: altValues()
+      })}).then(function () { busy(false); say('Alt text saved.', true); })
+        .catch(function (e) { busy(false); say(ERRORS[e.code] || 'Save failed. Please try again.', false); });
+    });
+
+    el.querySelector('.restore').addEventListener('click', function () {
+      busy(true);
+      A.api('/api/bpc-pictures', { method: 'POST', body: JSON.stringify({
+        action: 'restore', slot: s.id
+      })}).then(function (d) { render(d.slots); })
+        .catch(function (e) { busy(false); say(ERRORS[e.code] || 'Restore failed. Please try again.', false); });
+    });
+    return el;
+  }
+
+  load();
+})();
+</script>
+</body>
+</html>

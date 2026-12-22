@@ -57,7 +57,7 @@
     if (t.headerStyle === 'light') css += '.site-header{background:#fff!important}.main-nav a,.main-nav .nav-parent{color:#1b2c42!important}.header-top{background:#eef3f7!important;color:#33475e!important}';
     if (t.heroLayout === 'centered') css += '.hero{text-align:center}.hero .lead{margin-left:auto;margin-right:auto}.hero-ctas,.hero-badges{justify-content:center}';
     if (t.heroLayout === 'compact') css += '.hero{padding:44px 0 38px!important}';
-    if (t.heroImage) css += '.hero{background-image:linear-gradient(rgba(5,14,28,.72),rgba(5,14,28,.72)),url("' + t.heroImage.replace(/"/g,'') + '")!important;background-size:cover!important;background-position:center!important}';
+    if (t.heroImage && slug === 'index') css += '.hero{background-image:linear-gradient(rgba(5,14,28,.72),rgba(5,14,28,.72)),url("' + t.heroImage.replace(/"/g,'') + '")!important;background-size:cover!important;background-position:center!important}';
     style.textContent = css;
     document.head.appendChild(style);
     // section order + hide (homepage)
@@ -120,10 +120,42 @@
         : esc(pick(C.banner.text));
       document.body.insertBefore(bar, document.body.firstChild);
     }
-    // 4) logo
+    // 4) logo, favicon, and picture slots (Back Office Logo & Pictures)
+    var base = location.pathname.indexOf('/guides/') >= 0 ? '../' : '';
+    var resolve = function (u) { return /^(https?:|\/|data:)/.test(u) ? u : base + u; };
     if (C.media && C.media.logo) document.querySelectorAll('.wordmark img, .site-footer img').forEach(function (img) {
-      var base = location.pathname.indexOf('/guides/') >= 0 ? '../' : '';
-      img.src = /^(https?:|\/)/.test(C.media.logo) ? C.media.logo : base + C.media.logo;
+      img.src = resolve(C.media.logo);
+      if (C.media.logoAlt) img.alt = pick(C.media.logoAlt);
+    });
+    if (C.media && C.media.favicon) document.querySelectorAll('link[rel="icon"]').forEach(function (l) {
+      l.href = resolve(C.media.favicon);
+      l.removeAttribute('type');
+    });
+    // Physician profile photo (homepage card photo comes from doctors rebuild)
+    if (C.doctors && C.doctors[0] && C.doctors[0].photo)
+      document.querySelectorAll('.phys-photo').forEach(function (img) {
+        img.src = resolve(C.doctors[0].photo);
+        if (C.doctors[0].photoAlt) img.alt = pick(C.doctors[0].photoAlt);
+      });
+    // Section pictures: swap by original file name, wherever the page uses it
+    var SLOT_FILES = {
+      'medcity-campus': 'campus-dawn.jpg', 'medcity-atrium': 'atrium.jpg',
+      'medcity-garden': 'garden.jpg', 'medcity-infirmary': 'infirmary.jpg',
+      'medcity-skyline': 'boston-skyline.jpg'
+    };
+    if (C.media && C.media.slots) Object.keys(SLOT_FILES).forEach(function (id) {
+      var s = C.media.slots[id];
+      if (!s || (!s.url && !s.alt)) return;
+      document.querySelectorAll('img[src$="/' + SLOT_FILES[id] + '"], img[data-cms-slot="' + id + '"]')
+        .forEach(function (img) {
+          if (s.url) { img.src = resolve(s.url); img.setAttribute('data-cms-slot', id); }
+          if (s.alt && (s.alt.en || s.alt.es)) {
+            img.alt = pick(s.alt);
+            img.setAttribute('aria-label', pick(s.alt));
+            img.setAttribute('data-en-aria', s.alt.en || '');
+            img.setAttribute('data-es-aria', s.alt.es || '');
+          }
+        });
     });
     // 5) nav + footer rebuild (labels/links from CMS)
     if (C.nav) {
@@ -197,7 +229,7 @@
       }).join('');
       var docs = document.querySelector('[data-cms-section="physicians"] .grid');
       if (docs && C.doctors) docs.innerHTML = C.doctors.map(function (d) {
-        var photo = d.photo ? '<img class="doc-photo" src="' + esc(d.photo) + '" alt="' + esc(pick(d.name)) + '">'
+        var photo = d.photo ? '<img class="doc-photo" src="' + esc(d.photo) + '" alt="' + esc(d.photoAlt ? pick(d.photoAlt) : pick(d.name)) + '">'
           : '<div class="monogram">' + esc((pick(d.name).replace('Dr. ', '')[0] || '') + (pick(d.name).split(' ').pop()[0] || '')) + '</div>';
         return '<div class="card doc-card">' + photo + '<h3 data-en="' + esc(d.name.en) + '" data-es="' + esc(d.name.es) + '">' + esc(pick(d.name)) + '</h3><p class="doc-role" data-en="' + esc(d.role.en) + '" data-es="' + esc(d.role.es) + '">' + esc(pick(d.role)) + '</p><span class="verify-note" data-en="' + esc(d.note.en) + '" data-es="' + esc(d.note.es) + '">' + esc(pick(d.note)) + '</span><div><a class="btn btn-teal btn-sm" style="margin-top:1rem" href="' + esc(d.href) + '">' + (lang() === 'es' ? 'Ver perfil' : 'View Profile') + '</a></div></div>';
       }).join('');
@@ -233,5 +265,8 @@
       .then(function (d) { if (d && d.ok) applyContent(d.content); })
       .catch(function () { /* static fallback stays */ });
   }
+  document.addEventListener('bpc-lang', function () {
+    if (window.__BPC_CMS__) applyContent(window.__BPC_CMS__);
+  });
   window.BPC_CMS_APPLY = applyContent;
 })();

@@ -83,3 +83,15 @@ live until **Publish**.
   `assets/js/bpc-bot-data.js`. Podcast/video content still in `content/*.json`
   + Media.
 - Passkey MFA not yet wired (password + eye + forgot link only).
+
+## Back Office Logo & Pictures
+
+`/admin/pictures.html` (linked in Back Office nav): upload/replace the site
+logo, favicon, homepage hero background, Dr. Roberto Feliz photo, Dr. Eddie
+Feliz photo, and the five Medical City pictures, with preview before save,
+English/Spanish alt text, and Restore original. Saving publishes immediately
+(previous version kept in CMS history). Files: PNG/JPG/WebP up to 3 MB; logo
+also SVG; favicon PNG/SVG/WebP. Uploads go to Vercel Blob `bpc-pictures/`
+when `BLOB_READ_WRITE_TOKEN` is set; on Vercel without it, upload returns an
+honest storage error. Viewer role is read-only; editor/owner can change.
+Tests: `node tests/pictures-test.mjs`.
